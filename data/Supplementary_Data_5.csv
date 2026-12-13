@@ -1,0 +1,261 @@
+pair,set,contact rule,protein (PDB entity name),UniProt,census rank,PDB entry 1,chain 1,PDB entry 2,chain 2,matched residues,contacts in either structure,switched contacts y,exposure E,worse resolution (A),different studies s,expected count mu,score y/mu,band,flagged (1 = yes),CATH class,CATH superfamilies,Pfam families,EC numbers,development-homolog overlap
+1,"broad set (100 proteins, new)",C-alpha 8 A,NITRITE REDUCTASE,P72181,7,1AOM,A,1AOQ,A,439,2462,50,1407,1.8,0,34.0580,1.4681,1.6959,0,2,2.140.10.20,PF02239 PF13442,1.7.2.1 1.7.99.1,no
+1,"broad set (100 proteins, new)",heavy atom 4.5 A,NITRITE REDUCTASE,P72181,7,1AOM,A,1AOQ,A,439,2238,39,1714,1.8,0,59.3180,0.6575,1.7051,0,2,2.140.10.20,PF02239 PF13442,1.7.2.1 1.7.99.1,no
+2,"broad set (100 proteins, new)",C-alpha 8 A,Retinal pigment epithelium-specific 65 kDa protein,Q28175,12,3FSN,A,3KVC,A,498,2594,40,1472,2.14,1,71.6340,0.5584,1.6959,0,unassigned,-,PF03055,3.1.1.64 5.2.1.7 5.3.3.22,no
+2,"broad set (100 proteins, new)",heavy atom 4.5 A,Retinal pigment epithelium-specific 65 kDa protein,Q28175,12,3FSN,A,3KVC,A,498,2451,46,1901,2.14,1,112.8213,0.4077,1.7051,0,unassigned,-,PF03055,3.1.1.64 5.2.1.7 5.3.3.22,no
+3,"broad set (100 proteins, new)",C-alpha 8 A,Presynaptic density protein 95,P31016,13,1TQ3,A,5HDY,A,110,537,13,269,1.89,1,10.9212,1.1903,1.6959,0,2,2.30.42.10,PF00595,-,no
+3,"broad set (100 proteins, new)",heavy atom 4.5 A,Presynaptic density protein 95,P31016,13,1TQ3,A,5HDY,A,110,500,17,346,1.89,1,17.1803,0.9895,1.7051,0,2,2.30.42.10,PF00595,-,no
+4,"broad set (100 proteins, new)",C-alpha 8 A,Probable transaldolase,Q9HKI3,30,3S1V,A,6YR3,A,223,1106,9,584,1.8,1,22.2127,0.4052,1.6959,0,3,3.20.20.70,PF00923,2.2.1.2,no
+4,"broad set (100 proteins, new)",heavy atom 4.5 A,Probable transaldolase,Q9HKI3,30,3S1V,A,6YR3,A,223,1046,17,609,1.8,1,28.3589,0.5995,1.7051,0,3,3.20.20.70,PF00923,2.2.1.2,no
+5,"broad set (100 proteins, new)",C-alpha 8 A,Interleukin-8,P10145,49,4XDX,A,5D14,A,70,289,3,128,1.0,1,2.7263,1.1004,1.6959,0,2,2.40.50.40,PF00048,-,no
+5,"broad set (100 proteins, new)",heavy atom 4.5 A,Interleukin-8,P10145,49,4XDX,A,5D14,A,70,273,2,167,1.0,1,4.3948,0.4551,1.7051,0,2,2.40.50.40,PF00048,-,no
+6,"broad set (100 proteins, new)",C-alpha 8 A,2-oxoglutarate-dependent ethylene/succinate-forming enzyme,P32021,55,22NW,A,22PE,A,342,1706,22,931,1.87,0,23.7088,0.9279,1.6959,0,not yet classified,-,PF03171 PF14226,1.13.12.19 1.14.20.7,no
+6,"broad set (100 proteins, new)",heavy atom 4.5 A,2-oxoglutarate-dependent ethylene/succinate-forming enzyme,P32021,55,22NW,A,22PE,A,342,1672,58,1121,1.87,0,40.7820,1.4222,1.7051,0,not yet classified,-,PF03171 PF14226,1.13.12.19 1.14.20.7,no
+7,"broad set (100 proteins, new)",C-alpha 8 A,Peptidase M23,A0AAD2UT50,65,6JMY,A,6KV1,A,257,1290,10,637,1.722,0,14.5718,0.6863,1.6959,0,2,2.70.70.10,-,-,no
+7,"broad set (100 proteins, new)",heavy atom 4.5 A,Peptidase M23,A0AAD2UT50,65,6JMY,A,6KV1,A,257,1218,28,876,1.722,0,28.6757,0.9764,1.7051,0,2,2.70.70.10,-,-,no
+8,"broad set (100 proteins, new)",C-alpha 8 A,Thymidylate synthase thyX,Q9WYT0,87,3N0B,A,3N0C,A,216,1006,11,517,2.3,0,17.9805,0.6118,1.6959,0,3,3.30.1360.170,PF02511,2.1.1.148,no
+8,"broad set (100 proteins, new)",heavy atom 4.5 A,Thymidylate synthase thyX,Q9WYT0,87,3N0B,A,3N0C,A,216,1021,19,620,2.3,0,30.6531,0.6198,1.7051,0,3,3.30.1360.170,PF02511,2.1.1.148,no
+9,"broad set (100 proteins, new)",C-alpha 8 A,Integrin alpha-2,P17301,97,9RK5,A,9RK7,A,194,980,15,561,1.9,1,22.9419,0.6538,1.6959,0,not yet classified,-,PF00092,-,no
+9,"broad set (100 proteins, new)",heavy atom 4.5 A,Integrin alpha-2,P17301,97,9RK5,A,9RK7,A,194,943,15,608,1.9,1,30.4058,0.4933,1.7051,0,not yet classified,-,PF00092,-,no
+10,"broad set (100 proteins, new)",C-alpha 8 A,Histone deacetylase 2,Q92769,102,6WHO,A,6WHQ,A,374,1938,30,1177,2.35,0,42.4451,0.7068,1.6959,0,not yet classified,-,PF00850,3.5.1.98,no
+10,"broad set (100 proteins, new)",heavy atom 4.5 A,Histone deacetylase 2,Q92769,102,6WHO,A,6WHQ,A,374,1899,43,1272,2.35,0,65.1720,0.6598,1.7051,0,not yet classified,-,PF00850,3.5.1.98,no
+11,"broad set (100 proteins, new)",C-alpha 8 A,Aldehyde decarbonylase,Q7V6D4,107,4PG0,A,4PG1,A,221,1097,24,557,1.9,0,14.4963,1.6556,1.6959,0,1,1.20.1260.10,PF11266,4.1.99.5,no
+11,"broad set (100 proteins, new)",heavy atom 4.5 A,Aldehyde decarbonylase,Q7V6D4,107,4PG0,A,4PG1,A,221,1127,18,593,1.9,0,22.0400,0.8167,1.7051,0,1,1.20.1260.10,PF11266,4.1.99.5,no
+12,"broad set (100 proteins, new)",C-alpha 8 A,ISOPENICILLIN N SYNTHASE,P05326,109,1HB2,A,1HB3,A,329,1600,13,849,1.4,0,15.3788,0.8453,1.6959,0,2,2.60.120.330,PF03171 PF14226,1.21.3.1,no
+12,"broad set (100 proteins, new)",heavy atom 4.5 A,ISOPENICILLIN N SYNTHASE,P05326,109,1HB2,A,1HB3,A,329,1595,13,1060,1.4,0,27.5775,0.4714,1.7051,0,2,2.60.120.330,PF03171 PF14226,1.21.3.1,no
+13,"broad set (100 proteins, new)",C-alpha 8 A,ISOPENICILLIN N SYNTHASE,P05326,109,1HB2,A,1HB4,A,329,1606,18,868,1.5,0,16.9049,1.0648,1.6959,0,2,2.60.120.330,PF03171 PF14226,1.21.3.1,no
+13,"broad set (100 proteins, new)",heavy atom 4.5 A,ISOPENICILLIN N SYNTHASE,P05326,109,1HB2,A,1HB4,A,329,1595,11,1061,1.5,0,29.6446,0.3711,1.7051,0,2,2.60.120.330,PF03171 PF14226,1.21.3.1,no
+14,"broad set (100 proteins, new)",C-alpha 8 A,ISOPENICILLIN N SYNTHASE,P05326,109,1HB3,A,1HB4,A,329,1611,17,864,1.5,0,16.8270,1.0103,1.6959,0,2,2.60.120.330,PF03171 PF14226,1.21.3.1,no
+14,"broad set (100 proteins, new)",heavy atom 4.5 A,ISOPENICILLIN N SYNTHASE,P05326,109,1HB3,A,1HB4,A,329,1599,14,1065,1.5,0,29.7564,0.4705,1.7051,0,2,2.60.120.330,PF03171 PF14226,1.21.3.1,no
+15,"broad set (100 proteins, new)",C-alpha 8 A,Metallothiol transferase FosB,Q739M9,111,4JH1,A,4JH2,A,138,576,7,263,1.55,0,5.3111,1.3180,1.6959,0,3,3.10.180.10,PF00903,-,no
+15,"broad set (100 proteins, new)",heavy atom 4.5 A,Metallothiol transferase FosB,Q739M9,111,4JH1,A,4JH2,A,138,589,19,362,1.55,0,10.4817,1.8127,1.7051,1,3,3.10.180.10,PF00903,-,no
+16,"broad set (100 proteins, new)",C-alpha 8 A,Caspase-6,P55212,113,4N6G,A,4N7J,A,256,1269,22,719,2.142,0,22.3001,0.9865,1.6959,0,3,3.40.50.1460,PF00656,3.4.22.59,no
+16,"broad set (100 proteins, new)",heavy atom 4.5 A,Caspase-6,P55212,113,4N6G,A,4N7J,A,256,1222,51,834,2.142,0,36.8382,1.3844,1.7051,0,3,3.40.50.1460,PF00656,3.4.22.59,no
+17,"broad set (100 proteins, new)",C-alpha 8 A,Caspase-6,P55212,113,4N6G,A,4N7M,A,256,1274,27,713,2.142,0,22.1140,1.2209,1.6959,0,3,3.40.50.1460,PF00656,3.4.22.59,no
+17,"broad set (100 proteins, new)",heavy atom 4.5 A,Caspase-6,P55212,113,4N6G,A,4N7M,A,256,1216,38,810,2.142,0,35.7781,1.0621,1.7051,0,3,3.40.50.1460,PF00656,3.4.22.59,no
+18,"broad set (100 proteins, new)",C-alpha 8 A,Caspase-6,P55212,113,4N7J,A,4N7M,A,256,1274,23,711,2.125,0,21.7819,1.0559,1.6959,0,3,3.40.50.1460,PF00656,3.4.22.59,no
+18,"broad set (100 proteins, new)",heavy atom 4.5 A,Caspase-6,P55212,113,4N7J,A,4N7M,A,256,1220,33,811,2.125,0,35.3905,0.9325,1.7051,0,3,3.40.50.1460,PF00656,3.4.22.59,no
+19,"broad set (100 proteins, new)",C-alpha 8 A,Aromatic peroxygenase,B9W4V6,116,6EKX,A,6EKY,A,324,1672,21,970,1.23,0,15.5337,1.3519,1.6959,0,1,1.10.489.10,PF01328,1.11.2.1,no
+19,"broad set (100 proteins, new)",heavy atom 4.5 A,Aromatic peroxygenase,B9W4V6,116,6EKX,A,6EKY,A,324,1617,28,1031,1.23,0,23.7596,1.1785,1.7051,0,1,1.10.489.10,PF01328,1.11.2.1,no
+20,"broad set (100 proteins, new)",C-alpha 8 A,"cAMP-specific 3',5'-cyclic phosphodiesterase 4D",Q08499,118,6IMB,A,6IMD,A,324,1572,7,872,1.549,0,17.5968,0.3978,1.6959,0,1,1.10.1300.10,PF00233,3.1.4.53,no
+20,"broad set (100 proteins, new)",heavy atom 4.5 A,"cAMP-specific 3',5'-cyclic phosphodiesterase 4D",Q08499,118,6IMB,A,6IMD,A,324,1623,9,878,1.549,0,25.4042,0.3543,1.7051,0,1,1.10.1300.10,PF00233,3.1.4.53,no
+21,"broad set (100 proteins, new)",C-alpha 8 A,Egg-lysin,P04552,120,5II7,A,5II8,A,131,561,2,265,1.66,0,5.7957,0.3451,1.6959,0,1,1.20.150.10,-,-,no
+21,"broad set (100 proteins, new)",heavy atom 4.5 A,Egg-lysin,P04552,120,5II7,A,5II8,A,131,590,5,301,1.66,0,9.4269,0.5304,1.7051,0,1,1.20.150.10,-,-,no
+22,"broad set (100 proteins, new)",C-alpha 8 A,"N-ACETYLLACTOSAMINIDE ALPHA-1,3-GALACTOSYLTRANSFERASE",P14769,125,1GX4,A,1O7Q,A,287,1376,16,765,1.46,1,22.7419,0.7035,1.6959,0,3,3.90.550.10,-,2.4.1.151 2.4.1.87,no
+22,"broad set (100 proteins, new)",heavy atom 4.5 A,"N-ACETYLLACTOSAMINIDE ALPHA-1,3-GALACTOSYLTRANSFERASE",P14769,125,1GX4,A,1O7Q,A,287,1409,31,900,1.46,1,32.8834,0.9427,1.7051,0,3,3.90.550.10,-,2.4.1.151 2.4.1.87,no
+23,"broad set (100 proteins, new)",C-alpha 8 A,Inositol hexakisphosphate and diphosphoinositol-pentakisphosphate kinase 2,O43314,155,4HN2,A,4NZM,A,325,1547,19,815,2.0,1,35.8345,0.5302,1.6959,0,3,3.30.470.20 3.40.50.11950,PF18086,2.7.4.21 2.7.4.24,no
+23,"broad set (100 proteins, new)",heavy atom 4.5 A,Inositol hexakisphosphate and diphosphoinositol-pentakisphosphate kinase 2,O43314,155,4HN2,A,4NZM,A,325,1542,28,1056,2.0,1,56.7151,0.4937,1.7051,0,3,3.30.470.20 3.40.50.11950,PF18086,2.7.4.21 2.7.4.24,no
+24,"broad set (100 proteins, new)",C-alpha 8 A,Carotenoid oxygenase 1,Q7S860,169,5U8Y,A,6B86,A,497,2573,25,1472,2.5,1,92.9904,0.2688,1.6959,0,unassigned,-,PF03055,-,no
+24,"broad set (100 proteins, new)",heavy atom 4.5 A,Carotenoid oxygenase 1,Q7S860,169,5U8Y,A,6B86,A,497,2473,50,1893,2.5,1,145.2424,0.3443,1.7051,0,unassigned,-,PF03055,-,no
+25,"broad set (100 proteins, new)",C-alpha 8 A,Bacteriophytochrome,Q9RZA4,171,2O9B,A,4Q0H,A,315,1522,27,849,2.15,1,41.6166,0.6488,1.6959,0,3,3.30.450.20 3.30.450.40,PF01590 PF08446,2.7.13.3,no
+25,"broad set (100 proteins, new)",heavy atom 4.5 A,Bacteriophytochrome,Q9RZA4,171,2O9B,A,4Q0H,A,315,1507,52,1043,2.15,1,62.3436,0.8341,1.7051,0,3,3.30.450.20 3.30.450.40,PF01590 PF08446,2.7.13.3,no
+26,"broad set (100 proteins, new)",C-alpha 8 A,ADP-ribose pyrophosphatase,Q5SKW5,180,3X0I,A,3X0J,A,157,732,3,346,0.92,0,4.4259,0.6778,1.6959,0,3,3.90.79.10,PF00293,3.6.1.13,no
+26,"broad set (100 proteins, new)",heavy atom 4.5 A,ADP-ribose pyrophosphatase,Q5SKW5,180,3X0I,A,3X0J,A,157,694,10,477,0.92,0,8.8116,1.1349,1.7051,0,3,3.90.79.10,PF00293,3.6.1.13,no
+27,"broad set (100 proteins, new)",C-alpha 8 A,Cysteine synthase B,P9WP53,182,3DKI,A,3FGP,A,310,1643,52,960,2.1,1,45.3829,1.1458,1.6959,0,3,3.40.50.1100,PF00291,2.5.1.113 2.5.1.65,no
+27,"broad set (100 proteins, new)",heavy atom 4.5 A,Cysteine synthase B,P9WP53,182,3DKI,A,3FGP,A,310,1521,60,1024,2.1,1,59.0631,1.0159,1.7051,0,3,3.40.50.1100,PF00291,2.5.1.113 2.5.1.65,no
+28,"broad set (100 proteins, new)",C-alpha 8 A,Phytanoyl-CoA dioxygenase family protein (AFU_orthologue AFUA_8G00230),Q5AR53,200,5DAV,A,7OLT,A,288,1405,18,781,1.8,1,29.7057,0.6059,1.6959,0,2,2.60.120.620,PF05721,1.14.11.81,no
+28,"broad set (100 proteins, new)",heavy atom 4.5 A,Phytanoyl-CoA dioxygenase family protein (AFU_orthologue AFUA_8G00230),Q5AR53,200,5DAV,A,7OLT,A,288,1362,26,954,1.8,1,44.4243,0.5853,1.7051,0,2,2.60.120.620,PF05721,1.14.11.81,no
+29,"broad set (100 proteins, new)",C-alpha 8 A,"3-hydroxyanthranilate 3,4-dioxygenase",Q1LCS4,203,4L2N,A,4R52,A,174,819,11,389,1.74,1,14.1661,0.7765,1.6959,0,2,2.60.120.10,PF06052,1.13.11.6,no
+29,"broad set (100 proteins, new)",heavy atom 4.5 A,"3-hydroxyanthranilate 3,4-dioxygenase",Q1LCS4,203,4L2N,A,4R52,A,174,774,21,533,1.74,1,23.7799,0.8831,1.7051,0,2,2.60.120.10,PF06052,1.13.11.6,no
+30,"broad set (100 proteins, new)",C-alpha 8 A,Esterase/lipase,Q0GMU2,204,3H17,A,3H18,A,292,1553,36,881,2.5,0,35.4195,1.0164,1.6959,0,3,3.40.50.1820,-,-,no
+30,"broad set (100 proteins, new)",heavy atom 4.5 A,Esterase/lipase,Q0GMU2,204,3H17,A,3H18,A,292,1468,57,1024,2.5,0,58.3911,0.9762,1.7051,0,3,3.40.50.1820,-,-,no
+31,"broad set (100 proteins, new)",C-alpha 8 A,BOTULINUM NEUROTOXIN TYPE B,P10844,208,1G9A,A,1G9B,A,1287,6366,97,3679,2.1,0,110.6845,0.8764,1.6959,0,mixed,1.20.1120.10 2.60.120.200 2.80.10.50 3.90.1240.10,PF01742 PF07951 PF07952 PF07953,3.4.24.69,no
+31,"broad set (100 proteins, new)",heavy atom 4.5 A,BOTULINUM NEUROTOXIN TYPE B,P10844,208,1G9A,A,1G9B,A,1287,6356,137,4412,2.1,0,189.1279,0.7244,1.7051,0,mixed,1.20.1120.10 2.60.120.200 2.80.10.50 3.90.1240.10,PF01742 PF07951 PF07952 PF07953,3.4.24.69,no
+32,"broad set (100 proteins, new)",C-alpha 8 A,BOTULINUM NEUROTOXIN TYPE B,P10844,208,1G9A,A,1G9D,A,1287,6406,157,3761,2.2,0,121.6572,1.2905,1.6959,0,mixed,1.20.1120.10 2.60.120.200 2.80.10.50 3.90.1240.10,PF01742 PF07951 PF07952 PF07953,3.4.24.69,no
+32,"broad set (100 proteins, new)",heavy atom 4.5 A,BOTULINUM NEUROTOXIN TYPE B,P10844,208,1G9A,A,1G9D,A,1287,6396,211,4533,2.2,0,208.6832,1.0111,1.7051,0,mixed,1.20.1120.10 2.60.120.200 2.80.10.50 3.90.1240.10,PF01742 PF07951 PF07952 PF07953,3.4.24.69,no
+33,"broad set (100 proteins, new)",C-alpha 8 A,BOTULINUM NEUROTOXIN TYPE B,P10844,208,1G9B,A,1G9D,A,1287,6402,160,3764,2.2,0,121.7543,1.3141,1.6959,0,mixed,1.20.1120.10 2.60.120.200 2.80.10.50 3.90.1240.10,PF01742 PF07951 PF07952 PF07953,3.4.24.69,no
+33,"broad set (100 proteins, new)",heavy atom 4.5 A,BOTULINUM NEUROTOXIN TYPE B,P10844,208,1G9B,A,1G9D,A,1287,6387,208,4540,2.2,0,209.0054,0.9952,1.7051,0,mixed,1.20.1120.10 2.60.120.200 2.80.10.50 3.90.1240.10,PF01742 PF07951 PF07952 PF07953,3.4.24.69,no
+34,"broad set (100 proteins, new)",C-alpha 8 A,Arachidonate 5-lipoxygenase,P09917,210,3O8Y,A,7TTK,A,676,3444,74,2002,2.389,1,116.6956,0.6341,1.6959,0,mixed,1.20.245.10 2.60.60.20 3.10.450.60,PF00305 PF01477,1.13.11.34,no
+34,"broad set (100 proteins, new)",heavy atom 4.5 A,Arachidonate 5-lipoxygenase,P09917,210,3O8Y,A,7TTK,A,676,3501,118,2391,2.389,1,169.4856,0.6962,1.7051,0,mixed,1.20.245.10 2.60.60.20 3.10.450.60,PF00305 PF01477,1.13.11.34,no
+35,"broad set (100 proteins, new)",C-alpha 8 A,Beta-glucosidase,Q8T0W7,216,3VIM,A,3VIN,A,472,2500,14,1426,1.13,0,21.2396,0.6591,1.6959,0,3,3.20.20.80,-,3.2.1.21,no
+35,"broad set (100 proteins, new)",heavy atom 4.5 A,Beta-glucosidase,Q8T0W7,216,3VIM,A,3VIN,A,472,2471,10,1582,1.13,0,33.9473,0.2946,1.7051,0,3,3.20.20.80,-,3.2.1.21,no
+36,"broad set (100 proteins, new)",C-alpha 8 A,"Ferritin heavy chain, N-terminally processed",P02794,222,9VOD,A,9VOE,A,172,803,3,386,2.0,0,10.8011,0.2778,1.6959,0,not yet classified,-,PF00210,1.16.3.1,no
+36,"broad set (100 proteins, new)",heavy atom 4.5 A,"Ferritin heavy chain, N-terminally processed",P02794,222,9VOD,A,9VOE,A,172,817,5,407,2.0,0,16.2455,0.3078,1.7051,0,not yet classified,-,PF00210,1.16.3.1,no
+37,"broad set (100 proteins, new)",C-alpha 8 A,Fructose-bisphosphate aldolase class 2,P0AB71,237,5GK3,A,5GK4,A,329,1698,27,962,2.0,1,42.2979,0.6383,1.6959,0,3,3.20.20.70,PF01116,4.1.2.13,no
+37,"broad set (100 proteins, new)",heavy atom 4.5 A,Fructose-bisphosphate aldolase class 2,P0AB71,237,5GK3,A,5GK4,A,329,1634,33,1009,2.0,1,54.1909,0.6090,1.7051,0,3,3.20.20.70,PF01116,4.1.2.13,no
+38,"broad set (100 proteins, new)",C-alpha 8 A,Macrophage migration inhibitory factor,P14174,240,9JIY,A,9JIZ,A,114,510,4,248,1.3,0,4.1782,0.9573,1.6959,0,not yet classified,-,-,5.3.2.1 5.3.3.12,no
+38,"broad set (100 proteins, new)",heavy atom 4.5 A,Macrophage migration inhibitory factor,P14174,240,9JIY,A,9JIZ,A,114,490,7,300,1.3,0,7.2676,0.9632,1.7051,0,not yet classified,-,-,5.3.2.1 5.3.3.12,no
+39,"broad set (100 proteins, new)",C-alpha 8 A,Hydrogenase expression/formation protein HypE,Q5JII7,259,2Z1E,A,2Z1F,A,296,1578,19,906,1.7,0,20.3974,0.9315,1.6959,0,3,3.30.1330.10 3.90.650.10,PF00586 PF02769,-,no
+39,"broad set (100 proteins, new)",heavy atom 4.5 A,Hydrogenase expression/formation protein HypE,Q5JII7,259,2Z1E,A,2Z1F,A,296,1407,29,982,1.7,0,31.6450,0.9164,1.7051,0,3,3.30.1330.10 3.90.650.10,PF00586 PF02769,-,no
+40,"broad set (100 proteins, new)",C-alpha 8 A,Lactoylglutathione lyase,Q04760,261,9KEG,A,9KEI,A,176,753,5,347,1.81,1,13.2943,0.3761,1.6959,0,not yet classified,-,PF00903,4.4.1.5,no
+40,"broad set (100 proteins, new)",heavy atom 4.5 A,Lactoylglutathione lyase,Q04760,261,9KEG,A,9KEI,A,176,736,13,461,1.81,1,21.6208,0.6013,1.7051,0,not yet classified,-,PF00903,4.4.1.5,no
+41,"broad set (100 proteins, new)",C-alpha 8 A,Bifunctional glutamate/proline--tRNA ligase,P07814,290,7F99,A,7F9C,A,484,2445,41,1297,2.196,0,41.8327,0.9801,1.6959,0,not yet classified,-,PF00587 PF03129 PF09180,6.1.1.15 6.1.1.17,no
+41,"broad set (100 proteins, new)",heavy atom 4.5 A,Bifunctional glutamate/proline--tRNA ligase,P07814,290,7F99,A,7F9C,A,484,2388,70,1640,2.196,0,75.2846,0.9298,1.7051,0,not yet classified,-,PF00587 PF03129 PF09180,6.1.1.15 6.1.1.17,no
+42,"broad set (100 proteins, new)",C-alpha 8 A,"ATP synthase subunit 9, mitochondrial",P61829,294,4F4S,A,5BPS,A,73,333,2,120,2.1,1,5.6729,0.3526,1.6959,0,1,1.20.20.10,PF00137,-,no
+42,"broad set (100 proteins, new)",heavy atom 4.5 A,"ATP synthase subunit 9, mitochondrial",P61829,294,4F4S,A,5BPS,A,73,307,1,132,2.1,1,7.6136,0.1313,1.7051,0,1,1.20.20.10,PF00137,-,no
+43,"broad set (100 proteins, new)",C-alpha 8 A,PROTEIN (XYLANASE),P56588,298,1B31,A,1BG4,A,301,1606,16,923,1.75,1,33.8572,0.4726,1.6959,0,3,3.20.20.80,PF00331,3.2.1.8,no
+43,"broad set (100 proteins, new)",heavy atom 4.5 A,PROTEIN (XYLANASE),P56588,298,1B31,A,1BG4,A,301,1562,31,994,1.75,1,44.6650,0.6941,1.7051,0,3,3.20.20.80,PF00331,3.2.1.8,no
+44,"broad set (100 proteins, new)",C-alpha 8 A,MULTIFUNCTIONAL 2-OXOGLUTARATE METABOLISM ENZYME,A0R2B1,299,3ZHQ,A,3ZHR,A,811,4173,71,2407,2.5,0,96.7705,0.7337,1.6959,0,mixed,1.10.287.1150 3.40.50.11610 3.40.50.12470 3.40.50.970,PF00676 PF02779 PF16870,1.2.4.2 2.2.1.5 2.3.1.61 4.1.1.71,no
+44,"broad set (100 proteins, new)",heavy atom 4.5 A,MULTIFUNCTIONAL 2-OXOGLUTARATE METABOLISM ENZYME,A0R2B1,299,3ZHQ,A,3ZHR,A,811,4096,108,2730,2.5,0,155.6715,0.6938,1.7051,0,mixed,1.10.287.1150 3.40.50.11610 3.40.50.12470 3.40.50.970,PF00676 PF02779 PF16870,1.2.4.2 2.2.1.5 2.3.1.61 4.1.1.71,no
+45,"broad set (100 proteins, new)",C-alpha 8 A,"Hydrolase, NUDIX family protein",A0QUZ2,300,5GGC,A,5GGD,A,289,1477,23,803,1.85,0,20.1548,1.1412,1.6959,0,unassigned,-,PF00293 PF00300,3.6.1.58 3.6.1.61 3.6.1.69,no
+45,"broad set (100 proteins, new)",heavy atom 4.5 A,"Hydrolase, NUDIX family protein",A0QUZ2,300,5GGC,A,5GGD,A,289,1407,28,951,1.85,0,34.1073,0.8209,1.7051,0,unassigned,-,PF00293 PF00300,3.6.1.58 3.6.1.61 3.6.1.69,no
+46,"broad set (100 proteins, new)",C-alpha 8 A,Polyhedrin,P11041,303,5EXY,A,5EXZ,A,247,1188,11,606,1.9,0,15.7716,0.6975,1.6959,0,unassigned,-,PF05865,-,no
+46,"broad set (100 proteins, new)",heavy atom 4.5 A,Polyhedrin,P11041,303,5EXY,A,5EXZ,A,247,1113,23,717,1.9,0,26.6487,0.8631,1.7051,0,unassigned,-,PF05865,-,no
+47,"broad set (100 proteins, new)",C-alpha 8 A,Polyhedrin,P11041,303,5EXY,A,5GQM,A,247,1187,15,605,1.68,1,21.0946,0.7111,1.6959,0,unassigned,-,PF05865,-,no
+47,"broad set (100 proteins, new)",heavy atom 4.5 A,Polyhedrin,P11041,303,5EXY,A,5GQM,A,247,1113,17,714,1.68,1,30.5205,0.5570,1.7051,0,unassigned,-,PF05865,-,no
+48,"broad set (100 proteins, new)",C-alpha 8 A,Polyhedrin,P11041,303,5EXZ,A,5GQM,A,247,1185,12,607,1.9,1,24.8230,0.4834,1.6959,0,unassigned,-,PF05865,-,no
+48,"broad set (100 proteins, new)",heavy atom 4.5 A,Polyhedrin,P11041,303,5EXZ,A,5GQM,A,247,1117,26,714,1.9,1,35.7069,0.7282,1.7051,0,unassigned,-,PF05865,-,no
+49,"broad set (100 proteins, new)",C-alpha 8 A,Glucosyl-3-phosphoglycerate synthase,P9WMW9,305,4Y6N,A,4Y6U,A,280,1372,26,747,2.348,0,26.8993,0.9666,1.6959,0,3,3.90.550.10,PF00535,2.4.1.266,no
+49,"broad set (100 proteins, new)",heavy atom 4.5 A,Glucosyl-3-phosphoglycerate synthase,P9WMW9,305,4Y6N,A,4Y6U,A,280,1356,51,924,2.348,0,47.2744,1.0788,1.7051,0,3,3.90.550.10,PF00535,2.4.1.266,no
+50,"broad set (100 proteins, new)",C-alpha 8 A,Beta-D-glucan exohydrolase isoenzyme ExoI,Q9XEI3,308,3WLQ,A,3WLR,A,607,3394,62,2124,2.21,0,69.2049,0.8959,1.6959,0,3,3.20.20.300 3.40.50.1700,-,-,no
+50,"broad set (100 proteins, new)",heavy atom 4.5 A,Beta-D-glucan exohydrolase isoenzyme ExoI,Q9XEI3,308,3WLQ,A,3WLR,A,607,3174,60,2228,2.21,0,103.3035,0.5808,1.7051,0,3,3.20.20.300 3.40.50.1700,-,-,no
+51,"broad set (100 proteins, new)",C-alpha 8 A,Viral rhodopsin OLPVR1,F2Y337,313,9IN7,A,9IN8,A,223,1043,9,521,1.34,0,9.0358,0.9960,1.6959,0,not yet classified,-,-,-,no
+51,"broad set (100 proteins, new)",heavy atom 4.5 A,Viral rhodopsin OLPVR1,F2Y337,313,9IN7,A,9IN8,A,223,1125,7,584,1.34,0,14.5570,0.4809,1.7051,0,not yet classified,-,-,-,no
+52,"broad set (100 proteins, new)",C-alpha 8 A,Protein Mdm4,O15151,316,7C3Y,A,7C44,A,96,416,5,180,1.65,1,6.1411,0.8142,1.6959,0,1,1.10.245.10,-,-,no
+52,"broad set (100 proteins, new)",heavy atom 4.5 A,Protein Mdm4,O15151,316,7C3Y,A,7C44,A,96,409,3,222,1.65,1,9.2886,0.3230,1.7051,0,1,1.10.245.10,-,-,no
+53,"broad set (100 proteins, new)",C-alpha 8 A,Beta-lactamase CTX-M-14,H6UQI0,322,4UA7,A,4UAA,A,262,1387,14,809,0.89,0,10.1258,1.3826,1.6959,0,3,3.40.710.10,-,3.5.2.6,no
+53,"broad set (100 proteins, new)",heavy atom 4.5 A,Beta-lactamase CTX-M-14,H6UQI0,322,4UA7,A,4UAA,A,262,1316,14,825,0.89,0,14.9175,0.9385,1.7051,0,3,3.40.710.10,-,3.5.2.6,no
+54,"broad set (100 proteins, new)",C-alpha 8 A,DNA polymerase IV,Q47155,343,5YUU,A,5YUV,A,342,1694,21,886,2.06,0,25.8940,0.8110,1.6959,0,mixed,1.10.150.20 3.30.1490.100 3.30.70.270 3.40.1170.60,PF00817 PF11799 PF21999,2.7.7.7,no
+54,"broad set (100 proteins, new)",heavy atom 4.5 A,DNA polymerase IV,Q47155,343,5YUU,A,5YUV,A,342,1633,50,1031,2.06,0,42.9523,1.1641,1.7051,0,mixed,1.10.150.20 3.30.1490.100 3.30.70.270 3.40.1170.60,PF00817 PF11799 PF21999,2.7.7.7,no
+55,"broad set (100 proteins, new)",C-alpha 8 A,DNA polymerase IV,Q47155,343,5YUU,A,5YUW,A,342,1696,18,884,2.124,0,27.0623,0.6651,1.6959,0,mixed,1.10.150.20 3.30.1490.100 3.30.70.270 3.40.1170.60,PF00817 PF11799 PF21999,2.7.7.7,no
+55,"broad set (100 proteins, new)",heavy atom 4.5 A,DNA polymerase IV,Q47155,343,5YUU,A,5YUW,A,342,1626,38,1008,2.124,0,43.9558,0.8645,1.7051,0,mixed,1.10.150.20 3.30.1490.100 3.30.70.270 3.40.1170.60,PF00817 PF11799 PF21999,2.7.7.7,no
+56,"broad set (100 proteins, new)",C-alpha 8 A,DNA polymerase IV,Q47155,343,5YUV,A,5YUW,A,342,1696,21,891,2.124,0,27.2766,0.7699,1.6959,0,mixed,1.10.150.20 3.30.1490.100 3.30.70.270 3.40.1170.60,PF00817 PF11799 PF21999,2.7.7.7,no
+56,"broad set (100 proteins, new)",heavy atom 4.5 A,DNA polymerase IV,Q47155,343,5YUV,A,5YUW,A,342,1637,50,1033,2.124,0,45.0460,1.1100,1.7051,0,mixed,1.10.150.20 3.30.1490.100 3.30.70.270 3.40.1170.60,PF00817 PF11799 PF21999,2.7.7.7,no
+57,"broad set (100 proteins, new)",C-alpha 8 A,Uric acid degradation bifunctional protein,Q45697,344,7CMN,A,7CMQ,A,300,1411,19,729,1.65,1,24.8714,0.7639,1.6959,0,not yet classified,-,PF01014,1.7.3.3 4.1.1.97,no
+57,"broad set (100 proteins, new)",heavy atom 4.5 A,Uric acid degradation bifunctional protein,Q45697,344,7CMN,A,7CMQ,A,300,1346,23,938,1.65,1,39.2466,0.5860,1.7051,0,not yet classified,-,PF01014,1.7.3.3 4.1.1.97,no
+58,"broad set (100 proteins, new)",C-alpha 8 A,Serine protease NS3,Q32ZE1,350,6ADX,A,6ADY,A,428,2124,30,1200,1.9,0,31.2308,0.9606,1.6959,0,3,3.40.50.300,PF07652 PF20907,3.4.21.91 3.6.1.15 3.6.4.13,yes
+58,"broad set (100 proteins, new)",heavy atom 4.5 A,Serine protease NS3,Q32ZE1,350,6ADX,A,6ADY,A,428,2050,41,1384,1.9,0,51.4391,0.7971,1.7051,0,3,3.40.50.300,PF07652 PF20907,3.4.21.91 3.6.1.15 3.6.4.13,yes
+59,"broad set (100 proteins, new)",C-alpha 8 A,COXSACKIE VIRUS AND ADENOVIRUS RECEPTOR,P78310,369,1EAJ,A,1F5W,A,124,615,5,306,1.7,0,6.8892,0.7258,1.6959,0,2,2.60.40.10,PF07686,-,yes
+59,"broad set (100 proteins, new)",heavy atom 4.5 A,COXSACKIE VIRUS AND ADENOVIRUS RECEPTOR,P78310,369,1EAJ,A,1F5W,A,124,571,10,406,1.7,0,13.0834,0.7643,1.7051,0,2,2.60.40.10,PF07686,-,yes
+60,"broad set (100 proteins, new)",C-alpha 8 A,Ammonia channel,P69681,380,2NMR,A,3C1G,A,363,2125,68,1306,2.3,1,71.3705,0.9528,1.6959,0,1,1.10.3430.10,PF00909,-,no
+60,"broad set (100 proteins, new)",heavy atom 4.5 A,Ammonia channel,P69681,380,2NMR,A,3C1G,A,363,1924,65,1265,2.3,1,84.1531,0.7724,1.7051,0,1,1.10.3430.10,PF00909,-,no
+61,"broad set (100 proteins, new)",C-alpha 8 A,"DNA primase, single-stranded DNA-binding protein chimera",P0ABS5,381,6CBS,A,6CBT,A,140,592,11,285,2.1,1,13.4730,0.8164,1.6959,0,1,1.10.860.10,PF08278,2.7.7.101,no
+61,"broad set (100 proteins, new)",heavy atom 4.5 A,"DNA primase, single-stranded DNA-binding protein chimera",P0ABS5,381,6CBS,A,6CBT,A,140,638,17,324,2.1,1,18.6879,0.9097,1.7051,0,1,1.10.860.10,PF08278,2.7.7.101,no
+62,"broad set (100 proteins, new)",C-alpha 8 A,General control protein GCN4,P03069,385,3I1G,A,3M48,A,30,111,0,27,1.6,1,0.8884,0.0000,1.6959,0,unassigned,-,-,-,no
+62,"broad set (100 proteins, new)",heavy atom 4.5 A,General control protein GCN4,P03069,385,3I1G,A,3M48,A,30,110,1,28,1.6,1,1.1305,0.8846,1.7051,0,unassigned,-,-,-,no
+63,"broad set (100 proteins, new)",C-alpha 8 A,sugar kinase protein,Q2KDX6,392,4E3A,A,4LBG,A,320,1693,40,980,1.63,1,32.9536,1.2138,1.6959,0,3,3.40.1190.20,PF00294,-,no
+63,"broad set (100 proteins, new)",heavy atom 4.5 A,sugar kinase protein,Q2KDX6,392,4E3A,A,4LBG,A,320,1582,47,1055,1.63,1,43.5167,1.0800,1.7051,0,3,3.40.1190.20,PF00294,-,no
+64,"broad set (100 proteins, new)",C-alpha 8 A,Transaldolase,Q5F6E9,393,6ZWJ,A,6ZX4,A,351,1766,8,996,1.35,0,17.3995,0.4598,1.6959,0,3,3.20.20.70,PF00923,2.2.1.2,no
+64,"broad set (100 proteins, new)",heavy atom 4.5 A,Transaldolase,Q5F6E9,393,6ZWJ,A,6ZX4,A,351,1756,13,1043,1.35,0,26.1844,0.4965,1.7051,0,3,3.20.20.70,PF00923,2.2.1.2,no
+65,"broad set (100 proteins, new)",C-alpha 8 A,Malate dehydrogenase,P10584,402,1Y7T,A,2CVQ,A,327,1694,34,946,2.08,0,28.0513,1.2121,1.6959,0,3,3.40.50.720 3.90.110.10,PF00056 PF02866,1.1.1.37,yes
+65,"broad set (100 proteins, new)",heavy atom 4.5 A,Malate dehydrogenase,P10584,402,1Y7T,A,2CVQ,A,327,1618,47,1023,2.08,0,43.2314,1.0872,1.7051,0,3,3.40.50.720 3.90.110.10,PF00056 PF02866,1.1.1.37,yes
+66,"broad set (100 proteins, new)",C-alpha 8 A,Gamma-enolase,P09104,406,3UJE,A,3UJF,A,433,2371,57,1469,2.1,0,44.1956,1.2897,1.6959,0,3,3.20.20.120 3.30.390.10,PF00113 PF03952,4.2.1.11,no
+66,"broad set (100 proteins, new)",heavy atom 4.5 A,Gamma-enolase,P09104,406,3UJE,A,3UJF,A,433,2269,60,1576,2.1,0,67.5579,0.8881,1.7051,0,3,3.20.20.120 3.30.390.10,PF00113 PF03952,4.2.1.11,no
+67,"broad set (100 proteins, new)",C-alpha 8 A,Gamma-enolase,P09104,406,3UJE,A,3UJR,A,433,2367,40,1459,1.55,0,29.4637,1.3576,1.6959,0,3,3.20.20.120 3.30.390.10,PF00113 PF03952,4.2.1.11,no
+67,"broad set (100 proteins, new)",heavy atom 4.5 A,Gamma-enolase,P09104,406,3UJE,A,3UJR,A,433,2263,42,1527,1.55,0,44.2141,0.9499,1.7051,0,3,3.20.20.120 3.30.390.10,PF00113 PF03952,4.2.1.11,no
+68,"broad set (100 proteins, new)",C-alpha 8 A,Gamma-enolase,P09104,406,3UJF,A,3UJR,A,433,2379,65,1488,2.1,0,44.7672,1.4520,1.6959,0,3,3.20.20.120 3.30.390.10,PF00113 PF03952,4.2.1.11,no
+68,"broad set (100 proteins, new)",heavy atom 4.5 A,Gamma-enolase,P09104,406,3UJF,A,3UJR,A,433,2274,64,1593,2.1,0,68.2867,0.9372,1.7051,0,3,3.20.20.120 3.30.390.10,PF00113 PF03952,4.2.1.11,no
+69,"broad set (100 proteins, new)",C-alpha 8 A,Beta-lactamase,P24735,411,6UQS,A,6UR3,A,363,1912,19,1084,1.423,0,19.9657,0.9516,1.6959,0,3,3.40.710.10,PF00144,3.5.2.6,no
+69,"broad set (100 proteins, new)",heavy atom 4.5 A,Beta-lactamase,P24735,411,6UQS,A,6UR3,A,363,1847,34,1250,1.423,0,33.0586,1.0285,1.7051,0,3,3.40.710.10,PF00144,3.5.2.6,no
+70,"broad set (100 proteins, new)",C-alpha 8 A,Beta-lactamase,P00811,431,1PI4,A,2FFY,A,358,1887,15,1116,1.39,1,31.5352,0.4757,1.6959,0,3,3.40.710.10,PF00144,3.5.2.6,no
+70,"broad set (100 proteins, new)",heavy atom 4.5 A,Beta-lactamase,P00811,431,1PI4,A,2FFY,A,358,1824,30,1233,1.39,1,42.8559,0.7000,1.7051,0,3,3.40.710.10,PF00144,3.5.2.6,no
+71,"broad set (100 proteins, new)",C-alpha 8 A,"Fatty acid-binding protein, adipocyte",P15090,433,7FYQ,A,7G1H,A,133,622,0,247,1.12,0,3.6524,0.0000,1.6959,0,2,2.40.128.20,PF00061,-,no
+71,"broad set (100 proteins, new)",heavy atom 4.5 A,"Fatty acid-binding protein, adipocyte",P15090,433,7FYQ,A,7G1H,A,133,593,8,409,1.12,0,8.7141,0.9180,1.7051,0,2,2.40.128.20,PF00061,-,no
+72,"broad set (100 proteins, new)",C-alpha 8 A,Myeloid cell surface antigen CD33,P20138,443,6D49,A,6D4A,A,123,588,7,297,1.801,0,7.1944,0.9730,1.6959,0,2,2.60.40.10,PF07686,-,yes
+72,"broad set (100 proteins, new)",heavy atom 4.5 A,Myeloid cell surface antigen CD33,P20138,443,6D49,A,6D4A,A,123,555,17,381,1.801,0,13.1950,1.2884,1.7051,0,2,2.60.40.10,PF07686,-,yes
+73,"broad set (100 proteins, new)",C-alpha 8 A,Thermolysin,P43133,454,5WR5,A,5WR6,A,316,1724,28,1038,2.3,0,36.1002,0.7756,1.6959,0,mixed,1.10.390.10 3.10.170.10,PF01447 PF02868,3.4.24.27,no
+73,"broad set (100 proteins, new)",heavy atom 4.5 A,Thermolysin,P43133,454,5WR5,A,5WR6,A,316,1603,42,1039,2.3,0,51.3687,0.8176,1.7051,0,mixed,1.10.390.10 3.10.170.10,PF01447 PF02868,3.4.24.27,no
+74,"broad set (100 proteins, new)",C-alpha 8 A,Ras-related protein Ral-A,P11233,458,6P0J,B,6P0O,B,168,823,10,425,1.54,0,8.5206,1.1736,1.6959,0,3,3.40.50.300,PF00071,3.6.5.2,yes
+74,"broad set (100 proteins, new)",heavy atom 4.5 A,Ras-related protein Ral-A,P11233,458,6P0J,B,6P0O,B,168,813,10,511,1.54,0,14.6908,0.6807,1.7051,0,3,3.40.50.300,PF00071,3.6.5.2,yes
+75,"broad set (100 proteins, new)",C-alpha 8 A,64-kDa C-terminal product,O60216,472,8RO6,B,8RO7,B,60,257,5,123,2.2,0,3.9787,1.2567,1.6959,0,not yet classified,-,-,-,no
+75,"broad set (100 proteins, new)",heavy atom 4.5 A,64-kDa C-terminal product,O60216,472,8RO6,B,8RO7,B,60,249,8,148,2.2,0,6.8134,1.1742,1.7051,0,not yet classified,-,-,-,no
+76,"broad set (100 proteins, new)",C-alpha 8 A,VNG1446H,B0R5M0,474,2CC6,A,2CC7,A,64,304,1,146,1.8,0,3.5341,0.2830,1.6959,0,3,3.30.1660.10,PF07311,-,no
+76,"broad set (100 proteins, new)",heavy atom 4.5 A,VNG1446H,B0R5M0,474,2CC6,A,2CC7,A,64,271,4,187,1.8,0,6.4717,0.6181,1.7051,0,3,3.30.1660.10,PF07311,-,no
+77,"broad set (100 proteins, new)",C-alpha 8 A,Dihydrofolate reductase,P16184,489,3NZ9,X,3NZA,X,206,945,21,504,1.9,0,13.1170,1.6010,1.6959,0,3,3.40.430.10,PF00186,1.5.1.3,yes
+77,"broad set (100 proteins, new)",heavy atom 4.5 A,Dihydrofolate reductase,P16184,489,3NZ9,X,3NZA,X,206,961,49,633,1.9,0,23.5267,2.0827,1.7051,1,3,3.40.430.10,PF00186,1.5.1.3,yes
+78,"broad set (100 proteins, new)",C-alpha 8 A,Aldehyde dehydrogenase,G7VCG0,493,5EUY,A,5EXF,A,484,2632,48,1579,2.19,0,50.7071,0.9466,1.6959,0,3,3.40.309.10 3.40.605.10,PF00171,-,no
+78,"broad set (100 proteins, new)",heavy atom 4.5 A,Aldehyde dehydrogenase,G7VCG0,493,5EUY,A,5EXF,A,484,2435,82,1653,2.19,0,75.5573,1.0853,1.7051,0,3,3.40.309.10 3.40.605.10,PF00171,-,no
+79,"broad set (100 proteins, new)",C-alpha 8 A,INSULIN-LIKE GROWTH FACTOR I,P05019,494,1GZR,B,1H02,B,61,251,6,117,2.0,0,3.2739,1.8327,1.6959,1,1,1.10.100.10,PF00049,-,no
+79,"broad set (100 proteins, new)",heavy atom 4.5 A,INSULIN-LIKE GROWTH FACTOR I,P05019,494,1GZR,B,1H02,B,61,243,16,147,2.0,0,5.8675,2.7269,1.7051,1,1,1.10.100.10,PF00049,-,no
+80,"broad set (100 proteins, new)",C-alpha 8 A,3-hydroxy-3-methylglutaryl-coenzyme A reductase,P13702,498,1R7I,A,4I64,A,372,1929,48,1078,2.21,1,55.1905,0.8697,1.6959,0,3,3.30.70.420 3.90.770.10,PF00368,1.1.1.88,no
+80,"broad set (100 proteins, new)",heavy atom 4.5 A,3-hydroxy-3-methylglutaryl-coenzyme A reductase,P13702,498,1R7I,A,4I64,A,372,1795,71,1218,2.21,1,75.9877,0.9344,1.7051,0,3,3.30.70.420 3.90.770.10,PF00368,1.1.1.88,no
+81,"broad set (100 proteins, new)",C-alpha 8 A,"Beta-1,3-galactosyltransferase 5",Q9Y2C3,500,8ZWP,A,8ZWW,A,267,1287,9,699,1.87,0,17.8007,0.5056,1.6959,0,not yet classified,-,PF01762,-,no
+81,"broad set (100 proteins, new)",heavy atom 4.5 A,"Beta-1,3-galactosyltransferase 5",Q9Y2C3,500,8ZWP,A,8ZWW,A,267,1274,18,816,1.87,0,29.6861,0.6063,1.7051,0,not yet classified,-,PF01762,-,no
+82,"broad set (100 proteins, new)",C-alpha 8 A,"Beta-1,3-galactosyltransferase 5",Q9Y2C3,500,8ZWP,A,8ZX8,A,267,1282,8,697,2.4,0,26.0629,0.3070,1.6959,0,not yet classified,-,PF01762,-,no
+82,"broad set (100 proteins, new)",heavy atom 4.5 A,"Beta-1,3-galactosyltransferase 5",Q9Y2C3,500,8ZWP,A,8ZX8,A,267,1276,17,813,2.4,0,43.1674,0.3938,1.7051,0,not yet classified,-,PF01762,-,no
+83,"broad set (100 proteins, new)",C-alpha 8 A,"Beta-1,3-galactosyltransferase 5",Q9Y2C3,500,8ZWW,A,8ZX8,A,267,1288,15,705,2.4,0,26.3620,0.5690,1.6959,0,not yet classified,-,PF01762,-,no
+83,"broad set (100 proteins, new)",heavy atom 4.5 A,"Beta-1,3-galactosyltransferase 5",Q9Y2C3,500,8ZWW,A,8ZX8,A,267,1278,23,826,2.4,0,43.8576,0.5244,1.7051,0,not yet classified,-,PF01762,-,no
+84,"broad set (100 proteins, new)",C-alpha 8 A,Krueppel-like factor 4,Q60793,518,5KEA,A,5KEB,A,84,347,12,156,2.458,0,6.0837,1.9725,1.6959,1,unassigned,-,PF00096,-,no
+84,"broad set (100 proteins, new)",heavy atom 4.5 A,Krueppel-like factor 4,Q60793,518,5KEA,A,5KEB,A,84,334,19,171,2.458,0,9.4630,2.0078,1.7051,1,unassigned,-,PF00096,-,no
+85,"broad set (100 proteins, new)",C-alpha 8 A,150aa long hypothetical transcriptional regulator,F9VNT4,526,2PMH,A,2YX7,A,150,635,6,275,2.05,0,7.9791,0.7520,1.6959,0,mixed,1.10.10.10 3.30.70.920,PF01037 PF13412,-,no
+85,"broad set (100 proteins, new)",heavy atom 4.5 A,150aa long hypothetical transcriptional regulator,F9VNT4,526,2PMH,A,2YX7,A,150,629,20,372,2.05,0,15.3876,1.2997,1.7051,0,mixed,1.10.10.10 3.30.70.920,PF01037 PF13412,-,no
+86,"broad set (100 proteins, new)",C-alpha 8 A,Dihydrofolate reductase type 2,P00383,529,2GQV,A,2RH2,A,57,254,2,120,1.1,1,2.7481,0.7278,1.6959,0,2,2.30.30.60,-,1.5.1.3,no
+86,"broad set (100 proteins, new)",heavy atom 4.5 A,Dihydrofolate reductase type 2,P00383,529,2GQV,A,2RH2,A,57,230,1,151,1.1,1,4.2675,0.2343,1.7051,0,2,2.30.30.60,-,1.5.1.3,no
+87,"broad set (100 proteins, new)",C-alpha 8 A,Phospholipase A2,P59071,534,1SQZ,A,2G58,A,121,561,2,322,1.2,1,7.9283,0.2523,1.6959,0,1,1.20.90.10,PF00068,3.1.1.4,no
+87,"broad set (100 proteins, new)",heavy atom 4.5 A,Phospholipase A2,P59071,534,1SQZ,A,2G58,A,121,543,10,315,1.2,1,9.5608,1.0459,1.7051,0,1,1.20.90.10,PF00068,3.1.1.4,no
+88,"broad set (100 proteins, new)",C-alpha 8 A,ADENYLATE CYCLASE TYPE 10,Q96PN6,537,4CLS,A,4CLU,A,457,2292,61,1320,1.9,0,34.3539,1.7756,1.6959,1,3,3.30.70.1230,PF00211,4.6.1.1,no
+88,"broad set (100 proteins, new)",heavy atom 4.5 A,ADENYLATE CYCLASE TYPE 10,Q96PN6,537,4CLS,A,4CLU,A,457,2249,101,1576,1.9,0,58.5751,1.7243,1.7051,1,3,3.30.70.1230,PF00211,4.6.1.1,no
+89,"broad set (100 proteins, new)",C-alpha 8 A,Lysozyme C,P61626,538,7XF7,A,7XF8,A,130,632,4,355,1.6,0,7.4336,0.5381,1.6959,0,1,1.10.530.10,PF00062,3.2.1.17,yes
+89,"broad set (100 proteins, new)",heavy atom 4.5 A,Lysozyme C,P61626,538,7XF7,A,7XF8,A,130,619,5,365,1.6,0,10.9523,0.4565,1.7051,0,1,1.10.530.10,PF00062,3.2.1.17,yes
+90,"broad set (100 proteins, new)",C-alpha 8 A,Diphosphoinositol polyphosphate phosphohydrolase 1,O95989,544,9T48,A,9T4B,A,141,691,5,358,1.63,0,7.6612,0.6526,1.6959,0,not yet classified,-,PF00293,3.6.1.10 3.6.1.52 3.6.1.59 3.6.1.61 3.6.1.62,no
+90,"broad set (100 proteins, new)",heavy atom 4.5 A,Diphosphoinositol polyphosphate phosphohydrolase 1,O95989,544,9T48,A,9T4B,A,141,651,9,432,1.63,0,13.2431,0.6796,1.7051,0,not yet classified,-,PF00293,3.6.1.10 3.6.1.52 3.6.1.59 3.6.1.61 3.6.1.62,no
+91,"broad set (100 proteins, new)",C-alpha 8 A,Bacterioferritin,P0ABD3,549,6P8K,A,6P8L,A,157,736,5,356,2.1,0,10.7104,0.4668,1.6959,0,1,1.20.1260.10,PF00210,1.16.3.1,no
+91,"broad set (100 proteins, new)",heavy atom 4.5 A,Bacterioferritin,P0ABD3,549,6P8K,A,6P8L,A,157,777,7,391,2.1,0,16.7609,0.4176,1.7051,0,1,1.20.1260.10,PF00210,1.16.3.1,no
+92,"broad set (100 proteins, new)",C-alpha 8 A,Carboxymethylenebutenolidase,P0A114,550,1ZI6,A,4P92,A,233,1237,21,689,1.7,1,24.3742,0.8616,1.6959,0,3,3.40.50.1820,PF01738,3.1.1.45,no
+92,"broad set (100 proteins, new)",heavy atom 4.5 A,Carboxymethylenebutenolidase,P0A114,550,1ZI6,A,4P92,A,233,1141,19,745,1.7,1,32.3033,0.5882,1.7051,0,3,3.40.50.1820,PF01738,3.1.1.45,no
+93,"broad set (100 proteins, new)",C-alpha 8 A,Nitrophorin 4,Q94734,563,1X8O,A,1YWB,A,184,899,5,490,1.01,1,10.5127,0.4756,1.6959,0,2,2.40.128.20,PF02087,1.7.6.1,no
+93,"broad set (100 proteins, new)",heavy atom 4.5 A,Nitrophorin 4,Q94734,563,1X8O,A,1YWB,A,184,842,15,576,1.01,1,15.2665,0.9825,1.7051,0,2,2.40.128.20,PF02087,1.7.6.1,no
+94,"broad set (100 proteins, new)",C-alpha 8 A,Putative 6-phospho-beta-galactobiosidase,W8QF82,570,4ZE4,A,5OKH,A,474,2486,31,1409,1.98,1,61.0603,0.5077,1.6959,0,3,3.20.20.80,-,3.2.1.85,no
+94,"broad set (100 proteins, new)",heavy atom 4.5 A,Putative 6-phospho-beta-galactobiosidase,W8QF82,570,4ZE4,A,5OKH,A,474,2454,58,1628,1.98,1,86.1972,0.6729,1.7051,0,3,3.20.20.80,-,3.2.1.85,no
+95,"broad set (100 proteins, new)",C-alpha 8 A,Annexin A5,P08758,571,8H0J,A,8H9Z,A,319,1513,26,863,2.23,0,28.5291,0.9113,1.6959,0,not yet classified,-,PF00191,-,no
+95,"broad set (100 proteins, new)",heavy atom 4.5 A,Annexin A5,P08758,571,8H0J,A,8H9Z,A,319,1569,34,944,2.23,0,44.3985,0.7658,1.7051,0,not yet classified,-,PF00191,-,no
+96,"broad set (100 proteins, new)",C-alpha 8 A,"Procollagen-lysine,2-oxoglutarate 5-dioxygenase 3",O60568,582,6FXR,A,6FXY,A,700,3499,54,1942,2.138,0,60.0576,0.8991,1.6959,0,2,2.60.120.620,PF03171 PF13704 PF25238 PF25342,1.14.11.4 2.4.1.50 2.4.1.66,no
+96,"broad set (100 proteins, new)",heavy atom 4.5 A,"Procollagen-lysine,2-oxoglutarate 5-dioxygenase 3",O60568,582,6FXR,A,6FXY,A,700,3469,85,2397,2.138,0,105.5750,0.8051,1.7051,0,2,2.60.120.620,PF03171 PF13704 PF25238 PF25342,1.14.11.4 2.4.1.50 2.4.1.66,no
+97,"broad set (100 proteins, new)",C-alpha 8 A,Histo-blood group ABO system transferase,P16442,589,3SX3,A,3SX5,A,286,1329,14,766,1.45,0,14.3874,0.9731,1.6959,0,3,3.90.550.10,PF03414,2.4.1.37 2.4.1.40,no
+97,"broad set (100 proteins, new)",heavy atom 4.5 A,Histo-blood group ABO system transferase,P16442,589,3SX3,A,3SX5,A,286,1359,45,885,1.45,0,23.8607,1.8859,1.7051,1,3,3.90.550.10,PF03414,2.4.1.37 2.4.1.40,no
+98,"broad set (100 proteins, new)",C-alpha 8 A,Uridine phosphorylase,Q9K4U1,591,4G8J,A,4LZW,A,245,1345,20,781,2.119,1,37.4328,0.5343,1.6959,0,3,3.40.50.1580,-,2.4.2.3,no
+98,"broad set (100 proteins, new)",heavy atom 4.5 A,Uridine phosphorylase,Q9K4U1,591,4G8J,A,4LZW,A,245,1212,29,841,2.119,1,49.1699,0.5898,1.7051,0,3,3.40.50.1580,-,2.4.2.3,no
+99,"broad set (100 proteins, new)",C-alpha 8 A,Transcriptional enhancer factor TEF-3,Q15561,607,5OAQ,A,6Q2X,A,203,980,11,474,2.1,1,22.4078,0.4909,1.6959,0,2,2.70.50.80,PF17725,-,no
+99,"broad set (100 proteins, new)",heavy atom 4.5 A,Transcriptional enhancer factor TEF-3,Q15561,607,5OAQ,A,6Q2X,A,203,931,14,642,2.1,1,37.0298,0.3781,1.7051,0,2,2.70.50.80,PF17725,-,no
+100,"broad set (100 proteins, new)",C-alpha 8 A,NADP oxidoreductase coenzyme F420-dependent,A0ABY1INU2,613,26JC,A,43IC,A,274,1293,10,650,1.61,0,13.7098,0.7294,1.6959,0,not yet classified,-,PF03807 PF16896,-,no
+100,"broad set (100 proteins, new)",heavy atom 4.5 A,NADP oxidoreductase coenzyme F420-dependent,A0ABY1INU2,613,26JC,A,43IC,A,274,1218,19,715,1.61,0,21.6081,0.8793,1.7051,0,not yet classified,-,PF03807 PF16896,-,no
+101,"broad set (100 proteins, new)",C-alpha 8 A,S-adenosylmethionine synthase,P0A817,615,7LOW,A,7LOZ,A,373,1980,22,1181,2.39,0,43.8421,0.5018,1.6959,0,3,3.30.300.10,PF00438 PF02772 PF02773,2.5.1.6,no
+101,"broad set (100 proteins, new)",heavy atom 4.5 A,S-adenosylmethionine synthase,P0A817,615,7LOW,A,7LOZ,A,373,1833,37,1327,2.39,0,69.9580,0.5289,1.7051,0,3,3.30.300.10,PF00438 PF02772 PF02773,2.5.1.6,no
+102,"broad set (100 proteins, new)",C-alpha 8 A,3-oxoacyl-[acyl-carrier-protein] synthase 1,P9WQD9,617,5W2P,A,5W2Q,A,414,2382,16,1503,2.0,0,42.0570,0.3804,1.6959,0,3,3.40.47.10,PF00109 PF02801,2.3.1.293 2.3.1.41,no
+102,"broad set (100 proteins, new)",heavy atom 4.5 A,3-oxoacyl-[acyl-carrier-protein] synthase 1,P9WQD9,617,5W2P,A,5W2Q,A,414,2072,36,1446,2.0,0,57.7174,0.6237,1.7051,0,3,3.40.47.10,PF00109 PF02801,2.3.1.293 2.3.1.41,no
+103,"broad set (100 proteins, new)",C-alpha 8 A,Tankyrase-2,Q9H2K2,620,4HLH,A,4KZL,A,161,686,3,363,2.0,1,15.9606,0.1880,1.6959,0,3,3.90.228.10,PF00644,2.4.2.30,no
+103,"broad set (100 proteins, new)",heavy atom 4.5 A,Tankyrase-2,Q9H2K2,620,4HLH,A,4KZL,A,161,662,9,411,2.0,1,22.0738,0.4077,1.7051,0,3,3.90.228.10,PF00644,2.4.2.30,no
+104,"broad set (100 proteins, new)",C-alpha 8 A,FOCAL ADHESION KINASE 1,Q00944,626,4D4Y,A,4D5K,A,255,1208,7,640,1.8,0,15.4919,0.4518,1.6959,0,mixed,1.10.510.10 3.30.200.20,PF07714,2.7.10.2,yes
+104,"broad set (100 proteins, new)",heavy atom 4.5 A,FOCAL ADHESION KINASE 1,Q00944,626,4D4Y,A,4D5K,A,255,1225,23,773,1.8,0,26.7519,0.8598,1.7051,0,mixed,1.10.510.10 3.30.200.20,PF07714,2.7.10.2,yes
+105,"broad set (100 proteins, new)",C-alpha 8 A,"Phosphoenolpyruvate carboxykinase, cytosolic [GTP]",P07379,639,2QEY,A,7L36,A,610,3158,65,1893,1.9,1,77.4135,0.8396,1.6959,0,mixed,2.170.8.10 3.40.449.10 3.90.228.20,PF00821 PF17297,4.1.1.32,no
+105,"broad set (100 proteins, new)",heavy atom 4.5 A,"Phosphoenolpyruvate carboxykinase, cytosolic [GTP]",P07379,639,2QEY,A,7L36,A,610,3083,103,2143,1.9,1,107.1706,0.9611,1.7051,0,mixed,2.170.8.10 3.40.449.10 3.90.228.20,PF00821 PF17297,4.1.1.32,no
+106,"broad set (100 proteins, new)",C-alpha 8 A,TYROSINE-PROTEIN PHOSPHATASE NON-RECEPTOR TYPE 11,Q06124,656,3ZM1,A,3ZM2,A,259,1252,10,686,1.5,0,13.3603,0.7485,1.6959,0,3,3.90.190.10,PF00102,3.1.3.48,no
+106,"broad set (100 proteins, new)",heavy atom 4.5 A,TYROSINE-PROTEIN PHOSPHATASE NON-RECEPTOR TYPE 11,Q06124,656,3ZM1,A,3ZM2,A,259,1266,29,842,1.5,0,23.5257,1.2327,1.7051,0,3,3.90.190.10,PF00102,3.1.3.48,no
+107,"broad set (100 proteins, new)",C-alpha 8 A,Peptidoglycan recognition protein 1,Q9GK12,658,7DY5,A,7XFW,A,166,855,9,488,2.3,1,26.6683,0.3375,1.6959,0,not yet classified,-,PF01510,-,no
+107,"broad set (100 proteins, new)",heavy atom 4.5 A,Peptidoglycan recognition protein 1,Q9GK12,658,7DY5,A,7XFW,A,166,823,28,544,2.3,1,36.1892,0.7737,1.7051,0,not yet classified,-,PF01510,-,no
+108,"broad set (100 proteins, new)",C-alpha 8 A,Peptidoglycan recognition protein 1,Q9GK12,658,7DY5,A,7XFX,A,166,856,7,489,2.3,1,26.7229,0.2619,1.6959,0,not yet classified,-,PF01510,-,no
+108,"broad set (100 proteins, new)",heavy atom 4.5 A,Peptidoglycan recognition protein 1,Q9GK12,658,7DY5,A,7XFX,A,166,815,23,544,2.3,1,36.1892,0.6355,1.7051,0,not yet classified,-,PF01510,-,no
+109,"broad set (100 proteins, new)",C-alpha 8 A,Peptidoglycan recognition protein 1,Q9GK12,658,7XFW,A,7XFX,A,166,856,10,488,2.28,1,26.2845,0.3805,1.6959,0,not yet classified,-,PF01510,-,no
+109,"broad set (100 proteins, new)",heavy atom 4.5 A,Peptidoglycan recognition protein 1,Q9GK12,658,7XFW,A,7XFX,A,166,816,21,545,2.28,1,35.7421,0.5875,1.7051,0,not yet classified,-,PF01510,-,no
+110,"broad set (100 proteins, new)",C-alpha 8 A,Lactoperoxidase,P80025,679,6L5G,A,7D52,A,595,3016,115,1899,2.5,0,76.3470,1.5063,1.6959,0,1,1.10.640.10,PF03098,1.11.1.7,no
+110,"broad set (100 proteins, new)",heavy atom 4.5 A,Lactoperoxidase,P80025,679,6L5G,A,7D52,A,595,2997,113,2085,2.5,0,118.8920,0.9504,1.7051,0,1,1.10.640.10,PF03098,1.11.1.7,no
+111,"broad set (100 proteins, new)",C-alpha 8 A,Lactoperoxidase,P80025,679,6L5G,A,7DMR,A,595,3008,108,1881,2.5,0,75.6233,1.4281,1.6959,0,1,1.10.640.10,PF03098,1.11.1.7,no
+111,"broad set (100 proteins, new)",heavy atom 4.5 A,Lactoperoxidase,P80025,679,6L5G,A,7DMR,A,595,2990,107,2069,2.5,0,117.9796,0.9069,1.7051,0,1,1.10.640.10,PF03098,1.11.1.7,no
+112,"broad set (100 proteins, new)",C-alpha 8 A,Lactoperoxidase,P80025,679,7D52,A,7DMR,A,595,2981,39,1842,2.2,0,59.5833,0.6545,1.6959,0,1,1.10.640.10,PF03098,1.11.1.7,no
+112,"broad set (100 proteins, new)",heavy atom 4.5 A,Lactoperoxidase,P80025,679,7D52,A,7DMR,A,595,2970,36,1988,2.2,0,91.5204,0.3934,1.7051,0,1,1.10.640.10,PF03098,1.11.1.7,no
+113,"broad set (100 proteins, new)",C-alpha 8 A,TYPE IV PILIN,P02973,687,1DZO,A,1X6R,A,120,556,7,289,1.82,1,11.1527,0.6276,1.6959,0,3,3.30.700.10,PF00114,-,no
+113,"broad set (100 proteins, new)",heavy atom 4.5 A,TYPE IV PILIN,P02973,687,1DZO,A,1X6R,A,120,528,2,346,1.82,1,16.3435,0.1224,1.7051,0,3,3.30.700.10,PF00114,-,no
+114,"broad set (100 proteins, new)",C-alpha 8 A,TYPE IV PILIN,P02973,687,1DZO,A,1X6Y,A,120,553,2,291,1.63,1,9.7852,0.2044,1.6959,0,3,3.30.700.10,PF00114,-,no
+114,"broad set (100 proteins, new)",heavy atom 4.5 A,TYPE IV PILIN,P02973,687,1DZO,A,1X6Y,A,120,529,3,342,1.63,1,14.1068,0.2127,1.7051,0,3,3.30.700.10,PF00114,-,no
+115,"broad set (100 proteins, new)",C-alpha 8 A,TYPE IV PILIN,P02973,687,1X6R,A,1X6Y,A,120,557,9,291,1.82,0,7.1468,1.2593,1.6959,0,3,3.30.700.10,PF00114,-,no
+115,"broad set (100 proteins, new)",heavy atom 4.5 A,TYPE IV PILIN,P02973,687,1X6R,A,1X6Y,A,120,528,3,346,1.82,0,12.1464,0.2470,1.7051,0,3,3.30.700.10,PF00114,-,no
+116,"broad set (100 proteins, new)",C-alpha 8 A,Isopentenyl-diphosphate delta-isomerase,P61615,691,2ZRV,A,3VKJ,A,360,1941,39,1150,2.3,1,62.8454,0.6206,1.6959,0,3,3.20.20.70,PF01070,5.3.3.2,no
+116,"broad set (100 proteins, new)",heavy atom 4.5 A,Isopentenyl-diphosphate delta-isomerase,P61615,691,2ZRV,A,3VKJ,A,360,1847,58,1233,2.3,1,82.0243,0.7071,1.7051,0,3,3.20.20.70,PF01070,5.3.3.2,no
+117,"broad set (100 proteins, new)",C-alpha 8 A,Auxiliary activity 9,A0A0S2GKZ1,699,5NLN,A,5NLO,A,234,1213,19,684,1.9,0,17.8016,1.0673,1.6959,0,2,2.70.50.70,PF03443,1.14.99.56,no
+117,"broad set (100 proteins, new)",heavy atom 4.5 A,Auxiliary activity 9,A0A0S2GKZ1,699,5NLN,A,5NLO,A,234,1093,14,820,1.9,0,30.4769,0.4594,1.7051,0,2,2.70.50.70,PF03443,1.14.99.56,no
+118,"broad set (100 proteins, new)",C-alpha 8 A,Iron-sulfur cluster assembly protein CyaY,P27838,729,8IVK,A,9V62,A,106,460,1,212,1.5,0,4.1288,0.2422,1.6959,0,not yet classified,-,PF01491,-,no
+118,"broad set (100 proteins, new)",heavy atom 4.5 A,Iron-sulfur cluster assembly protein CyaY,P27838,729,8IVK,A,9V62,A,106,484,10,291,1.5,0,8.1306,1.2299,1.7051,0,not yet classified,-,PF01491,-,no
+119,"broad set (100 proteins, new)",C-alpha 8 A,Pirin,O00625,732,4EWD,A,4EWE,A,288,1552,43,823,2.15,0,25.6741,1.6748,1.6959,0,2,2.60.120.10,PF02678 PF05726,1.13.11.24,no
+119,"broad set (100 proteins, new)",heavy atom 4.5 A,Pirin,O00625,732,4EWD,A,4EWE,A,288,1426,62,1132,2.15,0,50.2872,1.2329,1.7051,0,2,2.60.120.10,PF02678 PF05726,1.13.11.24,no
+120,"broad set (100 proteins, new)",C-alpha 8 A,fluorescent protein mRuby,Q8ISF8,735,9V5D,A,9V5J,A,217,1097,10,519,1.91,1,21.3787,0.4678,1.6959,0,not yet classified,-,PF01353,-,no
+120,"broad set (100 proteins, new)",heavy atom 4.5 A,fluorescent protein mRuby,Q8ISF8,735,9V5D,A,9V5J,A,217,1032,25,786,1.91,1,39.5890,0.6315,1.7051,0,not yet classified,-,PF01353,-,no
+121,"multi-study set (10 proteins, new)",C-alpha 8 A,Gephyrin,Q03555,832,4PD0,A,5ERQ,A,416,2093,25,1062,1.7,1,37.5695,0.6654,1.6959,0,mixed,2.170.190.11 2.40.340.10 3.40.980.10 3.90.105.10,PF00994 PF03453 PF03454,2.10.1.1 2.7.7.75,no
+121,"multi-study set (10 proteins, new)",heavy atom 4.5 A,Gephyrin,Q03555,832,4PD0,A,5ERQ,A,416,1942,41,1353,1.7,1,58.6662,0.6989,1.7051,0,mixed,2.170.190.11 2.40.340.10 3.40.980.10 3.90.105.10,PF00994 PF03453 PF03454,2.10.1.1 2.7.7.75,no
+122,"multi-study set (10 proteins, new)",C-alpha 8 A,"Set1/Ash2 histone methyltransferase complex subunit ASH2,Set1/Ash2 histone methyltransferase complex subunit ASH2",Q9UBL3,862,5F6K,A,7W6L,A,176,917,9,518,2.411,1,30.6793,0.2934,1.6959,0,2,2.60.120.920,PF00622,-,no
+122,"multi-study set (10 proteins, new)",heavy atom 4.5 A,"Set1/Ash2 histone methyltransferase complex subunit ASH2,Set1/Ash2 histone methyltransferase complex subunit ASH2",Q9UBL3,862,5F6K,A,7W6L,A,176,861,16,664,2.411,1,47.8120,0.3346,1.7051,0,2,2.60.120.920,PF00622,-,no
+123,"multi-study set (10 proteins, new)",C-alpha 8 A,Pyruvate-Ferredoxin Oxidoreductase,P94692,868,1KEK,A,2C3Y,A,1231,6286,142,3749,1.93,1,156.6840,0.9063,1.6959,0,mixed,3.30.70.20 3.40.50.920 3.40.50.970 3.40.920.10 4.10.780.10 4.10.790.10,PF00037 PF01558 PF01855 PF02775 PF10371 PF12800 PF17147 PF22338,1.2.7.1,no
+123,"multi-study set (10 proteins, new)",heavy atom 4.5 A,Pyruvate-Ferredoxin Oxidoreductase,P94692,868,1KEK,A,2C3Y,A,1231,6073,214,4046,1.93,1,206.7158,1.0352,1.7051,0,mixed,3.30.70.20 3.40.50.920 3.40.50.970 3.40.920.10 4.10.780.10 4.10.790.10,PF00037 PF01558 PF01855 PF02775 PF10371 PF12800 PF17147 PF22338,1.2.7.1,no
+124,"multi-study set (10 proteins, new)",C-alpha 8 A,BETA-KETOACYL ACYL CARRIER PROTEIN SYNTHASE I,P0A953,952,1G5X,A,2VB9,A,403,2361,91,1552,2.45,1,94.5547,0.9624,1.6959,0,3,3.40.47.10,PF02801,2.3.1.41,no
+124,"multi-study set (10 proteins, new)",heavy atom 4.5 A,BETA-KETOACYL ACYL CARRIER PROTEIN SYNTHASE I,P0A953,952,1G5X,A,2VB9,A,403,2089,111,1527,2.45,1,113.0553,0.9818,1.7051,0,3,3.40.47.10,PF02801,2.3.1.41,no
+125,"multi-study set (10 proteins, new)",C-alpha 8 A,Bifunctional AAC/APH,P0A0C1,963,5IQD,A,6C5U,A,293,1346,14,702,2.41,1,41.5468,0.3370,1.6959,0,3,3.30.200.20 3.90.1200.10,PF01636,-,yes
+125,"multi-study set (10 proteins, new)",heavy atom 4.5 A,Bifunctional AAC/APH,P0A0C1,963,5IQD,A,6C5U,A,293,1382,24,857,2.41,1,61.6652,0.3892,1.7051,0,3,3.30.200.20 3.90.1200.10,PF01636,-,yes
+126,"multi-study set (10 proteins, new)",C-alpha 8 A,Transketolase,P34736,976,5HYV,A,5XS6,A,675,3613,17,2173,1.031,1,47.3355,0.3591,1.6959,0,3,3.40.50.920 3.40.50.970,PF00456 PF02779 PF22613,2.2.1.1,no
+126,"multi-study set (10 proteins, new)",heavy atom 4.5 A,Transketolase,P34736,976,5HYV,A,5XS6,A,675,3408,29,2160,1.031,1,58.1135,0.4990,1.7051,0,3,3.40.50.920 3.40.50.970,PF00456 PF02779 PF22613,2.2.1.1,no
+127,"multi-study set (10 proteins, new)",C-alpha 8 A,Beta-lactoglobulin,P02754,999,4GNY,A,4IBA,A,156,757,26,388,2.3,1,21.2035,1.2262,1.6959,0,2,2.40.128.20,PF00061,-,no
+127,"multi-study set (10 proteins, new)",heavy atom 4.5 A,Beta-lactoglobulin,P02754,999,4GNY,A,4IBA,A,156,732,41,546,2.3,1,36.3222,1.1288,1.7051,0,2,2.40.128.20,PF00061,-,no
+128,"multi-study set (10 proteins, new)",C-alpha 8 A,LYTIC MUREIN TRANSGLYCOSYLASE B,P41052,1023,1QDR,A,1QUS,A,312,1549,21,851,2.1,1,40.2300,0.5220,1.6959,0,1,1.10.530.10 1.10.8.350,PF13406,-,yes
+128,"multi-study set (10 proteins, new)",heavy atom 4.5 A,LYTIC MUREIN TRANSGLYCOSYLASE B,P41052,1023,1QDR,A,1QUS,A,312,1515,22,934,2.1,1,53.8720,0.4084,1.7051,0,1,1.10.530.10 1.10.8.350,PF13406,-,yes
+129,"multi-study set (10 proteins, new)",C-alpha 8 A,Na(+)/H(+) exchange regulatory cofactor NHE-RF1,O14745,1032,4JL7,A,4N6X,A,91,412,12,204,1.16,1,4.8794,2.4593,1.6959,1,2,2.30.42.10,PF00595,-,no
+129,"multi-study set (10 proteins, new)",heavy atom 4.5 A,Na(+)/H(+) exchange regulatory cofactor NHE-RF1,O14745,1032,4JL7,A,4N6X,A,91,390,23,267,1.16,1,7.8759,2.9203,1.7051,1,2,2.30.42.10,PF00595,-,no
+130,"multi-study set (10 proteins, new)",C-alpha 8 A,CYP124 in complex with inhibitor carbethoxyhexyl imidazole,P9WPP3,1050,6T0K,A,7ZB9,A,430,2145,32,1249,1.18,1,30.3104,1.0557,1.6959,0,not yet classified,-,PF00067,1.14.15.14 1.14.15.28,yes
+130,"multi-study set (10 proteins, new)",heavy atom 4.5 A,CYP124 in complex with inhibitor carbethoxyhexyl imidazole,P9WPP3,1050,6T0K,A,7ZB9,A,430,2152,47,1377,1.18,1,41.2022,1.1407,1.7051,0,not yet classified,-,PF00067,1.14.15.14 1.14.15.28,yes

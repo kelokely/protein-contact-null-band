@@ -1,0 +1,997 @@
+part	row	column	value
+C-alpha 8 Å	O14745	multi-study set (10 proteins, new)	1 of 1 (100.0%)
+C-alpha 8 Å	O14745, pairs	multi-study set (10 proteins, new)	1
+C-alpha 8 Å	O14745, pairs with zero expected count	multi-study set (10 proteins, new)	0
+C-alpha 8 Å	P0A0C1	multi-study set (10 proteins, new)	0 of 1 (0%)
+C-alpha 8 Å	P0A0C1, pairs	multi-study set (10 proteins, new)	1
+C-alpha 8 Å	P0A0C1, pairs with zero expected count	multi-study set (10 proteins, new)	0
+C-alpha 8 Å	P0A953	multi-study set (10 proteins, new)	0 of 1 (0%)
+C-alpha 8 Å	P0A953, pairs	multi-study set (10 proteins, new)	1
+C-alpha 8 Å	P0A953, pairs with zero expected count	multi-study set (10 proteins, new)	0
+C-alpha 8 Å	P9WPP3	multi-study set (10 proteins, new)	0 of 1 (0%)
+C-alpha 8 Å	P9WPP3, pairs	multi-study set (10 proteins, new)	1
+C-alpha 8 Å	P9WPP3, pairs with zero expected count	multi-study set (10 proteins, new)	0
+C-alpha 8 Å	P02754	multi-study set (10 proteins, new)	0 of 1 (0%)
+C-alpha 8 Å	P02754, pairs	multi-study set (10 proteins, new)	1
+C-alpha 8 Å	P02754, pairs with zero expected count	multi-study set (10 proteins, new)	0
+C-alpha 8 Å	P34736	multi-study set (10 proteins, new)	0 of 1 (0%)
+C-alpha 8 Å	P34736, pairs	multi-study set (10 proteins, new)	1
+C-alpha 8 Å	P34736, pairs with zero expected count	multi-study set (10 proteins, new)	0
+C-alpha 8 Å	P41052	multi-study set (10 proteins, new)	0 of 1 (0%)
+C-alpha 8 Å	P41052, pairs	multi-study set (10 proteins, new)	1
+C-alpha 8 Å	P41052, pairs with zero expected count	multi-study set (10 proteins, new)	0
+C-alpha 8 Å	P94692	multi-study set (10 proteins, new)	0 of 1 (0%)
+C-alpha 8 Å	P94692, pairs	multi-study set (10 proteins, new)	1
+C-alpha 8 Å	P94692, pairs with zero expected count	multi-study set (10 proteins, new)	0
+C-alpha 8 Å	Q9UBL3	multi-study set (10 proteins, new)	0 of 1 (0%)
+C-alpha 8 Å	Q9UBL3, pairs	multi-study set (10 proteins, new)	1
+C-alpha 8 Å	Q9UBL3, pairs with zero expected count	multi-study set (10 proteins, new)	0
+C-alpha 8 Å	Q03555	multi-study set (10 proteins, new)	0 of 1 (0%)
+C-alpha 8 Å	Q03555, pairs	multi-study set (10 proteins, new)	1
+C-alpha 8 Å	Q03555, pairs with zero expected count	multi-study set (10 proteins, new)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	A0A0S2GKZ1	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	A0A0S2GKZ1, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	A0A0S2GKZ1, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	A0AAD2UT50	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	A0AAD2UT50, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	A0AAD2UT50, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	A0R2B1	mixed	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	A0R2B1, pairs	mixed	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	A0R2B1, pairs with zero expected count	mixed	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	B9W4V6	1 (13 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	B9W4V6, pairs	1 (13 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	B9W4V6, pairs with zero expected count	1 (13 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	F9VNT4	mixed	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	F9VNT4, pairs	mixed	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	F9VNT4, pairs with zero expected count	mixed	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	O00625	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	O00625, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	O00625, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	O15151	1 (13 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	O15151, pairs	1 (13 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	O15151, pairs with zero expected count	1 (13 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	O60568	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	O60568, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	O60568, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P0ABD3	1 (13 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P0ABD3, pairs	1 (13 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P0ABD3, pairs with zero expected count	1 (13 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P0ABS5	1 (13 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P0ABS5, pairs	1 (13 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P0ABS5, pairs with zero expected count	1 (13 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P00383	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P00383, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P00383, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P04552	1 (13 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P04552, pairs	1 (13 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P04552, pairs with zero expected count	1 (13 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P05019	1 (13 proteins)	1 of 1 (100.0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P05019, pairs	1 (13 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P05019, pairs with zero expected count	1 (13 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P05326	2 (16 proteins)	0 of 3 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P05326, pairs	2 (16 proteins)	3
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P05326, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P07379	mixed	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P07379, pairs	mixed	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P07379, pairs with zero expected count	mixed	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P09917	mixed	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P09917, pairs	mixed	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P09917, pairs with zero expected count	mixed	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P10145	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P10145, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P10145, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P10844	mixed	0 of 3 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P10844, pairs	mixed	3
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P10844, pairs with zero expected count	mixed	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P15090	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P15090, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P15090, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P20138	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P20138, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P20138, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P31016	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P31016, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P31016, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P43133	mixed	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P43133, pairs	mixed	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P43133, pairs with zero expected count	mixed	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P59071	1 (13 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P59071, pairs	1 (13 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P59071, pairs with zero expected count	1 (13 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P61626	1 (13 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P61626, pairs	1 (13 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P61626, pairs with zero expected count	1 (13 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P61829	1 (13 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P61829, pairs	1 (13 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P61829, pairs with zero expected count	1 (13 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P69681	1 (13 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P69681, pairs	1 (13 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P69681, pairs with zero expected count	1 (13 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P72181	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P72181, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P72181, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P78310	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P78310, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P78310, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P80025	1 (13 proteins)	0 of 3 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P80025, pairs	1 (13 proteins)	3
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	P80025, pairs with zero expected count	1 (13 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q1LCS4	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q1LCS4, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q1LCS4, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q5AR53	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q5AR53, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q5AR53, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q7V6D4	1 (13 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q7V6D4, pairs	1 (13 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q7V6D4, pairs with zero expected count	1 (13 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q00944	mixed	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q00944, pairs	mixed	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q00944, pairs with zero expected count	mixed	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q08499	1 (13 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q08499, pairs	1 (13 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q08499, pairs with zero expected count	1 (13 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q15561	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q15561, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q15561, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q47155	mixed	0 of 3 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q47155, pairs	mixed	3
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q47155, pairs with zero expected count	mixed	0
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q94734	2 (16 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q94734, pairs	2 (16 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); CATH class	Q94734, pairs with zero expected count	2 (16 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	A0AAD2UT50	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	A0AAD2UT50, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	A0AAD2UT50, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	A0QUZ2	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	A0QUZ2, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	A0QUZ2, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	O00625	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	O00625, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	O00625, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P0A817	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P0A817, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P0A817, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P0AB71	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P0AB71, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P0AB71, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P0ABS5	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P0ABS5, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P0ABS5, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P08758	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P08758, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P08758, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P09917	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P09917, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P09917, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P14174	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P14174, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P14174, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P17301	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P17301, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	P17301, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q1LCS4	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q1LCS4, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q1LCS4, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q7S860	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q7S860, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q7S860, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q8ISF8	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q8ISF8, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q8ISF8, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q96PN6	inorganic only (18 proteins)	1 of 1 (100.0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q96PN6, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q96PN6, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q739M9	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q739M9, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q739M9, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q28175	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q28175, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q28175, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q60793	inorganic only (18 proteins)	1 of 1 (100.0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q60793, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q60793, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q92769	inorganic only (18 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q92769, pairs	inorganic only (18 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); ligand class	Q92769, pairs with zero expected count	inorganic only (18 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P10584	yes	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P10584, pairs	yes	1
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P10584, pairs with zero expected count	yes	0
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P11233	yes	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P11233, pairs	yes	1
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P11233, pairs with zero expected count	yes	0
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P16184	yes	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P16184, pairs	yes	1
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P16184, pairs with zero expected count	yes	0
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P20138	yes	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P20138, pairs	yes	1
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P20138, pairs with zero expected count	yes	0
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P61626	yes	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P61626, pairs	yes	1
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P61626, pairs with zero expected count	yes	0
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P78310	yes	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P78310, pairs	yes	1
+C-alpha 8 Å; broad set (100 proteins, new); overlap	P78310, pairs with zero expected count	yes	0
+C-alpha 8 Å; broad set (100 proteins, new); overlap	Q32ZE1	yes	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); overlap	Q32ZE1, pairs	yes	1
+C-alpha 8 Å; broad set (100 proteins, new); overlap	Q32ZE1, pairs with zero expected count	yes	0
+C-alpha 8 Å; broad set (100 proteins, new); overlap	Q00944	yes	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); overlap	Q00944, pairs	yes	1
+C-alpha 8 Å; broad set (100 proteins, new); overlap	Q00944, pairs with zero expected count	yes	0
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	B0R5M0	room	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	B0R5M0, pairs	room	1
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	B0R5M0, pairs with zero expected count	room	0
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	P02973	room	0 of 3 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	P02973, pairs	room	3
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	P02973, pairs with zero expected count	room	0
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	P16184	other	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	P16184, pairs	other	1
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	P16184, pairs with zero expected count	other	0
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	P59071	other	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	P59071, pairs	other	1
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	P59071, pairs with zero expected count	other	0
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	Q92769	room	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	Q92769, pairs	room	1
+C-alpha 8 Å; broad set (100 proteins, new); temperature class	Q92769, pairs with zero expected count	room	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	B9W4V6	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	B9W4V6, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	B9W4V6, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	F2Y337	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	F2Y337, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	F2Y337, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	H6UQI0	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	H6UQI0, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	H6UQI0, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P00383	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P00383, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P00383, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P00811	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P00811, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P00811, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P05326	1.50 or better (19 proteins)	0 of 3 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P05326, pairs	1.50 or better (19 proteins)	3
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P05326, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P10145	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P10145, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P10145, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P14174	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P14174, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P14174, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P14769	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P14769, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P14769, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P15090	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P15090, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P15090, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P16442	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P16442, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P16442, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P24735	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P24735, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P24735, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P27838	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P27838, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P27838, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P59071	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P59071, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	P59071, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q5F6E9	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q5F6E9, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q5F6E9, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q5SKW5	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q5SKW5, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q5SKW5, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q8T0W7	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q8T0W7, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q8T0W7, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q06124	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q06124, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q06124, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q94734	1.50 or better (19 proteins)	0 of 1 (0%)
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q94734, pairs	1.50 or better (19 proteins)	1
+C-alpha 8 Å; broad set (100 proteins, new); worse resolution	Q94734, pairs with zero expected count	1.50 or better (19 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	O14745	2	1 of 1 (100.0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	O14745, pairs	2	1
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	O14745, pairs with zero expected count	2	0
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P0A0C1	3	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P0A0C1, pairs	3	1
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P0A0C1, pairs with zero expected count	3	0
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P0A953	3	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P0A953, pairs	3	1
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P0A953, pairs with zero expected count	3	0
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P02754	2	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P02754, pairs	2	1
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P02754, pairs with zero expected count	2	0
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P34736	3	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P34736, pairs	3	1
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P34736, pairs with zero expected count	3	0
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P41052	1	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P41052, pairs	1	1
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P41052, pairs with zero expected count	1	0
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P94692	mixed	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P94692, pairs	mixed	1
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	P94692, pairs with zero expected count	mixed	0
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	Q9UBL3	2	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	Q9UBL3, pairs	2	1
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	Q9UBL3, pairs with zero expected count	2	0
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	Q03555	mixed	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	Q03555, pairs	mixed	1
+C-alpha 8 Å; multi-study set (10 proteins, new); CATH class	Q03555, pairs with zero expected count	mixed	0
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	O14745	fewer than 150	1 of 1 (100.0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	O14745, pairs	fewer than 150	1
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	O14745, pairs with zero expected count	fewer than 150	0
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P0A0C1	150 to 299	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P0A0C1, pairs	150 to 299	1
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P0A0C1, pairs with zero expected count	150 to 299	0
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P0A953	300 or more	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P0A953, pairs	300 or more	1
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P0A953, pairs with zero expected count	300 or more	0
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P9WPP3	300 or more	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P9WPP3, pairs	300 or more	1
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P9WPP3, pairs with zero expected count	300 or more	0
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P02754	150 to 299	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P02754, pairs	150 to 299	1
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P02754, pairs with zero expected count	150 to 299	0
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P34736	300 or more	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P34736, pairs	300 or more	1
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P34736, pairs with zero expected count	300 or more	0
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P41052	300 or more	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P41052, pairs	300 or more	1
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P41052, pairs with zero expected count	300 or more	0
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P94692	300 or more	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P94692, pairs	300 or more	1
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	P94692, pairs with zero expected count	300 or more	0
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	Q9UBL3	150 to 299	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	Q9UBL3, pairs	150 to 299	1
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	Q9UBL3, pairs with zero expected count	150 to 299	0
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	Q03555	300 or more	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	Q03555, pairs	300 or more	1
+C-alpha 8 Å; multi-study set (10 proteins, new); chain length	Q03555, pairs with zero expected count	300 or more	0
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	O14745	none	1 of 1 (100.0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	O14745, pairs	none	1
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	O14745, pairs with zero expected count	none	0
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P0A0C1	organic	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P0A0C1, pairs	organic	1
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P0A0C1, pairs with zero expected count	organic	0
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P0A953	none	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P0A953, pairs	none	1
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P0A953, pairs with zero expected count	none	0
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P9WPP3	organic	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P9WPP3, pairs	organic	1
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P9WPP3, pairs with zero expected count	organic	0
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P02754	none	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P02754, pairs	none	1
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P02754, pairs with zero expected count	none	0
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P34736	organic	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P34736, pairs	organic	1
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P34736, pairs with zero expected count	organic	0
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P41052	none	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P41052, pairs	none	1
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P41052, pairs with zero expected count	none	0
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P94692	organic	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P94692, pairs	organic	1
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	P94692, pairs with zero expected count	organic	0
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	Q9UBL3	organic	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	Q9UBL3, pairs	organic	1
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	Q9UBL3, pairs with zero expected count	organic	0
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	Q03555	none	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	Q03555, pairs	none	1
+C-alpha 8 Å; multi-study set (10 proteins, new); ligand class	Q03555, pairs with zero expected count	none	0
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	O14745	no	1 of 1 (100.0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	O14745, pairs	no	1
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	O14745, pairs with zero expected count	no	0
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P0A0C1	yes	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P0A0C1, pairs	yes	1
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P0A0C1, pairs with zero expected count	yes	0
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P0A953	no	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P0A953, pairs	no	1
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P0A953, pairs with zero expected count	no	0
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P9WPP3	yes	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P9WPP3, pairs	yes	1
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P9WPP3, pairs with zero expected count	yes	0
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P02754	no	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P02754, pairs	no	1
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P02754, pairs with zero expected count	no	0
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P34736	no	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P34736, pairs	no	1
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P34736, pairs with zero expected count	no	0
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P41052	yes	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P41052, pairs	yes	1
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P41052, pairs with zero expected count	yes	0
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P94692	no	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P94692, pairs	no	1
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	P94692, pairs with zero expected count	no	0
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	Q9UBL3	no	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	Q9UBL3, pairs	no	1
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	Q9UBL3, pairs with zero expected count	no	0
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	Q03555	no	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	Q03555, pairs	no	1
+C-alpha 8 Å; multi-study set (10 proteins, new); overlap	Q03555, pairs with zero expected count	no	0
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	O14745	1 (10 proteins)	1 of 1 (100.0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	O14745, pairs	1 (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	O14745, pairs with zero expected count	1 (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P0A0C1	1 (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P0A0C1, pairs	1 (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P0A0C1, pairs with zero expected count	1 (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P0A953	1 (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P0A953, pairs	1 (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P0A953, pairs with zero expected count	1 (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P9WPP3	1 (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P9WPP3, pairs	1 (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P9WPP3, pairs with zero expected count	1 (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P02754	1 (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P02754, pairs	1 (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P02754, pairs with zero expected count	1 (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P34736	1 (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P34736, pairs	1 (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P34736, pairs with zero expected count	1 (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P41052	1 (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P41052, pairs	1 (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P41052, pairs with zero expected count	1 (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P94692	1 (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P94692, pairs	1 (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	P94692, pairs with zero expected count	1 (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	Q9UBL3	1 (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	Q9UBL3, pairs	1 (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	Q9UBL3, pairs with zero expected count	1 (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	Q03555	1 (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	Q03555, pairs	1 (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); different studies s	Q03555, pairs with zero expected count	1 (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	O14745	cryo (10 proteins)	1 of 1 (100.0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	O14745, pairs	cryo (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	O14745, pairs with zero expected count	cryo (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P0A0C1	cryo (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P0A0C1, pairs	cryo (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P0A0C1, pairs with zero expected count	cryo (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P0A953	cryo (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P0A953, pairs	cryo (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P0A953, pairs with zero expected count	cryo (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P9WPP3	cryo (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P9WPP3, pairs	cryo (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P9WPP3, pairs with zero expected count	cryo (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P02754	cryo (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P02754, pairs	cryo (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P02754, pairs with zero expected count	cryo (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P34736	cryo (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P34736, pairs	cryo (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P34736, pairs with zero expected count	cryo (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P41052	cryo (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P41052, pairs	cryo (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P41052, pairs with zero expected count	cryo (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P94692	cryo (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P94692, pairs	cryo (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	P94692, pairs with zero expected count	cryo (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	Q9UBL3	cryo (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	Q9UBL3, pairs	cryo (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	Q9UBL3, pairs with zero expected count	cryo (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	Q03555	cryo (10 proteins)	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	Q03555, pairs	cryo (10 proteins)	1
+C-alpha 8 Å; multi-study set (10 proteins, new); temperature class	Q03555, pairs with zero expected count	cryo (10 proteins)	0
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	O14745	1.50 or better	1 of 1 (100.0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	O14745, pairs	1.50 or better	1
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	O14745, pairs with zero expected count	1.50 or better	0
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P0A0C1	above 2.00 to 2.50	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P0A0C1, pairs	above 2.00 to 2.50	1
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P0A0C1, pairs with zero expected count	above 2.00 to 2.50	0
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P0A953	above 2.00 to 2.50	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P0A953, pairs	above 2.00 to 2.50	1
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P0A953, pairs with zero expected count	above 2.00 to 2.50	0
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P9WPP3	1.50 or better	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P9WPP3, pairs	1.50 or better	1
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P9WPP3, pairs with zero expected count	1.50 or better	0
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P02754	above 2.00 to 2.50	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P02754, pairs	above 2.00 to 2.50	1
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P02754, pairs with zero expected count	above 2.00 to 2.50	0
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P34736	1.50 or better	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P34736, pairs	1.50 or better	1
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P34736, pairs with zero expected count	1.50 or better	0
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P41052	above 2.00 to 2.50	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P41052, pairs	above 2.00 to 2.50	1
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P41052, pairs with zero expected count	above 2.00 to 2.50	0
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P94692	above 1.50 to 2.00	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P94692, pairs	above 1.50 to 2.00	1
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	P94692, pairs with zero expected count	above 1.50 to 2.00	0
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	Q9UBL3	above 2.00 to 2.50	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	Q9UBL3, pairs	above 2.00 to 2.50	1
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	Q9UBL3, pairs with zero expected count	above 2.00 to 2.50	0
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	Q03555	above 1.50 to 2.00	0 of 1 (0%)
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	Q03555, pairs	above 1.50 to 2.00	1
+C-alpha 8 Å; multi-study set (10 proteins, new); worse resolution	Q03555, pairs with zero expected count	above 1.50 to 2.00	0
+heavy atom 4.5 Å	O14745	multi-study set (10 proteins, new)	1 of 1 (100.0%)
+heavy atom 4.5 Å	O14745, pairs	multi-study set (10 proteins, new)	1
+heavy atom 4.5 Å	O14745, pairs with zero expected count	multi-study set (10 proteins, new)	0
+heavy atom 4.5 Å	P0A0C1	multi-study set (10 proteins, new)	0 of 1 (0%)
+heavy atom 4.5 Å	P0A0C1, pairs	multi-study set (10 proteins, new)	1
+heavy atom 4.5 Å	P0A0C1, pairs with zero expected count	multi-study set (10 proteins, new)	0
+heavy atom 4.5 Å	P0A953	multi-study set (10 proteins, new)	0 of 1 (0%)
+heavy atom 4.5 Å	P0A953, pairs	multi-study set (10 proteins, new)	1
+heavy atom 4.5 Å	P0A953, pairs with zero expected count	multi-study set (10 proteins, new)	0
+heavy atom 4.5 Å	P9WPP3	multi-study set (10 proteins, new)	0 of 1 (0%)
+heavy atom 4.5 Å	P9WPP3, pairs	multi-study set (10 proteins, new)	1
+heavy atom 4.5 Å	P9WPP3, pairs with zero expected count	multi-study set (10 proteins, new)	0
+heavy atom 4.5 Å	P02754	multi-study set (10 proteins, new)	0 of 1 (0%)
+heavy atom 4.5 Å	P02754, pairs	multi-study set (10 proteins, new)	1
+heavy atom 4.5 Å	P02754, pairs with zero expected count	multi-study set (10 proteins, new)	0
+heavy atom 4.5 Å	P34736	multi-study set (10 proteins, new)	0 of 1 (0%)
+heavy atom 4.5 Å	P34736, pairs	multi-study set (10 proteins, new)	1
+heavy atom 4.5 Å	P34736, pairs with zero expected count	multi-study set (10 proteins, new)	0
+heavy atom 4.5 Å	P41052	multi-study set (10 proteins, new)	0 of 1 (0%)
+heavy atom 4.5 Å	P41052, pairs	multi-study set (10 proteins, new)	1
+heavy atom 4.5 Å	P41052, pairs with zero expected count	multi-study set (10 proteins, new)	0
+heavy atom 4.5 Å	P94692	multi-study set (10 proteins, new)	0 of 1 (0%)
+heavy atom 4.5 Å	P94692, pairs	multi-study set (10 proteins, new)	1
+heavy atom 4.5 Å	P94692, pairs with zero expected count	multi-study set (10 proteins, new)	0
+heavy atom 4.5 Å	Q9UBL3	multi-study set (10 proteins, new)	0 of 1 (0%)
+heavy atom 4.5 Å	Q9UBL3, pairs	multi-study set (10 proteins, new)	1
+heavy atom 4.5 Å	Q9UBL3, pairs with zero expected count	multi-study set (10 proteins, new)	0
+heavy atom 4.5 Å	Q03555	multi-study set (10 proteins, new)	0 of 1 (0%)
+heavy atom 4.5 Å	Q03555, pairs	multi-study set (10 proteins, new)	1
+heavy atom 4.5 Å	Q03555, pairs with zero expected count	multi-study set (10 proteins, new)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	A0A0S2GKZ1	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	A0A0S2GKZ1, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	A0A0S2GKZ1, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	A0AAD2UT50	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	A0AAD2UT50, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	A0AAD2UT50, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	A0R2B1	mixed	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	A0R2B1, pairs	mixed	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	A0R2B1, pairs with zero expected count	mixed	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	B9W4V6	1 (13 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	B9W4V6, pairs	1 (13 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	B9W4V6, pairs with zero expected count	1 (13 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	F9VNT4	mixed	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	F9VNT4, pairs	mixed	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	F9VNT4, pairs with zero expected count	mixed	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	O00625	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	O00625, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	O00625, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	O15151	1 (13 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	O15151, pairs	1 (13 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	O15151, pairs with zero expected count	1 (13 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	O60568	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	O60568, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	O60568, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P0ABD3	1 (13 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P0ABD3, pairs	1 (13 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P0ABD3, pairs with zero expected count	1 (13 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P0ABS5	1 (13 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P0ABS5, pairs	1 (13 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P0ABS5, pairs with zero expected count	1 (13 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P00383	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P00383, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P00383, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P04552	1 (13 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P04552, pairs	1 (13 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P04552, pairs with zero expected count	1 (13 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P05019	1 (13 proteins)	1 of 1 (100.0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P05019, pairs	1 (13 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P05019, pairs with zero expected count	1 (13 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P05326	2 (16 proteins)	0 of 3 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P05326, pairs	2 (16 proteins)	3
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P05326, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P07379	mixed	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P07379, pairs	mixed	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P07379, pairs with zero expected count	mixed	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P09917	mixed	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P09917, pairs	mixed	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P09917, pairs with zero expected count	mixed	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P10145	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P10145, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P10145, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P10844	mixed	0 of 3 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P10844, pairs	mixed	3
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P10844, pairs with zero expected count	mixed	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P15090	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P15090, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P15090, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P20138	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P20138, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P20138, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P31016	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P31016, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P31016, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P43133	mixed	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P43133, pairs	mixed	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P43133, pairs with zero expected count	mixed	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P59071	1 (13 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P59071, pairs	1 (13 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P59071, pairs with zero expected count	1 (13 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P61626	1 (13 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P61626, pairs	1 (13 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P61626, pairs with zero expected count	1 (13 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P61829	1 (13 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P61829, pairs	1 (13 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P61829, pairs with zero expected count	1 (13 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P69681	1 (13 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P69681, pairs	1 (13 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P69681, pairs with zero expected count	1 (13 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P72181	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P72181, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P72181, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P78310	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P78310, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P78310, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P80025	1 (13 proteins)	0 of 3 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P80025, pairs	1 (13 proteins)	3
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	P80025, pairs with zero expected count	1 (13 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q1LCS4	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q1LCS4, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q1LCS4, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q5AR53	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q5AR53, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q5AR53, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q7V6D4	1 (13 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q7V6D4, pairs	1 (13 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q7V6D4, pairs with zero expected count	1 (13 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q00944	mixed	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q00944, pairs	mixed	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q00944, pairs with zero expected count	mixed	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q08499	1 (13 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q08499, pairs	1 (13 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q08499, pairs with zero expected count	1 (13 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q15561	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q15561, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q15561, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q47155	mixed	0 of 3 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q47155, pairs	mixed	3
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q47155, pairs with zero expected count	mixed	0
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q94734	2 (16 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q94734, pairs	2 (16 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); CATH class	Q94734, pairs with zero expected count	2 (16 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	A0AAD2UT50	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	A0AAD2UT50, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	A0AAD2UT50, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	A0QUZ2	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	A0QUZ2, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	A0QUZ2, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	O00625	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	O00625, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	O00625, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P0A817	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P0A817, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P0A817, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P0AB71	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P0AB71, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P0AB71, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P0ABS5	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P0ABS5, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P0ABS5, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P08758	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P08758, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P08758, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P09917	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P09917, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P09917, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P14174	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P14174, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P14174, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P17301	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P17301, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	P17301, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q1LCS4	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q1LCS4, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q1LCS4, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q7S860	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q7S860, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q7S860, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q8ISF8	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q8ISF8, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q8ISF8, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q96PN6	inorganic only (18 proteins)	1 of 1 (100.0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q96PN6, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q96PN6, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q739M9	inorganic only (18 proteins)	1 of 1 (100.0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q739M9, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q739M9, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q28175	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q28175, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q28175, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q60793	inorganic only (18 proteins)	1 of 1 (100.0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q60793, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q60793, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q92769	inorganic only (18 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q92769, pairs	inorganic only (18 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); ligand class	Q92769, pairs with zero expected count	inorganic only (18 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P10584	yes	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P10584, pairs	yes	1
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P10584, pairs with zero expected count	yes	0
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P11233	yes	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P11233, pairs	yes	1
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P11233, pairs with zero expected count	yes	0
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P16184	yes	1 of 1 (100.0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P16184, pairs	yes	1
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P16184, pairs with zero expected count	yes	0
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P20138	yes	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P20138, pairs	yes	1
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P20138, pairs with zero expected count	yes	0
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P61626	yes	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P61626, pairs	yes	1
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P61626, pairs with zero expected count	yes	0
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P78310	yes	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P78310, pairs	yes	1
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	P78310, pairs with zero expected count	yes	0
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	Q32ZE1	yes	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	Q32ZE1, pairs	yes	1
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	Q32ZE1, pairs with zero expected count	yes	0
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	Q00944	yes	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	Q00944, pairs	yes	1
+heavy atom 4.5 Å; broad set (100 proteins, new); overlap	Q00944, pairs with zero expected count	yes	0
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	B0R5M0	room	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	B0R5M0, pairs	room	1
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	B0R5M0, pairs with zero expected count	room	0
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	P02973	room	0 of 3 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	P02973, pairs	room	3
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	P02973, pairs with zero expected count	room	0
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	P16184	other	1 of 1 (100.0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	P16184, pairs	other	1
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	P16184, pairs with zero expected count	other	0
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	P59071	other	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	P59071, pairs	other	1
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	P59071, pairs with zero expected count	other	0
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	Q92769	room	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	Q92769, pairs	room	1
+heavy atom 4.5 Å; broad set (100 proteins, new); temperature class	Q92769, pairs with zero expected count	room	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	B9W4V6	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	B9W4V6, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	B9W4V6, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	F2Y337	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	F2Y337, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	F2Y337, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	H6UQI0	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	H6UQI0, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	H6UQI0, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P00383	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P00383, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P00383, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P00811	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P00811, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P00811, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P05326	1.50 or better (19 proteins)	0 of 3 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P05326, pairs	1.50 or better (19 proteins)	3
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P05326, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P10145	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P10145, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P10145, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P14174	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P14174, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P14174, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P14769	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P14769, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P14769, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P15090	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P15090, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P15090, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P16442	1.50 or better (19 proteins)	1 of 1 (100.0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P16442, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P16442, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P24735	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P24735, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P24735, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P27838	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P27838, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P27838, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P59071	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P59071, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	P59071, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q5F6E9	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q5F6E9, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q5F6E9, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q5SKW5	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q5SKW5, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q5SKW5, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q8T0W7	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q8T0W7, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q8T0W7, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q06124	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q06124, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q06124, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q94734	1.50 or better (19 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q94734, pairs	1.50 or better (19 proteins)	1
+heavy atom 4.5 Å; broad set (100 proteins, new); worse resolution	Q94734, pairs with zero expected count	1.50 or better (19 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	O14745	2	1 of 1 (100.0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	O14745, pairs	2	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	O14745, pairs with zero expected count	2	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P0A0C1	3	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P0A0C1, pairs	3	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P0A0C1, pairs with zero expected count	3	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P0A953	3	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P0A953, pairs	3	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P0A953, pairs with zero expected count	3	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P02754	2	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P02754, pairs	2	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P02754, pairs with zero expected count	2	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P34736	3	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P34736, pairs	3	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P34736, pairs with zero expected count	3	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P41052	1	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P41052, pairs	1	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P41052, pairs with zero expected count	1	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P94692	mixed	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P94692, pairs	mixed	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	P94692, pairs with zero expected count	mixed	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	Q9UBL3	2	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	Q9UBL3, pairs	2	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	Q9UBL3, pairs with zero expected count	2	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	Q03555	mixed	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	Q03555, pairs	mixed	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); CATH class	Q03555, pairs with zero expected count	mixed	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	O14745	fewer than 150	1 of 1 (100.0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	O14745, pairs	fewer than 150	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	O14745, pairs with zero expected count	fewer than 150	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P0A0C1	150 to 299	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P0A0C1, pairs	150 to 299	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P0A0C1, pairs with zero expected count	150 to 299	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P0A953	300 or more	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P0A953, pairs	300 or more	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P0A953, pairs with zero expected count	300 or more	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P9WPP3	300 or more	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P9WPP3, pairs	300 or more	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P9WPP3, pairs with zero expected count	300 or more	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P02754	150 to 299	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P02754, pairs	150 to 299	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P02754, pairs with zero expected count	150 to 299	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P34736	300 or more	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P34736, pairs	300 or more	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P34736, pairs with zero expected count	300 or more	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P41052	300 or more	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P41052, pairs	300 or more	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P41052, pairs with zero expected count	300 or more	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P94692	300 or more	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P94692, pairs	300 or more	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	P94692, pairs with zero expected count	300 or more	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	Q9UBL3	150 to 299	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	Q9UBL3, pairs	150 to 299	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	Q9UBL3, pairs with zero expected count	150 to 299	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	Q03555	300 or more	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	Q03555, pairs	300 or more	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); chain length	Q03555, pairs with zero expected count	300 or more	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	O14745	none	1 of 1 (100.0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	O14745, pairs	none	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	O14745, pairs with zero expected count	none	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P0A0C1	organic	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P0A0C1, pairs	organic	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P0A0C1, pairs with zero expected count	organic	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P0A953	none	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P0A953, pairs	none	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P0A953, pairs with zero expected count	none	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P9WPP3	organic	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P9WPP3, pairs	organic	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P9WPP3, pairs with zero expected count	organic	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P02754	none	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P02754, pairs	none	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P02754, pairs with zero expected count	none	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P34736	organic	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P34736, pairs	organic	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P34736, pairs with zero expected count	organic	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P41052	none	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P41052, pairs	none	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P41052, pairs with zero expected count	none	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P94692	organic	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P94692, pairs	organic	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	P94692, pairs with zero expected count	organic	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	Q9UBL3	organic	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	Q9UBL3, pairs	organic	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	Q9UBL3, pairs with zero expected count	organic	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	Q03555	none	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	Q03555, pairs	none	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); ligand class	Q03555, pairs with zero expected count	none	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	O14745	no	1 of 1 (100.0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	O14745, pairs	no	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	O14745, pairs with zero expected count	no	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P0A0C1	yes	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P0A0C1, pairs	yes	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P0A0C1, pairs with zero expected count	yes	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P0A953	no	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P0A953, pairs	no	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P0A953, pairs with zero expected count	no	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P9WPP3	yes	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P9WPP3, pairs	yes	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P9WPP3, pairs with zero expected count	yes	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P02754	no	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P02754, pairs	no	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P02754, pairs with zero expected count	no	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P34736	no	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P34736, pairs	no	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P34736, pairs with zero expected count	no	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P41052	yes	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P41052, pairs	yes	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P41052, pairs with zero expected count	yes	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P94692	no	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P94692, pairs	no	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	P94692, pairs with zero expected count	no	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	Q9UBL3	no	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	Q9UBL3, pairs	no	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	Q9UBL3, pairs with zero expected count	no	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	Q03555	no	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	Q03555, pairs	no	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); overlap	Q03555, pairs with zero expected count	no	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	O14745	1 (10 proteins)	1 of 1 (100.0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	O14745, pairs	1 (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	O14745, pairs with zero expected count	1 (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P0A0C1	1 (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P0A0C1, pairs	1 (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P0A0C1, pairs with zero expected count	1 (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P0A953	1 (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P0A953, pairs	1 (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P0A953, pairs with zero expected count	1 (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P9WPP3	1 (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P9WPP3, pairs	1 (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P9WPP3, pairs with zero expected count	1 (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P02754	1 (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P02754, pairs	1 (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P02754, pairs with zero expected count	1 (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P34736	1 (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P34736, pairs	1 (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P34736, pairs with zero expected count	1 (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P41052	1 (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P41052, pairs	1 (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P41052, pairs with zero expected count	1 (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P94692	1 (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P94692, pairs	1 (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	P94692, pairs with zero expected count	1 (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	Q9UBL3	1 (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	Q9UBL3, pairs	1 (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	Q9UBL3, pairs with zero expected count	1 (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	Q03555	1 (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	Q03555, pairs	1 (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); different studies s	Q03555, pairs with zero expected count	1 (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	O14745	cryo (10 proteins)	1 of 1 (100.0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	O14745, pairs	cryo (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	O14745, pairs with zero expected count	cryo (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P0A0C1	cryo (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P0A0C1, pairs	cryo (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P0A0C1, pairs with zero expected count	cryo (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P0A953	cryo (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P0A953, pairs	cryo (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P0A953, pairs with zero expected count	cryo (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P9WPP3	cryo (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P9WPP3, pairs	cryo (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P9WPP3, pairs with zero expected count	cryo (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P02754	cryo (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P02754, pairs	cryo (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P02754, pairs with zero expected count	cryo (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P34736	cryo (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P34736, pairs	cryo (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P34736, pairs with zero expected count	cryo (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P41052	cryo (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P41052, pairs	cryo (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P41052, pairs with zero expected count	cryo (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P94692	cryo (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P94692, pairs	cryo (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	P94692, pairs with zero expected count	cryo (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	Q9UBL3	cryo (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	Q9UBL3, pairs	cryo (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	Q9UBL3, pairs with zero expected count	cryo (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	Q03555	cryo (10 proteins)	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	Q03555, pairs	cryo (10 proteins)	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); temperature class	Q03555, pairs with zero expected count	cryo (10 proteins)	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	O14745	1.50 or better	1 of 1 (100.0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	O14745, pairs	1.50 or better	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	O14745, pairs with zero expected count	1.50 or better	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P0A0C1	above 2.00 to 2.50	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P0A0C1, pairs	above 2.00 to 2.50	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P0A0C1, pairs with zero expected count	above 2.00 to 2.50	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P0A953	above 2.00 to 2.50	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P0A953, pairs	above 2.00 to 2.50	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P0A953, pairs with zero expected count	above 2.00 to 2.50	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P9WPP3	1.50 or better	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P9WPP3, pairs	1.50 or better	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P9WPP3, pairs with zero expected count	1.50 or better	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P02754	above 2.00 to 2.50	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P02754, pairs	above 2.00 to 2.50	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P02754, pairs with zero expected count	above 2.00 to 2.50	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P34736	1.50 or better	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P34736, pairs	1.50 or better	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P34736, pairs with zero expected count	1.50 or better	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P41052	above 2.00 to 2.50	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P41052, pairs	above 2.00 to 2.50	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P41052, pairs with zero expected count	above 2.00 to 2.50	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P94692	above 1.50 to 2.00	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P94692, pairs	above 1.50 to 2.00	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	P94692, pairs with zero expected count	above 1.50 to 2.00	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	Q9UBL3	above 2.00 to 2.50	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	Q9UBL3, pairs	above 2.00 to 2.50	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	Q9UBL3, pairs with zero expected count	above 2.00 to 2.50	0
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	Q03555	above 1.50 to 2.00	0 of 1 (0%)
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	Q03555, pairs	above 1.50 to 2.00	1
+heavy atom 4.5 Å; multi-study set (10 proteins, new); worse resolution	Q03555, pairs with zero expected count	above 1.50 to 2.00	0

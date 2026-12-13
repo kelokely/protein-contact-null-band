@@ -1,0 +1,101 @@
+part	row	column	value
+C-alpha 8 Å	A4W515, median of y/μDPI	first held-out set (18 proteins, seen)	0.1207
+C-alpha 8 Å	D0C9L6, median of y/μDPI	first held-out set (18 proteins, seen)	0.5750
+C-alpha 8 Å	D9J2T9, median of y/μDPI	first held-out set (18 proteins, seen)	0.3139
+C-alpha 8 Å	I3VXG7, median of y/μDPI	first held-out set (18 proteins, seen)	0.2429
+C-alpha 8 Å	O68014, median of y/μDPI	development same state (34 proteins, seen)	0.1859
+C-alpha 8 Å	P0A334, median of y/μDPI	development same state (34 proteins, seen)	0.3324
+C-alpha 8 Å	P0ABQ4, median of y/μDPI	development same state (34 proteins, seen)	0.2836
+C-alpha 8 Å	P0AEG4, median of y/μDPI	first held-out set (18 proteins, seen)	0.5363
+C-alpha 8 Å	P0AEG6, median of y/μDPI	development same state (34 proteins, seen)	0.2028
+C-alpha 8 Å	P0C6U8, median of y/μDPI	development same state (34 proteins, seen)	0.6333
+C-alpha 8 Å	P0CL66, median of y/μDPI	first held-out set (18 proteins, seen)	0.2494
+C-alpha 8 Å	P0DTD1, median of y/μDPI	first held-out set (18 proteins, seen)	0.1822
+C-alpha 8 Å	P00183, median of y/μDPI	development same state (34 proteins, seen)	0.4696
+C-alpha 8 Å	P00533, median of y/μDPI	development same state (34 proteins, seen)	0.2176
+C-alpha 8 Å	P00651, median of y/μDPI	first held-out set (18 proteins, seen)	0.3199
+C-alpha 8 Å	P00698, median of y/μDPI	development same state (34 proteins, seen)	0.4990
+C-alpha 8 Å	P00720, median of y/μDPI	development same state (34 proteins, seen)	0.6300
+C-alpha 8 Å	P00760, median of y/μDPI	development same state (34 proteins, seen)	0.5742
+C-alpha 8 Å	P01112, median of y/μDPI	development same state (34 proteins, seen)	1.1966
+C-alpha 8 Å	P01837, median of y/μDPI	development same state (34 proteins, seen)	0.0000
+C-alpha 8 Å	P01889, median of y/μDPI	development same state (34 proteins, seen)	0.2438
+C-alpha 8 Å	P02185, median of y/μDPI	development same state (34 proteins, seen)	0.3499
+C-alpha 8 Å	P02791, median of y/μDPI	first held-out set (18 proteins, seen)	0.1191
+C-alpha 8 Å	P02883, median of y/μDPI	first held-out set (18 proteins, seen)	0.9280
+C-alpha 8 Å	P02945, median of y/μDPI	development same state (34 proteins, seen)	0.4419
+C-alpha 8 Å	P04578, median of y/μDPI	development same state (34 proteins, seen)	0.0000
+C-alpha 8 Å	P04637, median of y/μDPI	development same state (34 proteins, seen)	0.3450
+C-alpha 8 Å	P04908, median of y/μDPI	first held-out set (18 proteins, seen)	0.2491
+C-alpha 8 Å	P06873, median of y/μDPI	first held-out set (18 proteins, seen)	0.2443
+C-alpha 8 Å	P07148, median of y/μDPI	first held-out set (18 proteins, seen)	0.4693
+C-alpha 8 Å	P11838, median of y/μDPI	development same state (34 proteins, seen)	0.4711
+C-alpha 8 Å	P14210, median of y/μDPI	development same state (34 proteins, seen)	0.2476
+C-alpha 8 Å	P19491, median of y/μDPI	development same state (34 proteins, seen)	0.1325
+C-alpha 8 Å	P22629, median of y/μDPI	first held-out set (18 proteins, seen)	0.3949
+C-alpha 8 Å	P24300, median of y/μDPI	first held-out set (18 proteins, seen)	0.4931
+C-alpha 8 Å	P24941, median of y/μDPI	development same state (34 proteins, seen)	0.3864
+C-alpha 8 Å	P29476, median of y/μDPI	development same state (34 proteins, seen)	0.2305
+C-alpha 8 Å	P31224, median of y/μDPI	development same state (34 proteins, seen)	0.3473
+C-alpha 8 Å	P31749, median of y/μDPI	development same state (34 proteins, seen)	0.4782
+C-alpha 8 Å	P32357, median of y/μDPI	first held-out set (18 proteins, seen)	0.2749
+C-alpha 8 Å	P53355, median of y/μDPI	development same state (34 proteins, seen)	0.4537
+C-alpha 8 Å	P61769, median of y/μDPI	development same state (34 proteins, seen)	0.2101
+C-alpha 8 Å	P68431, median of y/μDPI	development same state (34 proteins, seen)	0.0809
+C-alpha 8 Å	P69905, median of y/μDPI	development same state (34 proteins, seen)	0.2357
+C-alpha 8 Å	P81180, median of y/μDPI	development same state (34 proteins, seen)	0.5762
+C-alpha 8 Å	Q2RSB2, median of y/μDPI	development same state (34 proteins, seen)	0.6528
+C-alpha 8 Å	Q4K977, median of y/μDPI	first held-out set (18 proteins, seen)	0.1453
+C-alpha 8 Å	Q9NLB2, median of y/μDPI	first held-out set (18 proteins, seen)	0.3449
+C-alpha 8 Å	Q9Y4B6, median of y/μDPI	development same state (34 proteins, seen)	0.4338
+C-alpha 8 Å	Q13418, median of y/μDPI	development same state (34 proteins, seen)	0.3742
+heavy atom 4.5 Å	A4W515, median of y/μDPI	first held-out set (18 proteins, seen)	0.1122
+heavy atom 4.5 Å	D0C9L6, median of y/μDPI	first held-out set (18 proteins, seen)	0.6927
+heavy atom 4.5 Å	D9J2T9, median of y/μDPI	first held-out set (18 proteins, seen)	0.2524
+heavy atom 4.5 Å	I3VXG7, median of y/μDPI	first held-out set (18 proteins, seen)	0.2092
+heavy atom 4.5 Å	O68014, median of y/μDPI	development same state (34 proteins, seen)	0.6206
+heavy atom 4.5 Å	P0A334, median of y/μDPI	development same state (34 proteins, seen)	0.3858
+heavy atom 4.5 Å	P0ABQ4, median of y/μDPI	development same state (34 proteins, seen)	1.1363
+heavy atom 4.5 Å	P0AEG4, median of y/μDPI	first held-out set (18 proteins, seen)	0.3795
+heavy atom 4.5 Å	P0AEG6, median of y/μDPI	development same state (34 proteins, seen)	0.2607
+heavy atom 4.5 Å	P0C6U8, median of y/μDPI	development same state (34 proteins, seen)	0.8653
+heavy atom 4.5 Å	P0CL66, median of y/μDPI	first held-out set (18 proteins, seen)	0.3761
+heavy atom 4.5 Å	P0DTD1, median of y/μDPI	first held-out set (18 proteins, seen)	0.1919
+heavy atom 4.5 Å	P00183, median of y/μDPI	development same state (34 proteins, seen)	0.6044
+heavy atom 4.5 Å	P00533, median of y/μDPI	development same state (34 proteins, seen)	0.4073
+heavy atom 4.5 Å	P00651, median of y/μDPI	first held-out set (18 proteins, seen)	0.5017
+heavy atom 4.5 Å	P00698, median of y/μDPI	development same state (34 proteins, seen)	0.6809
+heavy atom 4.5 Å	P00720, median of y/μDPI	development same state (34 proteins, seen)	0.6058
+heavy atom 4.5 Å	P00760, median of y/μDPI	development same state (34 proteins, seen)	0.7217
+heavy atom 4.5 Å	P01112, median of y/μDPI	development same state (34 proteins, seen)	1.6146
+heavy atom 4.5 Å	P01837, median of y/μDPI	development same state (34 proteins, seen)	0.0263
+heavy atom 4.5 Å	P01889, median of y/μDPI	development same state (34 proteins, seen)	0.3280
+heavy atom 4.5 Å	P02185, median of y/μDPI	development same state (34 proteins, seen)	0.5905
+heavy atom 4.5 Å	P02791, median of y/μDPI	first held-out set (18 proteins, seen)	0.2238
+heavy atom 4.5 Å	P02883, median of y/μDPI	first held-out set (18 proteins, seen)	1.8228
+heavy atom 4.5 Å	P02945, median of y/μDPI	development same state (34 proteins, seen)	0.5545
+heavy atom 4.5 Å	P04578, median of y/μDPI	development same state (34 proteins, seen)	0.1726
+heavy atom 4.5 Å	P04637, median of y/μDPI	development same state (34 proteins, seen)	0.5569
+heavy atom 4.5 Å	P04908, median of y/μDPI	first held-out set (18 proteins, seen)	0.1271
+heavy atom 4.5 Å	P06873, median of y/μDPI	first held-out set (18 proteins, seen)	0.3494
+heavy atom 4.5 Å	P07148, median of y/μDPI	first held-out set (18 proteins, seen)	0.4441
+heavy atom 4.5 Å	P11838, median of y/μDPI	development same state (34 proteins, seen)	0.4356
+heavy atom 4.5 Å	P14210, median of y/μDPI	development same state (34 proteins, seen)	0.4347
+heavy atom 4.5 Å	P19491, median of y/μDPI	development same state (34 proteins, seen)	0.2187
+heavy atom 4.5 Å	P22629, median of y/μDPI	first held-out set (18 proteins, seen)	0.2313
+heavy atom 4.5 Å	P24300, median of y/μDPI	first held-out set (18 proteins, seen)	0.3672
+heavy atom 4.5 Å	P24941, median of y/μDPI	development same state (34 proteins, seen)	0.8204
+heavy atom 4.5 Å	P29476, median of y/μDPI	development same state (34 proteins, seen)	0.2381
+heavy atom 4.5 Å	P31224, median of y/μDPI	development same state (34 proteins, seen)	0.4360
+heavy atom 4.5 Å	P31749, median of y/μDPI	development same state (34 proteins, seen)	0.5431
+heavy atom 4.5 Å	P32357, median of y/μDPI	first held-out set (18 proteins, seen)	0.4033
+heavy atom 4.5 Å	P53355, median of y/μDPI	development same state (34 proteins, seen)	0.6918
+heavy atom 4.5 Å	P61769, median of y/μDPI	development same state (34 proteins, seen)	0.4079
+heavy atom 4.5 Å	P68431, median of y/μDPI	development same state (34 proteins, seen)	0.0779
+heavy atom 4.5 Å	P69905, median of y/μDPI	development same state (34 proteins, seen)	0.0981
+heavy atom 4.5 Å	P81180, median of y/μDPI	development same state (34 proteins, seen)	0.4128
+heavy atom 4.5 Å	Q2RSB2, median of y/μDPI	development same state (34 proteins, seen)	0.7002
+heavy atom 4.5 Å	Q4K977, median of y/μDPI	first held-out set (18 proteins, seen)	0.5805
+heavy atom 4.5 Å	Q9NLB2, median of y/μDPI	first held-out set (18 proteins, seen)	0.4695
+heavy atom 4.5 Å	Q9Y4B6, median of y/μDPI	development same state (34 proteins, seen)	0.4373
+heavy atom 4.5 Å	Q13418, median of y/μDPI	development same state (34 proteins, seen)	0.6765

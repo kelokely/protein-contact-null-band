@@ -1,0 +1,43 @@
+part	row	column	value
+C-alpha 8 Å	control site flagged at 4.5 Å: P36639	chemistry set, apo against apo controls (new)	0
+C-alpha 8 Å	control site flagged at 4.5 Å: P63279	chemistry set, holo against holo controls (new)	0
+C-alpha 8 Å	control site flagged at 4.5 Å: Q0GMU2	chemistry set, holo against holo controls (new)	0
+C-alpha 8 Å	control site flagged at 4.5 Å: Q1LCS4	chemistry set, apo against apo controls (new)	0
+C-alpha 8 Å	control site flagged at 4.5 Å: Q5SKW5	chemistry set, holo against holo controls (new)	0
+C-alpha 8 Å	control site flagged at 4.5 Å: Q7S860	chemistry set, apo against apo controls (new)	0
+C-alpha 8 Å	control site flagged at 4.5 Å: Q9HKI3	chemistry set, holo against holo controls (new)	0
+C-alpha 8 Å	control site flagged at 6.0 Å: P36639	chemistry set, apo against apo controls (new)	0
+C-alpha 8 Å	control site flagged at 6.0 Å: P63279	chemistry set, holo against holo controls (new)	0
+C-alpha 8 Å	control site flagged at 6.0 Å: Q0GMU2	chemistry set, holo against holo controls (new)	0
+C-alpha 8 Å	control site flagged at 6.0 Å: Q1LCS4	chemistry set, apo against apo controls (new)	0
+C-alpha 8 Å	control site flagged at 6.0 Å: Q5SKW5	chemistry set, holo against holo controls (new)	0
+C-alpha 8 Å	control site flagged at 6.0 Å: Q7S860	chemistry set, apo against apo controls (new)	0
+C-alpha 8 Å	control site flagged at 6.0 Å: Q9HKI3	chemistry set, holo against holo controls (new)	0
+C-alpha 8 Å	control whole chain flagged: P36639	chemistry set, apo against apo controls (new)	0
+C-alpha 8 Å	control whole chain flagged: P63279	chemistry set, holo against holo controls (new)	0
+C-alpha 8 Å	control whole chain flagged: Q0GMU2	chemistry set, holo against holo controls (new)	0
+C-alpha 8 Å	control whole chain flagged: Q1LCS4	chemistry set, apo against apo controls (new)	0
+C-alpha 8 Å	control whole chain flagged: Q5SKW5	chemistry set, holo against holo controls (new)	0
+C-alpha 8 Å	control whole chain flagged: Q7S860	chemistry set, apo against apo controls (new)	0
+C-alpha 8 Å	control whole chain flagged: Q9HKI3	chemistry set, holo against holo controls (new)	0
+heavy atom 4.5 Å	control site flagged at 4.5 Å: P36639	chemistry set, apo against apo controls (new)	0
+heavy atom 4.5 Å	control site flagged at 4.5 Å: P63279	chemistry set, holo against holo controls (new)	0
+heavy atom 4.5 Å	control site flagged at 4.5 Å: Q0GMU2	chemistry set, holo against holo controls (new)	0
+heavy atom 4.5 Å	control site flagged at 4.5 Å: Q1LCS4	chemistry set, apo against apo controls (new)	0
+heavy atom 4.5 Å	control site flagged at 4.5 Å: Q5SKW5	chemistry set, holo against holo controls (new)	1
+heavy atom 4.5 Å	control site flagged at 4.5 Å: Q7S860	chemistry set, apo against apo controls (new)	0
+heavy atom 4.5 Å	control site flagged at 4.5 Å: Q9HKI3	chemistry set, holo against holo controls (new)	0
+heavy atom 4.5 Å	control site flagged at 6.0 Å: P36639	chemistry set, apo against apo controls (new)	0
+heavy atom 4.5 Å	control site flagged at 6.0 Å: P63279	chemistry set, holo against holo controls (new)	0
+heavy atom 4.5 Å	control site flagged at 6.0 Å: Q0GMU2	chemistry set, holo against holo controls (new)	0
+heavy atom 4.5 Å	control site flagged at 6.0 Å: Q1LCS4	chemistry set, apo against apo controls (new)	0
+heavy atom 4.5 Å	control site flagged at 6.0 Å: Q5SKW5	chemistry set, holo against holo controls (new)	1
+heavy atom 4.5 Å	control site flagged at 6.0 Å: Q7S860	chemistry set, apo against apo controls (new)	0
+heavy atom 4.5 Å	control site flagged at 6.0 Å: Q9HKI3	chemistry set, holo against holo controls (new)	0
+heavy atom 4.5 Å	control whole chain flagged: P36639	chemistry set, apo against apo controls (new)	0
+heavy atom 4.5 Å	control whole chain flagged: P63279	chemistry set, holo against holo controls (new)	0
+heavy atom 4.5 Å	control whole chain flagged: Q0GMU2	chemistry set, holo against holo controls (new)	0
+heavy atom 4.5 Å	control whole chain flagged: Q1LCS4	chemistry set, apo against apo controls (new)	0
+heavy atom 4.5 Å	control whole chain flagged: Q5SKW5	chemistry set, holo against holo controls (new)	0
+heavy atom 4.5 Å	control whole chain flagged: Q7S860	chemistry set, apo against apo controls (new)	0
+heavy atom 4.5 Å	control whole chain flagged: Q9HKI3	chemistry set, holo against holo controls (new)	0

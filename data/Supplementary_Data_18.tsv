@@ -1,0 +1,41 @@
+part	row	column	value
+C-alpha 8 Å; region, all	the calibration: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+C-alpha 8 Å; region, all	exposure-only model: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	0
+C-alpha 8 Å; region, all	exposure and resolution model: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+C-alpha 8 Å; region, all	any switched contact: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+C-alpha 8 Å; region, all	raw switched count: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+C-alpha 8 Å; region, all	switched fraction: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+C-alpha 8 Å; region, all	DPI expected count without a fit: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	-
+C-alpha 8 Å; region, all	DPI covariate model: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	-
+C-alpha 8 Å; region, all	overdispersed count model (further comparator): endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+C-alpha 8 Å; region, all	C-alpha RMSD with a resolution expectation (further comparator): endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	0
+C-alpha 8 Å; whole chain, all	the calibration: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+C-alpha 8 Å; whole chain, all	exposure-only model: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	0
+C-alpha 8 Å; whole chain, all	exposure and resolution model: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+C-alpha 8 Å; whole chain, all	any switched contact: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+C-alpha 8 Å; whole chain, all	raw switched count: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	0
+C-alpha 8 Å; whole chain, all	switched fraction: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	0
+C-alpha 8 Å; whole chain, all	DPI expected count without a fit: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	-
+C-alpha 8 Å; whole chain, all	DPI covariate model: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	-
+C-alpha 8 Å; whole chain, all	overdispersed count model (further comparator): endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+C-alpha 8 Å; whole chain, all	C-alpha RMSD with a resolution expectation (further comparator): endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+heavy atom 4.5 Å; region, all	the calibration: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+heavy atom 4.5 Å; region, all	exposure-only model: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	0
+heavy atom 4.5 Å; region, all	exposure and resolution model: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+heavy atom 4.5 Å; region, all	any switched contact: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+heavy atom 4.5 Å; region, all	raw switched count: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	0
+heavy atom 4.5 Å; region, all	switched fraction: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+heavy atom 4.5 Å; region, all	DPI expected count without a fit: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	-
+heavy atom 4.5 Å; region, all	DPI covariate model: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	-
+heavy atom 4.5 Å; region, all	overdispersed count model (further comparator): endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+heavy atom 4.5 Å; region, all	C-alpha RMSD with a resolution expectation (further comparator): endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	0
+heavy atom 4.5 Å; whole chain, all	the calibration: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	0
+heavy atom 4.5 Å; whole chain, all	exposure-only model: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	0
+heavy atom 4.5 Å; whole chain, all	exposure and resolution model: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	0
+heavy atom 4.5 Å; whole chain, all	any switched contact: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1
+heavy atom 4.5 Å; whole chain, all	raw switched count: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	0
+heavy atom 4.5 Å; whole chain, all	switched fraction: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	0
+heavy atom 4.5 Å; whole chain, all	DPI expected count without a fit: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	-
+heavy atom 4.5 Å; whole chain, all	DPI covariate model: endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	-
+heavy atom 4.5 Å; whole chain, all	overdispersed count model (further comparator): endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	0
+heavy atom 4.5 Å; whole chain, all	C-alpha RMSD with a resolution expectation (further comparator): endothiapepsin domain movement	endothiapepsin domain movement (development, seen)	1

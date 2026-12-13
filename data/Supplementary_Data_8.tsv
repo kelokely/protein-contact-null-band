@@ -1,0 +1,111 @@
+pair	pair label	refinement program	restraint type	r.m.s. positional deviation
+8ZN3, copies 1 and 2	protein seen, pair new	REFMAC	-	-
+8ZN3, copies 1 and 3	protein seen, pair new	REFMAC	-	-
+8ZN3, copies 1 and 4	protein seen, pair new	REFMAC	-	-
+8ZN3, copies 1 and 5	protein seen, pair new	REFMAC	-	-
+8ZN3, copies 1 and 6	protein seen, pair new	REFMAC	-	-
+8ZN3, copies 2 and 3	protein seen, pair new	REFMAC	-	-
+8ZN3, copies 2 and 4	protein seen, pair new	REFMAC	-	-
+8ZN3, copies 2 and 5	protein seen, pair new	REFMAC	-	-
+8ZN3, copies 2 and 6	protein seen, pair new	REFMAC	-	-
+8ZN3, copies 3 and 4	protein seen, pair new	REFMAC	-	-
+8ZN3, copies 3 and 5	protein seen, pair new	REFMAC	-	-
+8ZN3, copies 3 and 6	protein seen, pair new	REFMAC	-	-
+8ZN3, copies 4 and 5	protein seen, pair new	REFMAC	-	-
+8ZN3, copies 4 and 6	protein seen, pair new	REFMAC	-	-
+8ZN3, copies 5 and 6	protein seen, pair new	REFMAC	-	-
+9IYE, copies 1 and 2	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYE, copies 1 and 3	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYE, copies 1 and 4	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYE, copies 1 and 5	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYE, copies 1 and 6	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYE, copies 2 and 3	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYE, copies 2 and 4	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYE, copies 2 and 5	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYE, copies 2 and 6	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYE, copies 3 and 4	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYE, copies 3 and 5	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYE, copies 3 and 6	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYE, copies 4 and 5	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYE, copies 4 and 6	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYE, copies 5 and 6	protein seen, pair new	REFMAC	Local ncs	0.09992; 0.12740; 0.11042; 0.08167; 0.10190; 0.11845; 0.09916; 0.10786; 0.08248; 0.13447; 0.12559; 0.11939; 0.12002; 0.09774; 0.11039
+9IYF, copies 1 and 2	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYF, copies 1 and 3	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYF, copies 1 and 4	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYF, copies 1 and 5	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYF, copies 1 and 6	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYF, copies 2 and 3	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYF, copies 2 and 4	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYF, copies 2 and 5	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYF, copies 2 and 6	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYF, copies 3 and 4	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYF, copies 3 and 5	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYF, copies 3 and 6	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYF, copies 4 and 5	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYF, copies 4 and 6	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYF, copies 5 and 6	protein seen, pair new	REFMAC	Local ncs	0.10581; 0.13948; 0.11647; 0.08715; 0.10634; 0.13086; 0.10736; 0.11402; 0.08974; 0.14649; 0.13805; 0.13135; 0.12780; 0.10702; 0.11558
+9IYH, copies 1 and 2	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+9IYH, copies 1 and 3	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+9IYH, copies 1 and 4	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+9IYH, copies 1 and 5	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+9IYH, copies 1 and 6	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+9IYH, copies 2 and 3	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+9IYH, copies 2 and 4	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+9IYH, copies 2 and 5	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+9IYH, copies 2 and 6	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+9IYH, copies 3 and 4	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+9IYH, copies 3 and 5	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+9IYH, copies 3 and 6	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+9IYH, copies 4 and 5	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+9IYH, copies 4 and 6	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+9IYH, copies 5 and 6	protein seen, pair new	REFMAC	Local ncs	0.09264; 0.12241; 0.10487; 0.08339; 0.09424; 0.11131; 0.09903; 0.10495; 0.07601; 0.12659; 0.12015; 0.10926; 0.11416; 0.09204; 0.10811
+5AV6, copies 1 and 2	protein seen, pair new	PHENIX	-	-
+5AV8, copies 1 and 2	protein seen, pair new	PHENIX	-	-
+5AV9, copies 1 and 2	protein seen, pair new	PHENIX	-	-
+5AVB, copies 1 and 2	protein seen, pair new	PHENIX	-	-
+5AVC, copies 1 and 2	protein seen, pair new	PHENIX	-	-
+5QNI, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNJ, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNK, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNL, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNM, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNN, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNO, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNP, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNQ, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNR, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNS, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNT, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNU, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNV, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNW, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNX, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNY, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QNZ, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QO0, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QO1, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QO2, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QO3, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QO4, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QO5, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QO6, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QO7, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QO8, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QO9, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QOA, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+5QOB, copies 1 and 2	protein seen, pair new	PHENIX	TORSIONAL	-
+8Y24, copies 1 and 2	protein seen, pair new	PHENIX	-	-
+8Y24, copies 1 and 3	protein seen, pair new	PHENIX	-	-
+8Y24, copies 1 and 4	protein seen, pair new	PHENIX	-	-
+8Y24, copies 2 and 3	protein seen, pair new	PHENIX	-	-
+8Y24, copies 2 and 4	protein seen, pair new	PHENIX	-	-
+8Y24, copies 3 and 4	protein seen, pair new	PHENIX	-	-
+8Y25, copies 1 and 2	protein seen, pair new	PHENIX	-	-
+8Y25, copies 1 and 3	protein seen, pair new	PHENIX	-	-
+8Y25, copies 1 and 4	protein seen, pair new	PHENIX	-	-
+8Y25, copies 2 and 3	protein seen, pair new	PHENIX	-	-
+8Y25, copies 2 and 4	protein seen, pair new	PHENIX	-	-
+8Y25, copies 3 and 4	protein seen, pair new	PHENIX	-	-
+7L9Q, copies 1 and 2	protein seen, pair new	REFMAC	-	-
+7L9S, copies 1 and 2	protein seen, pair new	REFMAC	-	-
+7L9W, copies 1 and 2	protein seen, pair new	REFMAC	-	-

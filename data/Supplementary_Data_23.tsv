@@ -1,0 +1,1311 @@
+set	protein	first entry	second entry	contact rule	numbering	residue 1	residue 2	contact present only in	distance in first (Å)	distance in second (Å)
+known change	KcsA	1K4C chain C	1K4D chain C	C-alpha 8 Å	UniProt	ALA73	VAL76	first	7.80	8.08
+known change	KcsA	1K4C chain C	1K4D chain C	C-alpha 8 Å	UniProt	THR75	GLY99	first	7.79	8.16
+known change	KcsA	1K4C chain C	1K4D chain C	C-alpha 8 Å	UniProt	THR75	ILE100	first	7.66	8.01
+known change	KcsA	1K4C chain C	1K4D chain C	C-alpha 8 Å	UniProt	GLY77	ASP80	first	7.98	8.35
+known change	KcsA	1K4C chain C	1K4D chain C	heavy atom 4.5 Å	UniProt	GLU71	GLY77	first	3.00	4.60
+known change	KcsA	1K4C chain C	1K4D chain C	heavy atom 4.5 Å	UniProt	GLU71	GLY79	first	4.22	4.92
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	GLY14	ARG131	second	-	7.93
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	GLY14	VAL132	second	-	7.24
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	THR15	ARG131	second	-	7.56
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	THR15	VAL132	second	-	6.30
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	THR15	TYR133	second	-	7.84
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	GLN18	ARG131	second	-	7.42
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	ASP33	GLY130	second	-	6.16
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	ALA37	PRO128	second	-	8.00
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	MET53	ASP158	second	-	6.81
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	ASP54	LYS157	second	-	7.01
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	ASP54	ASP158	second	-	5.42
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	ALA55	ASP158	second	-	7.58
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	GLY56	ASP158	second	-	6.75
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	GLU114	ASP118	first	6.08	8.57
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	ILE120	GLN160	second	8.08	7.72
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	VAL121	VAL164	first	7.47	-
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	GLY122	ASP159	first	7.64	-
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	ARG124	GLY144	first	7.62	8.12
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	VAL135	GLU143	first	7.81	8.10
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	PHE137	PRO201	second	-	7.96
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	PHE137	VAL202	second	-	7.91
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	ASN138	VAL202	second	-	7.45
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	LYS141	ASP146	first	7.97	8.13
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	GLU143	ASP146	first	7.97	8.41
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	LYS145	THR149	second	8.19	7.90
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	ASP147	GLU151	first	7.73	8.07
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	VAL148	GLU151	first	7.87	8.09
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	THR155	GLN160	first	7.47	-
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	ARG156	GLN160	first	6.94	8.41
+known change	adenylate kinase	4AKE chain A	1AKE chain A	C-alpha 8 Å	UniProt	LYS157	THR163	first	7.76	-
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	PRO9	ILE120	second	4.61	4.02
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	GLY10	ARG119	second	4.68	3.13
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	GLY12	ARG119	second	-	4.14
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	GLY14	VAL132	second	-	4.15
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	THR15	VAL132	second	-	3.55
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	THR15	ASN138	second	-	3.97
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	GLN18	GLY130	second	-	4.06
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	GLN18	ARG131	second	-	3.35
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	GLN18	VAL132	second	-	3.04
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ASP33	SER129	second	-	4.37
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ASP33	GLY130	second	-	3.69
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ARG36	ARG156	second	-	3.14
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ARG36	LYS157	second	-	4.25
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	LYS40	ALA127	second	-	4.21
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	MET53	ASP158	second	-	3.61
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	GLU114	ASP118	first	2.94	5.46
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ASP118	PHE137	first	4.19	4.76
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ARG119	GLY122	second	5.02	3.28
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ILE120	ARG167	second	5.03	4.18
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	VAL121	THR155	first	4.43	-
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	VAL121	ASP159	first	3.12	4.98
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	VAL121	GLN160	first	4.30	-
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	VAL121	GLU161	first	3.41	5.05
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	VAL121	VAL164	first	4.13	-
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ARG123	THR154	first	3.99	4.53
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ARG123	ARG167	second	-	3.59
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ARG124	HIS126	second	4.52	4.48
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	VAL125	ASP159	first	4.44	-
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ALA127	THR154	first	4.03	4.64
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	VAL135	GLU143	first	3.71	-
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	PHE137	VAL202	second	-	4.37
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ASN138	VAL202	second	-	4.12
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	PRO139	GLU143	first	3.38	-
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	VAL142	ASP147	first	3.60	4.63
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	GLY144	GLU151	second	4.62	3.98
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	LYS145	GLY150	second	4.63	3.48
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	THR155	ASP159	first	4.50	5.34
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ARG156	GLN160	first	3.62	4.71
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ARG156	ARG167	second	-	3.79
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	LYS157	THR163	first	3.72	5.29
+known change	adenylate kinase	4AKE chain A	1AKE chain A	heavy atom 4.5 Å	UniProt	ASP159	ARG167	second	5.19	2.79
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	ASN111	THR178	first	7.80	8.03
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	ASN111	PRO180	first	7.37	-
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	ASN111	ASP181	first	6.98	-
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	GLU115	PRO180	first	7.68	8.78
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	LYS116	ASP181	second	8.00	6.07
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	TYR176	PHE191	second	8.82	7.85
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	THR178	PRO185	first	7.11	8.45
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	THR178	GLU186	first	7.78	-
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	TRP179	GLY183	first	6.66	8.66
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	TRP179	GLU186	first	7.42	-
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	TRP179	ARG221	first	7.93	8.56
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	ASP181	ARG221	first	7.67	-
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	PHE182	GLY220	first	6.73	-
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	PHE182	ARG221	first	7.34	-
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	PHE182	GLN262	first	6.73	-
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	PHE182	THR263	first	6.87	-
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	PHE182	GLN266	first	7.88	-
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	GLY183	ARG221	first	7.76	-
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	GLY183	THR263	first	7.91	8.96
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	VAL184	ARG221	first	7.63	-
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	PRO185	SER190	first	7.16	8.54
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	PRO185	PHE191	first	6.14	8.21
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	PRO185	PHE269	second	8.08	7.74
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	GLU186	SER190	first	6.74	-
+known change	PTP1B	1SUG chain A	1T49 chain A	C-alpha 8 Å	UniProt	GLU186	PHE191	first	7.70	-
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	ARG112	TRP179	second	-	3.35
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	ARG112	ASP181	second	-	3.12
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	GLU115	TRP179	first	3.84	4.63
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	LYS120	ASP181	first	4.12	-
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	TYR152	HIS175	first	4.29	4.54
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	THR154	THR177	second	4.76	4.45
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	TYR176	PRO185	first	3.49	4.53
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	TYR176	GLU186	first	4.43	-
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	THR178	GLU186	first	3.80	-
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	TRP179	PHE225	first	4.34	-
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	TRP179	GLN266	second	4.79	4.47
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	TRP179	PHE269	second	5.09	3.89
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	PRO180	PRO185	second	5.30	3.99
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	ASP181	ARG221	first	3.17	4.78
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	PHE182	VAL184	second	4.69	3.72
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	PHE182	GLN262	first	3.37	-
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	PHE182	THR263	first	3.76	-
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	PHE182	GLN266	first	3.79	-
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	GLY183	GLN266	first	3.08	-
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	PRO185	SER190	first	4.28	5.39
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	PRO185	PHE191	first	3.91	5.33
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	GLU186	PRO188	second	4.78	4.42
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	GLU186	SER190	first	3.99	-
+known change	PTP1B	1SUG chain A	1T49 chain A	heavy atom 4.5 Å	UniProt	GLU186	LEU272	second	-	4.22
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	ASP11	GLU118	second	8.14	7.81
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	ARG12	THR123	second	8.47	7.89
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	ILE14	MET20	first	6.91	8.66
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	ILE14	ASP122	first	7.84	8.28
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	GLY15	ASN18	first	6.16	8.12
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	GLY15	PRO21	first	7.11	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	GLY15	HIS124	first	7.12	8.22
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	MET16	PRO21	first	6.93	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	MET16	THR46	second	-	7.49
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	MET16	SER49	second	-	7.05
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	MET16	GLU120	first	7.25	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	MET16	GLY121	first	4.22	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	MET16	ASP122	first	5.08	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	MET16	THR123	first	6.44	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	GLU17	MET20	second	8.27	4.92
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	GLU17	SER49	second	-	7.95
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	GLU17	GLY121	first	7.37	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	GLU17	ASP122	first	6.85	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	ASN18	PRO21	second	-	7.68
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	ASN18	HIS45	first	6.93	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	ASN18	THR46	first	7.31	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	ASN18	SER49	first	5.93	8.56
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	ALA19	SER49	first	6.10	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	TRP22	SER148	second	8.14	6.00
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	TRP22	HIS149	second	8.88	6.76
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	ASN23	GLN146	second	8.96	7.49
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	C-alpha 8 Å	UniProt	ASN23	HIS149	second	-	7.51
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	ALA9	VAL119	second	4.77	4.34
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	VAL13	TRP22	first	4.21	5.18
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	ILE14	TRP22	first	3.99	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	ILE14	GLY96	first	4.34	4.96
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	GLY15	MET20	second	4.90	3.50
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	GLY15	GLY121	first	3.22	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	GLY15	ASP122	first	2.95	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	GLY15	THR123	first	3.50	5.38
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	MET16	MET20	second	4.99	2.80
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	MET16	PRO21	first	4.39	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	MET16	HIS45	second	-	3.49
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	MET16	THR46	second	-	2.97
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	MET16	SER49	second	-	3.29
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	MET16	GLU120	first	3.57	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	MET16	GLY121	first	3.53	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	MET16	ASP122	first	3.13	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	GLU17	MET20	second	-	2.89
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	GLU17	TRP22	second	-	4.43
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	GLU17	LEU28	second	-	3.81
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	GLU17	ASP122	first	2.77	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	ASN18	MET20	second	4.75	3.09
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	ASN18	HIS45	first	3.11	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	ASN18	THR46	first	4.46	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	ASN18	GLU48	first	4.15	-
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	PRO21	HIS149	second	-	4.15
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	TRP22	ALA117	second	5.45	4.47
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	TRP22	SER148	second	-	3.64
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	TRP22	HIS149	second	4.59	3.44
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	ASN23	GLN146	second	4.61	3.30
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	ASN23	ASN147	second	4.77	3.53
+known change	dihydrofolate reductase	1RX2 chain A	1RX6 chain A	heavy atom 4.5 Å	UniProt	ASN23	SER148	second	4.55	2.78
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	ILE121	PHE282	first	7.95	8.76
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	LEU124	MET279	first	6.60	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	MET215	MET279	second	8.05	7.53
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	VAL216	MET279	second	8.19	7.75
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	TYR219	LEU275	second	-	7.04
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	TYR219	GLY276	first	7.50	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	TYR219	MET279	second	-	7.84
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	ALA226	HIS269	first	6.76	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	ALA271	SER329	first	6.96	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	THR274	ILE325	first	6.88	8.74
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	THR274	TYR326	first	7.05	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	THR274	ARG328	first	6.81	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	THR274	SER329	first	7.72	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	LEU275	GLY280	second	8.62	7.95
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	ILE278	ASN322	first	6.18	8.92
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	C-alpha 8 Å	UniProt	PHE282	GLY315	first	7.72	8.48
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	THR68	LEU275	first	4.16	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	ILE72	LEU275	first	4.26	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	LEU75	ILE278	first	3.97	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	VAL117	PHE282	first	3.81	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	SER120	PHE282	first	3.51	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	LEU124	ILE278	first	3.68	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	LEU124	MET279	first	3.36	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	ILE127	LEU275	first	3.97	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	ILE127	MET279	first	3.99	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	ALA128	MET279	first	3.69	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	ARG131	LEU272	first	4.25	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	ARG131	LEU275	first	3.62	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	ILE135	LEU272	first	3.62	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	TYR141	GLU268	first	3.79	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	TYR141	HIS269	first	3.31	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	TYR141	LEU272	first	4.21	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	LEU212	MET279	second	-	3.59
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	LEU212	PHE282	second	-	3.92
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	MET215	PHE282	second	-	3.78
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	VAL216	MET279	second	-	3.85
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	TYR219	LEU272	first	2.64	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	TYR219	GLY276	first	3.70	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	TYR219	ILE278	second	-	3.44
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	VAL222	LEU272	first	3.89	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	VAL222	LEU275	second	-	3.72
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	PHE223	LYS273	first	4.34	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	PHE223	LEU275	second	-	4.44
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	PHE223	GLY276	first	4.17	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	ALA226	GLU268	second	-	4.25
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	ALA226	HIS269	first	3.12	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	ALA226	LEU272	first	3.57	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	LYS227	GLU268	second	-	3.22
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	LYS227	LEU272	second	-	4.19
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	LYS270	ARG328	first	3.21	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	LYS273	ARG328	first	3.60	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	THR274	ILE325	first	3.80	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	THR274	TYR326	first	4.41	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	THR274	ARG328	first	3.06	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	ILE277	ILE325	first	3.65	4.52
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	ILE277	ARG328	first	3.87	-
+known change	beta2 adrenergic receptor	2RH1 chain A	3P0G chain A	heavy atom 4.5 Å	UniProt	ILE278	ASN322	first	3.26	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	THR347	LEU540	first	7.91	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	ALA350	LEU540	first	7.26	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	ASP351	ASP538	first	7.86	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	ASP351	LEU539	first	6.25	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	ASP351	LEU540	first	5.20	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	LEU354	LEU539	first	7.17	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	LEU354	LEU540	first	7.34	8.85
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	VAL355	LEU539	first	7.92	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	VAL355	MET543	second	-	7.41
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	ILE358	MET543	second	-	7.26
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	ILE358	LEU544	second	-	6.86
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	LEU372	LEU541	second	-	7.56
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	LEU372	LEU544	second	-	7.13
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	LEU372	ASP545	second	-	6.80
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	HIS373	LEU541	second	-	7.64
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	GLN375	LEU544	second	-	7.81
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	VAL376	LEU540	second	-	6.00
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	VAL376	LEU541	second	-	6.00
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	VAL376	LEU544	second	-	7.24
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	LEU379	LEU540	second	-	7.67
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	GLU380	LEU540	second	-	7.47
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	GLU380	MET543	first	5.28	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	GLU380	LEU544	first	7.93	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	GLU380	ALA546	first	5.92	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	CYS381	ALA546	first	7.46	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	TRP383	MET543	first	7.14	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	MET522	LEU544	first	6.88	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	TYR526	LEU544	first	7.53	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	VAL534	ASP538	second	-	6.60
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	VAL534	LEU539	second	-	6.84
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	PRO535	ASP538	second	-	5.47
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	PRO535	LEU539	second	-	6.55
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	LEU536	LEU539	second	-	5.08
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	LEU536	LEU540	second	8.30	6.01
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	LEU536	LEU541	first	7.22	8.37
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	MET543	HIS547	first	7.13	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	LEU544	HIS547	first	5.66	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	LEU544	ARG548	first	6.80	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	C-alpha 8 Å	UniProt	ASP545	ARG548	first	5.04	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	THR347	LEU540	first	3.61	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	ALA350	LEU540	first	3.95	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	ASP351	ASP538	first	4.23	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	ASP351	LEU539	first	3.47	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	ASP351	LEU540	first	3.28	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LEU354	LEU539	first	3.90	4.61
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	VAL355	LEU539	first	3.66	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	VAL355	MET543	second	-	4.06
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	ILE358	LEU539	first	4.08	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	ILE358	LEU540	second	-	4.23
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	ILE358	MET543	second	-	3.25
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	ILE358	LEU544	second	-	3.94
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LYS362	MET543	second	-	3.07
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LYS362	LEU544	second	-	3.55
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LYS362	ALA546	second	-	4.31
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	PHE367	LEU544	second	-	4.46
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LEU372	LEU541	second	-	3.34
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LEU372	LEU544	second	-	3.65
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LEU372	ASP545	second	-	3.61
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	GLN375	LEU544	second	-	3.81
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	VAL376	LEU540	second	-	3.99
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	VAL376	LEU541	second	-	3.88
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	VAL376	LEU544	second	-	3.38
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LEU379	LEU540	second	-	4.27
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LEU379	LEU544	second	-	3.89
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	GLU380	LEU540	second	-	3.80
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	GLU380	MET543	first	3.95	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	GLU380	ALA546	first	3.46	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	TRP383	LEU540	first	3.56	5.49
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	TRP383	MET543	first	3.25	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	TRP383	LEU544	first	4.07	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	MET522	MET543	first	4.44	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	MET522	LEU544	first	3.23	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LEU525	LEU540	first	4.25	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LEU525	LEU544	first	4.12	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	TYR526	LEU544	first	4.23	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LYS529	LEU541	first	4.03	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LYS529	LEU544	first	4.37	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	PRO535	ASP538	second	-	2.98
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	PRO535	LEU539	second	-	3.17
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	PRO535	LEU541	first	4.14	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LEU536	LEU539	second	-	3.09
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LEU536	LEU540	second	-	2.82
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LEU536	LEU541	first	3.85	4.72
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	GLU542	ALA546	first	3.16	4.64
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	MET543	HIS547	first	3.31	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LEU544	HIS547	first	3.31	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	LEU544	ARG548	first	3.30	-
+known change	estrogen receptor alpha	1ERE chain A	3ERT chain A	heavy atom 4.5 Å	UniProt	ASP545	ARG548	first	3.06	-
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	VAL110	VAL120	first	7.98	8.34
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	ILE124	PRO128	first	7.78	8.18
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	SER125	GLY129	second	8.05	7.96
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	VAL126	ILE216	first	6.98	8.89
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	PHE144	PHE201	second	8.11	7.99
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	ILE146	SER166	first	7.66	8.02
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	ALA148	LEU163	second	8.34	7.64
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	THR149	GLU154	second	8.01	7.64
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	PHE152	LEU187	second	8.10	7.58
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	GLY153	SER166	second	8.21	7.91
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	ARG155	GLY161	first	7.99	8.17
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	PHE160	GLY164	first	7.97	8.02
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	PHE160	PHE167	second	8.20	7.98
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	VAL173	ILE183	second	8.27	7.95
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	LEU176	ILE202	second	8.19	7.86
+known change	NavAb	3RVY chain A	4EKW chain A	C-alpha 8 Å	UniProt	LEU187	PRO192	first	7.74	8.03
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	GLY129	SER132	second	5.41	3.70
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	SER132	ALA135	first	3.57	5.07
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	SER132	LEU136	first	3.16	4.90
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	VAL133	VAL208	first	3.61	4.87
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	ILE134	LEU212	second	5.17	4.06
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	PHE140	ALA145	second	4.70	4.47
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	PHE141	ILE146	second	4.72	4.46
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	PHE141	VAL205	first	3.85	5.34
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	ALA148	LEU151	first	2.97	4.71
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	ALA148	GLY153	first	3.73	4.92
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	THR149	GLU154	second	4.67	4.16
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	GLN150	GLY153	second	4.96	4.22
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	PHE152	PRO157	first	4.49	4.61
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	PHE156	TYR191	first	3.80	4.58
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	PHE160	LEU170	second	4.71	4.43
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	GLY161	LEU163	second	4.58	4.34
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	GLY161	GLU165	first	3.06	4.53
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	LEU170	PHE197	first	4.11	4.74
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	GLN172	ILE183	first	3.52	4.53
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	VAL173	GLU177	second	4.70	4.48
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	VAL173	ILE183	second	4.89	4.45
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	TRP179	GLY182	second	4.54	4.38
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	VAL184	TRP195	first	4.49	4.82
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	PRO200	VAL205	second	4.80	4.37
+known change	NavAb	3RVY chain A	4EKW chain A	heavy atom 4.5 Å	UniProt	VAL205	ILE210	second	5.16	4.31
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER50	ILE375	second	-	7.99
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASP52	ASP378	second	-	5.44
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASP52	ARG379	second	-	5.24
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASP52	PRO380	second	-	6.30
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ARG53	ILE375	second	-	6.96
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ARG53	ILE376	second	-	5.65
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ARG53	ASP378	second	-	6.53
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ARG53	ARG379	second	-	7.87
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ARG53	PRO380	second	-	7.85
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASN54	ILE375	second	-	7.85
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASN54	ILE376	second	-	5.55
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASN54	ASP378	second	-	6.64
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASN54	PRO380	second	-	7.03
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	VAL55	ILE376	second	-	7.66
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PHE57	SER360	second	-	7.58
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER58	SER360	second	-	6.62
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	GLY61	SER360	second	-	7.03
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	THR167	SER359	second	-	6.15
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	THR167	SER360	second	-	7.55
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	MET170	SER359	second	-	6.63
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ILE171	SER359	second	-	7.31
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ILE171	SER360	second	-	7.72
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ALA179	ALA371	second	-	7.98
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASN190	SER360	second	-	7.91
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ALA191	VAL347	first	5.85	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ALA191	SER359	second	-	7.50
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ALA191	SER360	second	-	5.93
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU192	VAL347	first	4.88	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU192	LYS348	first	6.42	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU192	SER359	second	-	5.45
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU192	SER360	second	-	5.10
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	TYR193	VAL347	first	5.85	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	TYR193	LYS348	first	4.85	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	TYR193	VAL357	second	-	7.75
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	TYR193	ALA358	second	-	5.91
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	TYR193	SER359	second	-	4.46
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	TYR193	SER360	second	-	6.70
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PHE194	LYS348	first	6.35	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PHE194	THR356	second	-	7.76
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PHE194	VAL357	second	-	5.63
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PHE194	ALA358	second	-	5.14
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PHE194	SER359	second	-	6.29
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASN195	THR356	second	8.32	5.96
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASN195	VAL357	second	-	4.50
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASN195	ALA358	second	-	6.60
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	GLY196	SER354	first	7.73	8.47
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	GLY196	THR356	second	8.37	5.42
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	GLY196	VAL357	second	-	6.49
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	TRP198	GLU353	first	7.86	8.02
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	TRP198	THR356	second	-	7.82
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PRO201	GLY355	second	8.27	7.20
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PRO201	SER360	first	7.88	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PHE202	SER205	second	8.68	7.77
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PHE202	SER206	first	7.44	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PHE202	SER360	first	7.83	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PRO203	SER206	first	5.58	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PRO203	SER360	first	5.67	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASP204	SER359	first	6.79	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASP204	SER360	first	5.69	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER205	ARG209	second	-	7.47
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER205	PRO223	second	-	5.85
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER205	MET224	second	-	6.17
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER205	MET225	second	8.79	5.15
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER205	ALA226	second	-	7.64
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER205	LYS300	second	-	7.94
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER205	GLU353	second	-	7.38
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER206	ARG209	second	-	6.67
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER206	PRO223	second	-	5.99
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER206	MET225	first	6.17	8.53
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER206	ALA226	first	5.56	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER206	GLN227	first	7.34	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	THR207	MET225	first	4.46	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	THR207	ALA226	first	6.28	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU211	ASP378	first	6.76	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PHE212	ASP378	first	4.48	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PHE212	ARG379	first	5.69	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	HIS213	ASP378	first	5.95	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	HIS213	ARG379	first	4.89	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	HIS213	PRO380	first	7.47	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LYS214	ASP378	second	8.48	6.66
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LYS214	ARG379	first	6.04	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LYS214	PRO380	first	6.53	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER215	ASP378	second	-	6.27
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER215	ARG379	first	7.38	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER215	PRO380	first	6.84	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	TYR251	GLY355	second	-	7.65
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER257	VAL384	first	7.94	8.15
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ALA262	PRO380	first	7.23	8.13
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LYS266	ARG379	first	7.20	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU270	ARG379	second	-	7.86
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU270	LEU382	first	7.62	8.18
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	THR274	LEU382	first	7.58	8.80
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER283	ARG386	first	7.91	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PRO293	PRO372	first	6.65	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PRO293	GLU373	first	7.65	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ARG294	PRO372	first	5.34	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ARG294	GLU373	first	5.09	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ARG294	GLU374	first	5.74	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ARG294	ILE375	first	6.93	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU295	PRO372	first	6.29	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU295	GLU373	first	6.24	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU295	GLU374	first	4.72	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU295	ILE375	first	6.14	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU296	GLU374	first	6.05	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU296	ILE375	first	4.95	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU296	ILE376	first	6.08	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	VAL297	GLU374	first	7.62	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	VAL297	ILE375	first	6.23	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	VAL297	ILE376	first	4.76	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU298	ILE376	first	6.56	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LEU298	ASP378	first	7.44	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PRO299	ASP378	first	7.45	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	GLU306	GLU373	second	-	7.45
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	GLU306	GLU374	second	-	7.69
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	VAL307	GLU373	second	-	6.61
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	VAL307	GLU374	second	-	7.93
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASP308	PRO372	second	-	7.73
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASP308	GLU373	second	-	6.08
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	GLN345	SER360	second	-	6.88
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LYS346	SER360	second	-	5.75
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	VAL347	ALA358	second	-	7.52
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	VAL347	SER359	second	-	5.71
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	VAL347	SER360	second	-	4.39
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LYS348	ALA358	second	-	5.65
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LYS348	SER359	second	-	5.45
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	LYS348	SER360	second	-	6.64
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ILE349	THR356	second	-	7.25
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ILE349	VAL357	second	-	5.87
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ILE349	ALA358	second	-	4.28
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ILE349	SER359	second	-	6.62
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	GLU350	GLY355	first	7.62	8.34
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	GLU350	THR356	second	-	5.66
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	GLU350	VAL357	second	-	5.25
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	GLU350	ALA358	second	-	6.29
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	VAL351	THR356	second	-	4.70
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	VAL351	VAL357	second	-	6.80
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASN352	THR356	second	8.63	6.54
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER354	VAL357	first	7.95	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER354	ALA358	first	7.38	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	SER354	SER360	first	7.69	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASP378	MET400	second	-	5.78
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ASP378	GLU401	second	-	7.88
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	ARG379	GLU401	second	8.29	6.19
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PHE381	GLU401	second	-	6.25
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PHE383	PHE395	first	8.00	8.27
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	C-alpha 8 Å	UniProt	PHE383	VAL399	first	7.81	8.06
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER50	ILE375	second	-	3.53
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASP52	ILE376	second	-	4.05
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASP52	ASP378	second	-	2.99
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASP52	ARG379	second	-	3.90
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASP52	PRO380	second	-	3.51
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ARG53	GLU373	second	-	2.96
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ARG53	GLU374	second	-	3.57
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ARG53	ILE375	second	-	3.95
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ARG53	ILE376	second	-	3.28
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ARG53	PRO380	second	-	4.22
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASN54	ILE376	second	-	2.93
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASN54	ASP378	second	-	3.00
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASN54	PRO380	second	-	3.91
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	VAL55	PHE383	first	4.20	5.17
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER58	VAL347	first	3.90	4.55
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER58	SER360	second	-	3.51
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	THR167	SER359	second	-	3.61
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	THR167	SER360	second	-	4.29
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	MET170	VAL357	second	-	3.47
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	MET170	ALA358	second	-	4.31
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	MET170	SER359	second	-	3.54
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ILE171	SER359	second	-	3.84
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ILE171	SER360	second	-	3.80
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASN190	SER360	second	-	3.71
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ALA191	SER360	second	-	3.54
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU192	VAL347	first	3.42	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU192	LYS348	first	3.02	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU192	ALA358	second	-	4.06
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU192	SER359	second	-	3.13
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU192	SER360	second	-	2.90
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	TYR193	LYS348	first	3.34	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	TYR193	VAL357	second	-	3.93
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	TYR193	ALA358	second	-	3.51
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	TYR193	SER359	second	-	3.31
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PHE194	LYS348	first	2.89	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PHE194	THR356	second	-	3.88
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PHE194	VAL357	second	-	3.29
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PHE194	ALA358	second	-	2.77
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASN195	GLY355	first	3.34	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASN195	THR356	second	4.84	3.57
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASN195	VAL357	second	-	3.77
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	GLY196	THR356	second	-	2.93
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	GLN197	THR356	first	3.79	5.08
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	TRP198	GLY355	second	4.73	3.37
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	TRP198	THR356	second	-	3.38
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PRO201	SER354	first	4.07	4.56
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PRO203	SER206	first	3.12	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PRO203	GLU353	second	4.59	3.66
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PRO203	SER360	first	3.67	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASP204	THR207	first	3.12	5.10
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASP204	ALA358	first	4.49	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASP204	SER359	first	3.05	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASP204	SER360	first	3.15	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER205	HIS208	second	5.44	3.02
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER205	ARG209	second	-	4.36
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER205	PRO223	second	-	3.67
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER205	MET224	second	-	3.89
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER205	MET225	second	-	3.72
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER205	LYS300	second	-	3.80
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER205	GLU353	second	-	2.76
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER206	ARG209	second	-	4.11
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER206	MET224	first	3.95	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER206	ALA226	first	3.36	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER206	GLU353	second	-	4.18
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	THR207	MET225	first	3.72	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	THR207	GLU353	first	2.69	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ARG210	ALA226	first	4.17	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ARG210	ILE376	first	4.15	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU211	ASP378	first	3.39	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PHE212	ASP378	first	3.57	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PHE212	ARG379	first	3.35	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PHE212	PRO380	first	3.49	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PHE212	PHE381	first	4.42	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	HIS213	ASP378	first	2.75	4.58
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	HIS213	ARG379	first	3.58	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	HIS213	PRO380	first	3.26	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LYS214	ASP378	second	5.50	3.55
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER215	ASP378	second	-	3.03
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER215	PRO380	first	3.95	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	MET224	ASP378	first	3.86	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ALA226	LEU295	first	4.11	4.56
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	THR228	PRO372	first	3.92	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	TYR233	ILE375	first	3.45	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	GLU248	ARG386	first	4.15	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	TYR251	THR356	second	-	2.84
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU256	VAL385	first	4.50	4.73
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	MET258	THR356	second	-	3.96
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ILE260	PHE383	first	4.02	4.53
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ALA262	ARG379	first	3.93	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ALA262	PRO380	first	4.07	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LYS266	ASP378	first	3.01	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	GLU267	ARG379	second	5.25	4.43
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PRO269	ARG379	second	4.54	4.09
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU270	ARG379	first	4.27	4.58
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	THR274	LEU382	first	3.47	4.93
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	TRP285	LEU382	second	-	4.32
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	TRP285	VAL384	first	4.23	4.72
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	TRP285	ARG386	first	2.66	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LYS286	ARG386	second	4.82	4.44
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PRO293	PRO372	first	3.99	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ARG294	PRO372	first	4.22	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ARG294	GLU373	first	3.10	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ARG294	ILE375	first	3.90	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU295	PRO372	first	3.93	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU295	GLU373	first	2.91	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU295	GLU374	first	3.35	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU295	ILE375	first	2.81	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU296	ILE375	first	3.50	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	VAL297	ILE375	first	2.93	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	VAL297	ILE376	first	3.78	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PHE301	PHE381	first	3.60	4.99
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PHE301	PHE383	first	3.87	5.16
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU303	PHE383	first	4.04	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	GLU306	GLU373	second	-	4.20
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	GLU306	GLU374	second	-	4.44
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	VAL307	GLU373	second	-	3.48
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASP308	ALA371	second	-	4.46
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASP308	GLU373	second	-	2.87
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	GLN345	SER360	second	-	3.48
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LYS346	LYS348	first	4.34	4.54
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LYS346	SER359	second	-	4.07
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LYS346	SER360	second	-	3.40
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	VAL347	SER359	second	-	3.13
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	VAL347	SER360	second	-	3.87
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LYS348	GLU350	first	4.37	4.51
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LYS348	VAL357	second	-	4.13
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LYS348	ALA358	second	-	3.26
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LYS348	SER359	second	-	2.95
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ILE349	THR356	second	-	4.03
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ILE349	VAL357	second	-	3.48
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ILE349	ALA358	second	-	3.91
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ILE349	VAL385	first	4.30	5.37
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	GLU350	GLY355	second	-	3.96
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	GLU350	THR356	second	-	3.31
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	GLU350	VAL357	second	-	2.83
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	VAL351	GLY355	second	-	3.64
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	VAL351	THR356	second	-	4.11
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASN352	THR356	first	4.38	4.91
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER354	THR356	first	2.77	4.71
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER354	ALA358	first	4.50	-
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	VAL357	SER359	first	4.25	4.63
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ALA358	SER360	first	3.82	4.61
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ALA358	PHE395	second	-	3.75
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER359	PHE395	second	-	3.96
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	SER360	PHE395	second	-	3.80
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PRO372	GLU374	first	3.54	4.55
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ILE376	ASP378	first	3.36	4.58
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASP378	PRO380	second	4.74	3.01
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ASP378	MET400	second	-	3.88
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ARG379	PHE381	first	3.46	4.76
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ARG379	VAL399	second	4.78	4.43
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ARG379	MET400	second	-	3.66
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	ARG379	GLU401	second	-	2.98
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PRO380	GLN398	second	-	3.83
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PRO380	GLU401	second	-	3.75
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PHE381	MET400	second	5.23	4.10
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	PHE381	GLU401	second	-	3.58
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	LEU382	VAL384	first	4.41	4.62
+domain movement	plasminogen activator inhibitor-1	1OC0 chain A	1LJ5 chain A	heavy atom 4.5 Å	UniProt	VAL385	HIS387	first	4.25	4.58
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	LEU43	ASP105	second	-	7.50
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	LEU43	PRO106	second	-	5.57
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	LEU44	ASP105	second	-	7.03
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	LEU44	PRO106	second	-	6.77
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	LEU70	VAL104	second	-	7.32
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	LEU70	GLN109	second	-	6.66
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	LEU70	GLY110	second	-	5.02
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY71	PRO106	second	-	7.73
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY71	PHE108	second	-	7.94
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY71	GLN109	second	-	4.85
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY71	GLY110	second	-	4.68
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY71	TYR111	second	-	7.85
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	SER72	GLN109	second	-	7.82
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	SER72	GLY110	second	-	6.50
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ARG73	GLY110	second	-	5.70
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ARG73	TYR111	second	-	7.85
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ARG98	ILE114	first	7.86	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ARG98	PHE115	first	6.14	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ARG98	ALA116	first	6.92	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY99	PHE115	first	7.28	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	LYS100	ASP105	first	6.06	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	LYS100	GLY112	second	-	6.51
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	LYS100	VAL113	second	-	7.76
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	LYS100	PHE115	first	7.09	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	LYS100	THR370	second	-	7.73
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	LYS100	GLU387	second	8.24	7.18
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ILE101	VAL104	first	5.85	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ILE101	ASP105	first	5.77	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ILE101	GLY112	second	-	5.68
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ILE101	VAL113	second	-	5.81
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ILE101	ILE114	second	-	7.44
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ILE101	GLU218	first	6.96	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ILE101	VAL367	first	7.96	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ILE101	PRO368	first	7.40	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ALA102	ASP105	first	5.21	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ALA102	PRO106	first	7.52	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ALA102	GLN109	second	-	7.59
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ALA102	GLY110	second	-	5.24
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ALA102	TYR111	second	-	5.40
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ALA102	GLY112	second	-	4.44
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ALA102	VAL113	second	-	6.08
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ALA102	SER214	first	7.89	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ALA102	PHE217	first	6.65	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ALA102	GLU218	first	5.33	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ALA102	SER221	first	6.45	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	PRO106	first	7.09	8.19
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	ILE107	second	8.44	8.00
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	PHE108	second	-	6.36
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	GLN109	second	-	5.21
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	GLY110	second	-	5.07
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	TYR111	second	-	5.47
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	GLY112	second	-	6.51
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	VAL113	second	-	7.31
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	ILE209	first	6.78	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	SER214	first	6.31	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	PHE217	first	6.89	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	GLU218	first	7.25	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	HIS231	first	5.44	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	ILE234	first	7.26	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL103	TYR235	first	7.67	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL104	ILE107	first	5.38	8.12
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL104	GLN109	second	8.37	5.34
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL104	GLY110	second	-	6.14
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL104	HIS231	first	7.95	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL104	ILE234	first	7.41	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL104	TYR235	first	6.91	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ASP105	GLY110	first	7.57	8.18
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	PRO106	TYR235	first	7.36	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ILE107	TYR235	first	6.59	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ILE107	LEU238	first	7.42	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ILE107	GLN239	first	7.47	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	PHE108	GLY112	first	6.78	8.88
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	PHE108	PHE115	first	6.73	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	PHE108	LEU290	first	6.59	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLN109	PHE115	first	7.45	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY110	PHE115	first	5.05	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY110	ALA116	first	4.61	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY110	ASN117	first	7.04	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	TYR111	ILE114	first	7.82	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	TYR111	PHE115	first	5.99	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	TYR111	ALA116	first	5.12	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	TYR111	ARG120	first	7.98	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	TYR111	GLN286	first	6.68	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	TYR111	ASN287	first	5.42	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	TYR111	LEU290	first	6.29	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	TYR111	THR291	first	7.46	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY112	PHE115	first	5.98	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY112	ALA116	first	5.90	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY112	TRP121	first	7.73	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY112	LEU124	first	7.41	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY112	GLN286	first	7.51	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY112	ASN287	first	4.78	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY112	LEU288	first	7.09	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY112	ILE289	first	7.59	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY112	LEU290	first	4.50	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY112	THR291	first	3.96	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY112	VAL292	first	7.58	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY112	LEU293	first	7.75	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY112	SER294	first	6.34	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL113	ALA116	first	5.62	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL113	TRP121	first	5.73	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL113	LEU124	first	5.46	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL113	ARG125	first	5.99	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL113	SER128	first	7.96	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL113	ASN287	first	7.56	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL113	LEU290	first	7.64	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL113	THR291	first	5.27	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	VAL113	SER294	first	6.67	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ILE114	TRP121	first	7.67	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ILE114	THR291	first	7.52	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ILE114	SER294	first	6.25	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	PHE115	GLY118	second	-	6.52
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	PHE115	ARG120	second	-	7.38
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ALA116	ARG120	first	6.14	8.48
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ALA116	TRP121	first	4.71	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	MET132	GLY136	second	-	6.88
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ARG133	GLY136	second	-	5.38
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ARG133	MET137	second	-	6.97
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ASP134	MET137	second	8.81	5.28
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ASP134	GLY138	second	-	7.97
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	ASP134	SER141	first	7.38	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	PHE135	GLY138	second	8.89	7.62
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	PHE135	LYS139	first	6.79	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	PHE135	ARG140	first	7.74	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	PHE135	SER141	first	6.80	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY136	LYS139	first	6.49	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY136	SER141	second	8.58	7.82
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY136	VAL142	second	-	7.41
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	MET137	ARG140	first	7.55	8.04
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	MET137	SER141	second	8.47	7.62
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY138	SER141	second	-	6.83
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY138	ARG262	second	-	7.80
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	C-alpha 8 Å	UniProt	GLY138	ASP263	second	-	7.50
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LEU43	VAL104	second	-	4.21
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LEU43	PRO106	second	-	3.72
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LEU43	GLN109	second	-	3.08
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LEU44	PRO106	second	-	4.02
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLN45	GLN109	second	-	3.77
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LEU70	ALA102	second	-	3.75
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LEU70	VAL103	second	-	4.08
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LEU70	GLN109	second	-	4.09
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LEU70	GLY110	second	-	3.43
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLY71	GLN109	second	-	3.65
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	SER72	GLN109	second	-	4.41
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ARG73	ALA102	second	-	4.39
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ARG73	GLY110	second	-	2.48
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ARG73	TYR111	second	-	4.15
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ARG73	GLY112	second	-	3.81
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ARG98	ILE114	first	2.85	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ARG98	PHE115	first	3.72	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ARG98	ALA116	first	3.86	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLY99	ILE101	second	4.54	4.49
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLY99	PHE115	first	3.76	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LYS100	ASP105	first	3.63	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LYS100	GLU218	first	3.69	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LYS100	THR370	second	-	4.09
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LYS100	ASN385	second	-	3.51
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE101	VAL104	first	2.98	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE101	ASP105	first	2.91	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE101	TYR111	second	-	3.97
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE101	GLY112	second	-	3.46
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE101	VAL113	second	-	2.94
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE101	PHE115	first	4.25	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE101	GLU218	first	3.80	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE101	PRO368	first	3.40	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE101	VAL477	first	4.40	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ALA102	ASP105	first	3.61	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ALA102	PRO106	first	3.22	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ALA102	GLY110	second	-	3.78
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ALA102	TYR111	second	-	3.32
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ALA102	GLY112	second	-	4.44
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ALA102	PHE217	first	3.56	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ALA102	GLU218	first	3.09	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ALA102	SER221	first	3.79	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL103	PRO106	first	4.05	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL103	ILE107	second	5.40	3.28
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL103	PHE108	second	-	3.30
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL103	GLN109	second	-	3.69
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL103	GLY110	second	-	2.75
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL103	TYR111	second	-	2.92
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL103	VAL113	second	-	3.78
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL103	ILE209	first	4.14	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL103	SER214	first	3.57	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL103	PHE217	first	3.59	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL103	HIS231	first	4.22	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL103	ILE234	first	3.76	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL104	ILE107	first	2.88	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL104	PHE108	first	3.21	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL104	GLN109	second	4.93	2.96
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL104	PHE115	first	3.88	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL104	ILE209	first	3.67	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL104	ILE234	first	4.30	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL104	LEU238	first	4.02	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL104	PHE297	first	4.43	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ASP105	GLY110	first	4.49	4.99
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	PRO106	TYR235	first	3.98	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE107	PHE212	second	-	4.04
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE107	TYR235	first	3.65	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE107	LEU238	first	3.63	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE107	GLN239	first	3.44	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE107	ASN242	first	4.09	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE107	LEU290	first	3.62	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE107	LEU293	first	3.66	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	PHE108	PHE115	first	3.45	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	PHE108	LEU290	first	3.60	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	PHE108	LEU293	first	3.61	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	PHE108	SER294	first	3.58	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLY110	PHE115	first	3.53	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLY110	ALA116	first	3.45	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLY110	ARG120	first	2.82	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	TYR111	PHE115	first	4.29	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	TYR111	ARG120	first	3.44	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	TYR111	GLN286	first	3.61	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	TYR111	ASN287	first	3.40	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	TYR111	LEU290	first	3.50	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLY112	PHE115	first	3.66	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLY112	ALA116	first	3.18	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLY112	LEU124	first	3.69	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLY112	ASN287	first	3.00	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLY112	LEU290	first	3.70	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLY112	THR291	first	3.40	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLY112	SER294	first	4.22	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL113	PHE115	first	3.58	4.70
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL113	ALA116	first	4.10	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL113	TRP121	first	3.40	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL113	LEU124	first	3.88	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL113	ARG125	first	3.70	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL113	SER128	first	4.17	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL113	THR291	first	3.25	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL113	SER294	first	3.96	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL113	ARG434	first	4.01	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	VAL113	LEU437	first	3.65	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE114	SER294	first	3.64	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE114	PHE297	first	4.47	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE114	ALA298	first	4.20	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ILE114	ARG434	first	3.17	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	PHE115	GLY118	second	-	4.47
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	PHE115	TRP121	second	-	4.13
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ALA116	GLY118	second	4.66	3.63
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ALA116	ARG120	first	3.81	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ALA116	TRP121	first	3.37	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ALA116	LEU124	first	4.48	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ALA116	ARG434	first	2.75	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	MET132	GLY136	second	-	3.60
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ARG133	GLY136	second	-	3.01
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ARG133	MET137	second	-	3.22
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ASP134	MET137	second	-	3.12
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	PHE135	LYS139	first	3.29	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	GLY136	GLY138	first	4.43	4.62
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	MET137	LYS139	first	3.07	4.64
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	MET137	ARG140	second	-	4.32
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LYS139	ARG145	first	3.98	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LYS139	ASN260	first	3.38	4.96
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LYS139	PRO261	first	3.50	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	LYS139	ARG262	first	3.95	-
+domain movement	cytochrome P450 2B4	1SUO chain A	2BDM chain A	heavy atom 4.5 Å	UniProt	ARG140	GLY185	second	-	4.21
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	C-alpha 8 Å	UniProt	LYS147	GLN207	second	8.28	7.85
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	C-alpha 8 Å	UniProt	LYS147	LEU300	second	8.03	7.75
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	C-alpha 8 Å	UniProt	LYS147	LYS305	second	8.25	7.99
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	C-alpha 8 Å	UniProt	SER240	ALA264	first	5.86	8.38
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	C-alpha 8 Å	UniProt	TRP241	SER246	second	8.14	7.85
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	C-alpha 8 Å	UniProt	ASN247	SER303	second	-	7.78
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	C-alpha 8 Å	UniProt	GLY248	LYS302	second	-	7.93
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	C-alpha 8 Å	UniProt	LEU249	SER303	second	-	7.56
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	heavy atom 4.5 Å	UniProt	LEU102	TRP241	second	4.79	4.26
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	heavy atom 4.5 Å	UniProt	LYS144	TRP241	first	3.42	-
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	heavy atom 4.5 Å	UniProt	ASP145	GLN207	first	4.46	4.52
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	heavy atom 4.5 Å	UniProt	VAL146	LYS305	second	5.14	4.04
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	heavy atom 4.5 Å	UniProt	LYS147	LYS305	second	4.57	4.16
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	heavy atom 4.5 Å	UniProt	ARG171	ASP200	first	4.41	4.51
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	heavy atom 4.5 Å	UniProt	ARG171	LEU313	first	4.31	4.58
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	heavy atom 4.5 Å	UniProt	SER240	ALA264	first	4.45	-
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	heavy atom 4.5 Å	UniProt	TRP241	SER246	second	4.61	4.26
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	heavy atom 4.5 Å	UniProt	GLY248	LEU300	second	4.59	4.48
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	heavy atom 4.5 Å	UniProt	GLY248	SER303	second	4.55	2.67
+domain movement	uracil-DNA glycosylase	1EMH chain A	2HXM chain A	heavy atom 4.5 Å	UniProt	HIS271	SER303	second	-	2.87
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	SER497	ASN522	first	7.83	8.12
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	SER498	ASN522	first	7.98	8.17
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ALA519	ALA543	second	8.08	7.82
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ALA519	ARG544	second	8.16	7.79
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ALA519	LEU545	second	8.29	7.89
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ILE521	LEU542	second	8.27	7.92
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ILE521	LEU545	second	8.35	7.84
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ILE521	ILE555	second	8.05	7.61
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ASP523	GLU527	second	8.12	7.82
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	LEU526	LYS559	first	7.91	8.02
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	LEU526	LEU561	second	8.05	7.93
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	LEU545	GLY553	second	8.23	7.91
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	LYS547	GLY553	second	8.26	7.75
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	LEU558	LEU585	second	8.08	7.82
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	LYS559	LEU585	second	8.31	7.95
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ASP575	THR600	second	8.08	7.97
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ILE591	LEU612	second	8.07	7.77
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	GLY594	MET642	second	8.24	7.87
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	SER611	ASN636	second	8.05	7.19
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	SER614	ASP641	second	8.30	7.94
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	LEU637	TRP656	second	-	7.45
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	THR638	TRP656	second	-	5.70
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	THR638	PHE657	second	-	5.86
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	GLU639	TRP656	second	-	6.79
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	GLU639	PHE657	second	-	4.77
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	GLU639	VAL658	second	-	6.07
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	LEU640	PHE657	second	-	6.40
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	LEU640	VAL658	second	-	5.22
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	LEU640	ASN659	second	-	7.62
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ASP641	VAL658	second	-	6.37
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ASP641	ASN659	second	-	7.02
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ASP641	TRP660	second	-	7.96
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ARG643	ASN659	second	-	7.87
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ARG643	TRP660	second	-	6.19
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ARG643	GLU663	second	-	5.10
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	C-alpha 8 Å	UniProt	ARG643	THR664	second	-	6.08
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	SER498	ASN522	first	4.41	4.75
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	ALA519	LEU542	second	4.59	4.34
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	ASN520	LEU545	first	3.98	4.55
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	ILE521	LEU537	second	5.21	4.13
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	LYS531	HIS563	second	4.51	4.43
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	ARG544	PRO551	first	4.22	4.74
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	LEU545	PHE557	second	5.11	4.50
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	TRP546	PRO554	second	4.82	4.33
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	LEU558	ASP584	second	4.62	4.44
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	GLU570	LEU595	second	4.54	4.31
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	ASN616	GLU639	second	-	2.70
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	LYS619	ARG643	first	3.04	5.14
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	ILE622	MET642	first	3.85	5.01
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	LEU637	TRP656	second	-	3.19
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	THR638	TRP656	second	-	3.72
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	THR638	PHE657	second	-	3.14
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	GLU639	TRP656	second	-	3.48
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	GLU639	PHE657	second	-	3.39
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	GLU639	ASN659	second	-	3.86
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	LEU640	TRP656	second	-	3.23
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	LEU640	VAL658	second	-	3.83
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	LEU640	ASN659	second	-	4.00
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	ASP641	TRP660	second	-	3.87
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	MET642	TRP660	second	-	3.26
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	ARG643	TRP660	second	-	3.12
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	ARG643	GLU663	second	-	2.32
+domain movement	Toll-like receptor 3	2A0Z chain A	1ZIW chain A	heavy atom 4.5 Å	UniProt	ARG643	THR664	second	-	4.39
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	C-alpha 8 Å	PDB author	GLY24	GLY27	second	8.15	5.89
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	C-alpha 8 Å	PDB author	SER26	TYR30	first	6.89	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	C-alpha 8 Å	PDB author	SER26	THR244	first	7.85	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	C-alpha 8 Å	PDB author	SER26	THR245	first	5.26	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	C-alpha 8 Å	PDB author	SER26	ALA347	first	5.01	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	C-alpha 8 Å	PDB author	SER26	THR348	first	5.54	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	C-alpha 8 Å	PDB author	SER26	GLU351	first	7.62	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	C-alpha 8 Å	PDB author	GLY27	TYR30	second	8.68	7.66
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	C-alpha 8 Å	PDB author	GLY27	GLY172	second	-	7.24
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	C-alpha 8 Å	PDB author	ARG28	THR245	first	7.93	8.07
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	C-alpha 8 Å	PDB author	GLY29	SER242	first	7.76	8.14
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	C-alpha 8 Å	PDB author	TYR30	SER242	first	7.82	8.15
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	C-alpha 8 Å	PDB author	SER242	ILE345	first	7.95	8.03
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	C-alpha 8 Å	PDB author	LEU317	GLU351	first	7.95	8.07
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	GLY24	GLY27	second	-	2.91
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	GLY24	ARG28	second	-	3.63
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	ASP25	TYR30	first	3.34	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	ASP25	GLU351	first	4.01	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	SER26	GLY29	first	3.87	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	SER26	TYR30	first	3.42	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	SER26	THR245	first	3.13	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	SER26	ALA347	first	3.84	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	SER26	THR348	first	3.58	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	SER26	GLU351	first	3.06	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	GLY27	THR245	first	3.62	4.51
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	ARG28	PRO127	first	4.03	-
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	ARG28	GLY128	second	4.62	4.38
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	TYR30	ASN183	second	5.35	4.08
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	SER51	LEU142	first	4.36	4.77
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	ILE64	TRP131	second	4.52	4.39
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	TYR87	ILE134	first	4.42	4.88
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	TRP131	ILE134	second	4.89	3.92
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	THR244	THR348	second	4.76	4.45
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	LEU317	GLU351	first	4.48	4.59
+ligand site	BACE2	3ZKG chain A	3ZKI chain A	heavy atom 4.5 Å	PDB author	ILE345	ALA347	first	4.39	4.54
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	C-alpha 8 Å	PDB author	LYS22	HIS40	first	7.76	8.13
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	GLU24	THR26	second	4.58	4.50
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	PHE25	HIS40	first	3.86	4.79
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	PRO38	SER42	second	4.53	4.50
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	HIS40	ASN69	second	-	4.15
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	HIS40	THR130	second	-	3.64
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	HIS40	CYS147	first	3.25	-
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	HIS40	VAL162	first	3.11	-
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	LEU102	THR142	second	-	3.94
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	PHE109	ALA144	first	4.10	-
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	PHE109	GLY145	first	4.29	5.33
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	ASN126	PRO131	first	4.48	4.53
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	TYR138	THR142	second	4.98	3.83
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	THR142	ALA144	first	4.50	4.59
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	THR142	ASN165	first	3.82	5.48
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	THR142	GLY166	first	4.45	4.99
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	ARG143	GLY166	second	4.89	4.01
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	VAL151	HIS161	first	4.36	4.54
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	GLY163	GLN168	second	4.60	4.38
+ligand site	enterovirus D68 3C protease	3ZV8 chain A	3ZVA chain A	heavy atom 4.5 Å	PDB author	GLY164	GLY166	second	4.60	3.54
+ligand site	VIM-2	4BZ3 chain A	4C1D chain A	C-alpha 8 Å	PDB author	HIS179	ASN210	first	7.99	8.00
+ligand site	VIM-2	4BZ3 chain A	4C1D chain A	heavy atom 4.5 Å	PDB author	THR59	TRP87	second	4.67	4.42
+ligand site	VIM-2	4BZ3 chain A	4C1D chain A	heavy atom 4.5 Å	PDB author	TYR67	ARG205	first	4.42	5.41
+ligand site	VIM-2	4BZ3 chain A	4C1D chain A	heavy atom 4.5 Å	PDB author	TRP87	HIS240	first	4.27	4.61
+ligand site	VIM-2	4BZ3 chain A	4C1D chain A	heavy atom 4.5 Å	PDB author	ARG205	HIS240	second	-	3.96
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	VAL31	LYS38	second	8.07	7.93
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	THR33	GLY37	first	7.97	8.05
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	THR33	SER194	second	8.34	7.98
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	GLN34	PRO148	first	7.87	-
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	SER35	LYS38	first	7.90	8.11
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	SER35	GLY149	first	7.89	8.72
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	SER39	ARG53	first	7.69	-
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	SER40	ASP49	second	8.66	7.93
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	SER40	SER248	first	7.90	8.22
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	ARG53	ILE57	first	7.45	-
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	ARG53	VAL58	first	5.94	8.48
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	THR59	PRO62	second	8.29	7.96
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	VAL245	ILE262	first	7.95	8.73
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	ASN246	ILE262	first	7.48	8.44
+ligand site	DRP1	4H1U chain A	4H1V chain A	C-alpha 8 Å	PDB author	ARG247	VAL258	first	7.31	8.29
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	VAL31	LYS38	second	4.54	4.38
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	GLY32	GLN34	first	4.24	4.50
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	THR33	GLY149	first	4.18	4.61
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	THR33	GLU195	second	4.86	4.47
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	GLN34	GLY149	first	4.05	4.57
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	GLN34	THR151	second	4.84	4.32
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	SER35	LYS152	first	3.24	5.16
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	SER36	LYS216	first	3.92	4.61
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	GLY37	THR215	second	4.52	4.15
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	GLY37	LYS216	first	3.86	4.78
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	SER39	ARG53	first	2.97	-
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	SER40	ARG53	first	2.88	-
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	GLU43	ARG53	first	2.37	-
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	ARG48	ARG247	first	4.33	-
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	PRO52	THR59	first	4.17	5.07
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	ARG53	ILE57	first	3.58	-
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	ARG53	VAL58	first	4.39	5.26
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	ARG53	GLN249	first	3.26	4.58
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	ARG53	ILE252	first	3.36	-
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	THR59	THR115	first	3.98	5.00
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	THR59	GLU116	second	-	4.39
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	ILE214	LYS216	first	4.46	4.50
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	LEU217	VAL245	second	4.57	3.70
+ligand site	DRP1	4H1U chain A	4H1V chain A	heavy atom 4.5 Å	PDB author	VAL245	SER261	first	4.49	4.89
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	GLY13	SER19	second	8.86	7.46
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	LEU15	TYR39	second	8.15	7.82
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	LEU15	LEU195	second	-	7.76
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	SER16	THR194	second	-	7.90
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	SER16	LEU195	second	-	7.40
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	ARG18	LEU195	second	-	7.40
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	SER19	ILE192	first	7.73	8.65
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	SER19	THR194	second	8.44	5.38
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	SER19	LEU195	second	-	7.05
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	ILE20	THR194	second	-	7.35
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	ILE92	SER123	first	7.93	8.28
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	ILE92	LEU144	second	8.18	7.78
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	ALA95	ILE119	second	8.00	7.92
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	TYR146	GLY160	second	8.05	7.97
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	TYR156	ILE200	second	-	7.15
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	PRO191	ALA197	second	-	7.85
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	ILE192	ALA197	second	-	7.17
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	LYS193	ALA196	second	-	7.95
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	THR194	ALA197	second	-	5.16
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	THR194	SER198	second	-	7.20
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	THR194	PHE203	first	7.98	-
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	LEU195	SER198	second	-	5.57
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	LEU195	GLY199	second	-	7.68
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	LEU195	SER202	first	7.38	-
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	LEU195	PHE203	first	7.17	-
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	ALA196	GLY199	second	8.16	5.52
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	ALA196	LYS201	first	6.73	-
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	ALA196	SER202	first	5.72	-
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	ALA196	PHE203	first	6.19	-
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	ALA197	PHE203	second	-	6.50
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	SER198	PHE203	second	-	7.39
+ligand site	FabI	5I7E chain A	5I9L chain A	C-alpha 8 Å	PDB author	ILE200	PHE203	second	8.49	5.48
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	LEU14	SER19	second	4.67	4.03
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	LEU14	PHE44	second	-	3.89
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	LEU15	PHE44	second	-	3.12
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	LEU15	LEU195	second	-	3.71
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	SER16	LEU195	second	-	3.82
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ARG18	ILE20	second	4.50	3.47
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	SER19	THR194	second	-	4.13
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ILE20	SER91	second	5.33	4.28
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ILE20	THR194	second	-	4.06
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ILE92	SER123	second	4.52	4.41
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ILE92	LEU127	first	4.45	4.64
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ILE92	LYS163	second	4.56	4.43
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	GLY93	MET159	second	4.89	3.76
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ALA95	MET159	first	3.54	4.68
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	LEU144	ALA189	second	5.43	4.43
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	LEU144	VAL225	second	4.87	4.20
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	SER145	LEU166	second	4.65	4.47
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	TYR146	GLU150	first	4.47	4.51
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	TYR146	LYS163	second	4.70	4.39
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ALA149	TYR156	first	4.49	4.64
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	TYR156	ILE200	second	-	3.93
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	PRO191	PHE203	second	5.36	3.45
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ILE192	ALA197	second	-	3.59
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ILE192	LEU207	first	3.66	4.57
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ILE192	VAL225	second	4.50	3.73
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	LYS193	LEU195	second	4.69	4.49
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	LYS193	PHE203	second	-	3.51
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	THR194	ALA197	second	-	3.05
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	THR194	SER198	second	-	3.70
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	THR194	PHE203	first	3.46	5.03
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	THR194	LEU207	first	4.44	-
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	LEU195	SER198	second	-	2.73
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	LEU195	GLY199	second	-	4.12
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ALA196	GLY199	second	-	2.90
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ALA196	LYS201	first	3.56	-
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ALA196	SER202	first	4.43	-
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ALA196	PHE203	first	3.54	-
+ligand site	FabI	5I7E chain A	5I9L chain A	heavy atom 4.5 Å	PDB author	ALA197	PHE203	second	5.15	3.57
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	CYS376	TYR380	first	7.71	8.01
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	CYS376	LEU551	first	7.91	8.05
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	ASP395	LYS513	first	7.71	8.48
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	PRO396	LEU430	second	8.03	7.98
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	PRO397	LEU404	second	-	7.91
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	PRO397	TYR406	first	7.98	8.82
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	PRO397	PHE534	second	8.07	7.79
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	GLU403	GLY407	second	-	7.21
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	LEU409	ASP412	second	8.04	7.95
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	TRP457	LYS513	first	7.67	8.54
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	GLU481	LYS513	first	7.64	-
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	VAL507	SER511	first	6.90	-
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	VAL507	HIS512	second	8.10	7.77
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	ARG508	SER511	first	5.83	8.32
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	ARG508	HIS512	second	8.68	6.39
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	SER509	HIS512	second	8.96	5.13
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	SER509	LYS513	second	-	7.82
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	THR510	LYS513	second	-	6.92
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	SER511	PRO514	first	6.64	-
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	LYS513	ILE517	second	8.07	7.98
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	ASP515	ASN539	second	8.02	7.96
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	GLY535	HIS538	second	8.14	7.96
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	C-alpha 8 Å	PDB author	ARG536	LEU547	first	7.87	8.14
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	CYS375	GLN550	second	4.74	4.44
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	MET393	LYS513	first	3.61	-
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	ALA394	PHE534	first	4.12	4.51
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	ASP395	SER511	second	-	3.27
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	ASP395	HIS512	first	2.67	5.49
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	PRO397	TYR406	first	4.12	-
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	LEU404	GLY407	second	-	3.07
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	PRO405	GLY407	second	4.70	3.37
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	TYR406	THR408	first	3.79	4.66
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	TYR406	ASN549	second	-	3.16
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	TYR406	GLN550	second	-	3.19
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	LEU409	LEU417	second	4.63	4.20
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	MET414	PHE534	first	4.35	4.50
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	ARG508	SER511	first	3.01	-
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	ARG508	HIS512	second	-	4.17
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	SER509	HIS512	second	-	3.01
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	THR510	LYS513	second	-	2.84
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	THR510	ARG536	first	2.70	-
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	SER511	ASP515	first	4.37	-
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	SER511	ARG536	first	4.41	4.94
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	SER511	HIS538	first	4.34	-
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	HIS512	PRO514	second	4.69	3.81
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	HIS512	ARG536	first	3.76	-
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	HIS512	HIS538	second	-	3.18
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	LYS513	ILE517	first	4.41	5.35
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	LYS513	TYR518	first	3.04	-
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	LYS513	GLU532	first	3.13	-
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	LYS513	HIS538	second	-	4.19
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	LYS513	ASN539	first	3.45	5.18
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	ASP515	ASN539	first	4.39	5.32
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	ARG536	THR546	first	4.23	4.56
+ligand site	METTL3	5IL0 chain A	5IL1 chain A	heavy atom 4.5 Å	PDB author	HIS538	GLN541	second	5.10	4.11
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	TYR23	GLY57	first	7.95	8.02
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	GLY36	LEU39	second	8.52	7.87
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	ASP37	SER212	second	8.53	7.27
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	SER38	GLY57	first	7.96	-
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	SER38	THR64	first	7.60	-
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	SER38	ALA65	first	7.96	-
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	SER38	VAL110	second	8.25	7.51
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	SER38	THR125	second	-	6.54
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	LEU39	MET61	first	7.39	-
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	LEU39	THR64	first	7.02	-
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	LEU39	ALA65	first	7.68	-
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	LEU39	VAL110	first	7.35	8.41
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	LEU39	VAL124	second	-	7.95
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	LEU39	THR125	second	8.16	6.03
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	LEU39	ALA127	second	-	6.84
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	LEU39	GLY214	second	-	7.96
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	LEU41	MET61	second	8.83	7.79
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	ALA56	MET259	second	8.08	7.92
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	PHE60	VAL110	second	8.51	7.13
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	MET61	VAL110	second	8.61	7.70
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	CYS83	ASN111	second	8.07	7.18
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	ASN111	THR125	second	8.12	7.95
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	THR125	SER212	second	8.55	7.85
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	LYS147	GLU198	first	7.96	8.00
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	HIS169	HIS173	first	7.99	8.21
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	ILE195	SER212	first	7.72	8.24
+ligand site	NadA	5KTM chain A	5KTN chain A	C-alpha 8 Å	PDB author	THR213	THR230	second	8.05	7.93
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	HIS21	THR213	second	4.66	4.05
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	TYR23	GLN29	second	4.56	4.46
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	ASP37	ALA127	second	-	4.01
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	ASP37	GLY214	second	4.98	3.10
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	ASP37	GLY215	second	-	4.35
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	SER38	PHE55	first	4.32	-
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	SER38	MET61	first	3.37	4.53
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	SER38	VAL110	second	4.64	3.51
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	SER38	ASN111	first	4.49	5.03
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	SER38	THR125	second	-	3.83
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	LEU39	THR64	first	4.20	-
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	LEU39	LEU68	first	4.18	-
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	LEU39	ALA127	second	-	3.86
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	LEU39	ASN128	second	-	3.62
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	LEU39	LEU296	second	5.50	4.04
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	LEU39	SER299	second	-	4.42
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	LEU41	MET61	second	-	4.28
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	GLY57	MET61	first	4.42	4.56
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	PHE60	THR113	first	4.26	5.32
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	CYS83	ASN111	second	5.16	3.69
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	VAL124	SER126	first	4.42	4.62
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	ALA127	SER212	second	-	3.47
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	GLN174	GLU198	first	4.45	4.80
+ligand site	NadA	5KTM chain A	5KTN chain A	heavy atom 4.5 Å	PDB author	HIS196	GLN204	second	4.54	4.48
+ligand site	BRD4	2OSS chain A	5WMA chain A	C-alpha 8 Å	PDB author	PHE83	MET132	first	7.99	8.13
+ligand site	BRD4	2OSS chain A	5WMA chain A	C-alpha 8 Å	PDB author	LYS91	LEU94	second	8.02	7.96
+ligand site	BRD4	2OSS chain A	5WMA chain A	heavy atom 4.5 Å	PDB author	VAL87	LEU94	first	4.29	4.88
+ligand site	PARP1	7AAA chain B	7AAC chain B	C-alpha 8 Å	PDB author	GLY863	PHE897	second	8.02	7.99
+ligand site	PARP1	7AAA chain B	7AAC chain B	heavy atom 4.5 Å	PDB author	TYR689	GLU763	first	4.37	4.54
+ligand site	PARP1	7AAA chain B	7AAC chain B	heavy atom 4.5 Å	PDB author	HIS862	ILE895	first	4.46	4.52
+ligand site	PARP1	7AAA chain B	7AAC chain B	heavy atom 4.5 Å	PDB author	GLY863	LEU918	first	4.48	4.54
+ligand site	PARP1	7AAA chain B	7AAC chain B	heavy atom 4.5 Å	PDB author	ALA898	TYR989	first	4.47	4.55
+ligand site	menin	9C4W chain A	9PY8 chain A	C-alpha 8 Å	PDB author	GLU179	TYR227	second	8.00	7.98
+ligand site	menin	9C4W chain A	9PY8 chain A	C-alpha 8 Å	PDB author	HIS181	TYR222	second	8.05	7.99
+ligand site	menin	9C4W chain A	9PY8 chain A	heavy atom 4.5 Å	PDB author	LEU177	TRP183	first	4.38	4.50
+ligand site	menin	9C4W chain A	9PY8 chain A	heavy atom 4.5 Å	PDB author	SER178	MET278	second	4.84	4.16
+ligand site	menin	9C4W chain A	9PY8 chain A	heavy atom 4.5 Å	PDB author	ASP180	GLU356	first	4.46	4.56
+ligand site	menin	9C4W chain A	9PY8 chain A	heavy atom 4.5 Å	PDB author	HIS272	TYR276	first	4.50	4.64
+ligand site	menin	9C4W chain A	9PY8 chain A	heavy atom 4.5 Å	PDB author	ASP285	ARG326	second	-	2.69
+ligand site	menin	9C4W chain A	9PY8 chain A	heavy atom 4.5 Å	PDB author	ASP285	ARG330	first	3.46	4.62
+ligand site	menin	9C4W chain A	9PY8 chain A	heavy atom 4.5 Å	PDB author	GLU288	ARG330	first	2.59	-
+ligand site	menin	9C4W chain A	9PY8 chain A	heavy atom 4.5 Å	PDB author	TYR302	ARG330	first	3.10	-
+ligand site	menin	9C4W chain A	9PY8 chain A	heavy atom 4.5 Å	PDB author	TYR319	GLU359	second	4.95	4.49
+ligand site	menin	9C4W chain A	9PY8 chain A	heavy atom 4.5 Å	PDB author	MET322	VAL367	first	4.49	4.55
+ligand site	menin	9C4W chain A	9PY8 chain A	heavy atom 4.5 Å	PDB author	ARG326	GLU363	first	2.85	-

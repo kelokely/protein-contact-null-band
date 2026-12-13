@@ -1,0 +1,562 @@
+set	case	C-alpha 8 Å, the calibration, whole chain, all	C-alpha 8 Å, the calibration, hinge, all	C-alpha 8 Å, exposure-only model, whole chain, all	C-alpha 8 Å, exposure-only model, hinge, all	C-alpha 8 Å, exposure and resolution model, whole chain, all	C-alpha 8 Å, exposure and resolution model, hinge, all	C-alpha 8 Å, any switched contact, whole chain, all	C-alpha 8 Å, any switched contact, hinge, all	C-alpha 8 Å, raw switched count, whole chain, all	C-alpha 8 Å, raw switched count, hinge, all	C-alpha 8 Å, switched fraction, whole chain, all	C-alpha 8 Å, switched fraction, hinge, all	C-alpha 8 Å, DPI expected count without a fit, whole chain, all	C-alpha 8 Å, DPI expected count without a fit, hinge, all	C-alpha 8 Å, DPI covariate model, whole chain, all	C-alpha 8 Å, DPI covariate model, hinge, all	C-alpha 8 Å, overdispersed count model (further comparator), whole chain, all	C-alpha 8 Å, overdispersed count model (further comparator), hinge, all	C-alpha 8 Å, C-alpha RMSD with a resolution expectation (further comparator), whole chain, all	C-alpha 8 Å, C-alpha RMSD with a resolution expectation (further comparator), hinge, all	heavy atom 4.5 Å, the calibration, whole chain, all	heavy atom 4.5 Å, the calibration, hinge, all	heavy atom 4.5 Å, exposure-only model, whole chain, all	heavy atom 4.5 Å, exposure-only model, hinge, all	heavy atom 4.5 Å, exposure and resolution model, whole chain, all	heavy atom 4.5 Å, exposure and resolution model, hinge, all	heavy atom 4.5 Å, any switched contact, whole chain, all	heavy atom 4.5 Å, any switched contact, hinge, all	heavy atom 4.5 Å, raw switched count, whole chain, all	heavy atom 4.5 Å, raw switched count, hinge, all	heavy atom 4.5 Å, switched fraction, whole chain, all	heavy atom 4.5 Å, switched fraction, hinge, all	heavy atom 4.5 Å, DPI expected count without a fit, whole chain, all	heavy atom 4.5 Å, DPI expected count without a fit, hinge, all	heavy atom 4.5 Å, DPI covariate model, whole chain, all	heavy atom 4.5 Å, DPI covariate model, hinge, all	heavy atom 4.5 Å, overdispersed count model (further comparator), whole chain, all	heavy atom 4.5 Å, overdispersed count model (further comparator), hinge, all	heavy atom 4.5 Å, C-alpha RMSD with a resolution expectation (further comparator), whole chain, all	heavy atom 4.5 Å, C-alpha RMSD with a resolution expectation (further comparator), hinge, all
+first 100 domain movements (seen)	movement 1 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	-	-	-	-	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	-	-	-	-	1	1	1	1
+first 100 domain movements (seen)	movement 2 of Supplementary Data 2	1	1	0	1	0	1	1	1	0	0	0	0	0	1	1	1	1	0	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1
+first 100 domain movements (seen)	movement 3 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 4 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 5 of Supplementary Data 2	1	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	0	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 6 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 7 of Supplementary Data 2	1	1	0	1	0	1	1	1	0	1	0	1	0	0	0	1	1	1	1	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	1	0	1	1	0
+first 100 domain movements (seen)	movement 8 of Supplementary Data 2	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0	1	0	0	1	1
+first 100 domain movements (seen)	movement 9 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 10 of Supplementary Data 2	0	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	0	1	1	1
+first 100 domain movements (seen)	movement 11 of Supplementary Data 2	1	1	0	0	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	0	0	1	1	1	0	0	0	0	0	0	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 12 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 13 of Supplementary Data 2	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 14 of Supplementary Data 2	1	1	0	1	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1
+first 100 domain movements (seen)	movement 15 of Supplementary Data 2	1	1	0	1	1	1	1	1	0	1	0	1	0	1	0	1	1	1	1	1	1	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	1	0	1	1
+first 100 domain movements (seen)	movement 16 of Supplementary Data 2	1	1	0	1	1	1	1	1	0	0	1	1	0	0	1	1	1	1	1	0	0	0	1	1	0	0	1	1	0	0	1	1	0	0	1	1	0	0	1	0
+first 100 domain movements (seen)	movement 17 of Supplementary Data 2	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 18 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 19 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	0	0	1	0	1	0	1	1	1	0	0	0	1	0	0	0	1	0	0	1	0
+first 100 domain movements (seen)	movement 20 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 21 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 22 of Supplementary Data 2	1	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	1	1	1	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0
+first 100 domain movements (seen)	movement 23 of Supplementary Data 2	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 24 of Supplementary Data 2	1	1	0	1	0	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	1
+first 100 domain movements (seen)	movement 25 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	0	1	0
+first 100 domain movements (seen)	movement 26 of Supplementary Data 2	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 27 of Supplementary Data 2	1	1	1	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 28 of Supplementary Data 2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1
+first 100 domain movements (seen)	movement 29 of Supplementary Data 2	1	1	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 30 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	0	1	1	1	0	1	1
+first 100 domain movements (seen)	movement 31 of Supplementary Data 2	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	0	1	1	1	0	0	0	1	0	1	1	0	0	0	0	1	0	1	1	1	0	1	1
+first 100 domain movements (seen)	movement 32 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 33 of Supplementary Data 2	1	1	0	0	0	1	1	1	0	0	0	1	0	0	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	0	0	1	0	0	0	1	0	1	1	1
+first 100 domain movements (seen)	movement 34 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 35 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 36 of Supplementary Data 2	1	0	1	0	1	1	1	1	0	0	1	1	1	0	1	0	1	0	1	0	1	1	1	1	1	1	1	1	0	1	1	1	1	0	1	1	1	1	1	0
+first 100 domain movements (seen)	movement 37 of Supplementary Data 2	1	1	0	1	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 38 of Supplementary Data 2	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 39 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 40 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 41 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 42 of Supplementary Data 2	0	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	1	1	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 43 of Supplementary Data 2	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1	0	1	0	0	0	1	1	1	0	0	0	0	0	0	1	1	0	1	1	1
+first 100 domain movements (seen)	movement 44 of Supplementary Data 2	1	1	0	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 45 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 46 of Supplementary Data 2	0	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	0	1	1	1
+first 100 domain movements (seen)	movement 47 of Supplementary Data 2	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+first 100 domain movements (seen)	movement 48 of Supplementary Data 2	1	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 49 of Supplementary Data 2	1	0	0	0	1	0	1	1	0	0	0	0	1	0	1	0	1	0	1	1	0	1	0	1	0	1	1	1	0	0	0	1	0	1	1	1	0	1	1	1
+first 100 domain movements (seen)	movement 50 of Supplementary Data 2	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 51 of Supplementary Data 2	1	1	0	1	1	1	1	1	0	1	0	1	0	1	0	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	0	0	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 52 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 53 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 54 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 55 of Supplementary Data 2	1	1	0	1	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1	0	0	1	0	1	1	0	0	0	0	0	0	1	1	1	0	1	1
+first 100 domain movements (seen)	movement 56 of Supplementary Data 2	1	0	0	0	1	0	1	0	0	0	0	0	1	0	1	0	1	0	1	1	1	0	0	0	1	0	1	0	0	0	0	0	1	0	1	0	1	0	1	1
+first 100 domain movements (seen)	movement 57 of Supplementary Data 2	1	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1
+first 100 domain movements (seen)	movement 58 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 59 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 60 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	0	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 61 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 62 of Supplementary Data 2	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 63 of Supplementary Data 2	1	1	0	1	0	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 64 of Supplementary Data 2	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	0	1	1	1
+first 100 domain movements (seen)	movement 65 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	0	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 66 of Supplementary Data 2	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0
+first 100 domain movements (seen)	movement 67 of Supplementary Data 2	1	1	1	0	1	0	1	1	0	0	1	0	0	0	1	0	1	0	1	0	1	1	1	1	0	1	1	1	0	0	1	1	0	0	1	1	1	1	1	0
+first 100 domain movements (seen)	movement 68 of Supplementary Data 2	0	1	0	0	0	1	1	1	0	0	0	1	0	0	0	1	0	1	1	0	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0	1	0	0	1	0
+first 100 domain movements (seen)	movement 69 of Supplementary Data 2	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 70 of Supplementary Data 2	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	1	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1
+first 100 domain movements (seen)	movement 71 of Supplementary Data 2	1	1	0	1	1	1	1	1	0	1	0	1	-	-	-	-	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	-	-	-	-	1	1	1	1
+first 100 domain movements (seen)	movement 72 of Supplementary Data 2	1	1	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	0
+first 100 domain movements (seen)	movement 73 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 74 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 75 of Supplementary Data 2	1	1	0	0	1	1	1	1	0	0	0	0	1	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1	0	0	1	1	0	0	1	1	1	1	1	0
+first 100 domain movements (seen)	movement 76 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 77 of Supplementary Data 2	0	1	0	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	0	1	1	1
+first 100 domain movements (seen)	movement 78 of Supplementary Data 2	1	0	0	0	1	0	1	0	0	0	0	0	0	0	1	0	1	0	1	0	1	0	1	0	1	0	1	1	1	0	1	0	0	0	1	0	1	0	1	0
+first 100 domain movements (seen)	movement 79 of Supplementary Data 2	1	1	0	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	0	0	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 80 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 81 of Supplementary Data 2	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 82 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 83 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	0	1	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+first 100 domain movements (seen)	movement 84 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 85 of Supplementary Data 2	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1
+first 100 domain movements (seen)	movement 86 of Supplementary Data 2	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 87 of Supplementary Data 2	1	1	0	0	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 88 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 89 of Supplementary Data 2	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	0	0	0	0	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 90 of Supplementary Data 2	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 91 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	0	0	0	0	0	1	1	1	0	1	1
+first 100 domain movements (seen)	movement 92 of Supplementary Data 2	0	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 93 of Supplementary Data 2	1	0	1	0	1	0	1	0	0	0	1	0	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	0	0	0	1	0	1	0	1	0	1	0	1	1
+first 100 domain movements (seen)	movement 94 of Supplementary Data 2	1	0	1	0	1	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	0	0	1	1	0	0	1	1	1	0	1	1
+first 100 domain movements (seen)	movement 95 of Supplementary Data 2	1	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	1	0	1	0	0	1	0	1	0	1	1	1	0	1	0	1	0	0	0	1	0	1	1	0
+first 100 domain movements (seen)	movement 96 of Supplementary Data 2	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 97 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	0	0	0	0	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 98 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	1	1
+first 100 domain movements (seen)	movement 99 of Supplementary Data 2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+first 100 domain movements (seen)	movement 100 of Supplementary Data 2	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	0	0	1	1	1	0	1	1
+movements below 10° (new)	below 10°, stratum rank 1	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	0	0	1	0	0	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 2	1	0	0	0	1	0	1	0	0	0	0	0	1	0	1	0	1	0	1	0	1	1	0	0	1	0	1	1	0	0	1	0	0	0	1	1	1	0	1	0
+movements below 10° (new)	below 10°, stratum rank 3	1	1	1	0	1	1	1	1	0	0	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	0	1	1	0	0	1	0	1	0	1	0	1	0	1	0
+movements below 10° (new)	below 10°, stratum rank 4	0	1	0	1	0	1	1	1	1	1	0	1	0	1	0	1	0	1	1	1	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	1	1
+movements below 10° (new)	below 10°, stratum rank 5	0	1	0	0	0	1	1	1	0	0	0	0	1	1	0	1	0	1	1	1	0	1	0	0	0	1	1	1	0	0	0	0	0	1	0	1	0	1	1	1
+movements below 10° (new)	below 10°, stratum rank 6	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0
+movements below 10° (new)	below 10°, stratum rank 7	0	1	0	0	0	1	1	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	0	1	0	1	1	1	0	1	0	1	0	0	1	1	0	1	1	0
+movements below 10° (new)	below 10°, stratum rank 8	1	0	0	0	1	0	1	0	0	0	0	0	-	-	-	-	1	0	1	1	1	0	0	0	1	0	1	1	0	0	0	0	-	-	-	-	1	0	1	1
+movements below 10° (new)	below 10°, stratum rank 9	1	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	1	0	1	0	1	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0
+movements below 10° (new)	below 10°, stratum rank 10	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	1	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1
+movements below 10° (new)	below 10°, stratum rank 11	0	1	0	1	1	1	1	1	0	1	0	1	0	1	0	1	0	1	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1
+movements below 10° (new)	below 10°, stratum rank 12	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 13	1	1	0	0	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1
+movements below 10° (new)	below 10°, stratum rank 14	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0
+movements below 10° (new)	below 10°, stratum rank 15	0	0	0	0	1	0	1	1	1	0	0	0	-	-	-	-	0	0	1	0	0	1	0	1	0	0	1	1	1	0	1	1	-	-	-	-	0	0	1	0
+movements below 10° (new)	below 10°, stratum rank 16	1	1	0	1	1	1	1	1	0	1	0	1	0	0	1	1	1	1	1	0	1	1	0	0	0	0	1	1	0	1	0	1	0	0	1	1	1	1	1	0
+movements below 10° (new)	below 10°, stratum rank 17	1	1	0	0	0	0	1	1	0	0	0	1	0	0	1	1	1	1	0	0	0	1	0	1	0	1	1	1	0	1	0	1	0	0	0	1	0	1	0	0
+movements below 10° (new)	below 10°, stratum rank 18	1	1	0	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 19	1	1	1	1	1	1	1	1	0	1	1	1	-	-	-	-	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 20	1	1	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0	1	1	0	0	0	1	1	1	0	0	0	0	0	0	1	1	1	1	1	0
+movements below 10° (new)	below 10°, stratum rank 21	1	1	0	1	1	1	1	1	0	0	1	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	0	0	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 22	0	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0
+movements below 10° (new)	below 10°, stratum rank 23	1	1	1	1	1	1	1	1	1	0	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 24	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	1	1	1	1	1	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+movements below 10° (new)	below 10°, stratum rank 25	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 26	1	1	0	0	0	1	1	1	0	0	0	1	0	0	0	1	1	1	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0
+movements below 10° (new)	below 10°, stratum rank 27	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	1	0
+movements below 10° (new)	below 10°, stratum rank 28	1	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1	1	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	1
+movements below 10° (new)	below 10°, stratum rank 29	1	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1	0	1	0	0	0	1	1	1	0	0	0	0	0	0	0	1	0	0	1	1
+movements below 10° (new)	below 10°, stratum rank 30	1	1	0	0	0	1	1	1	0	0	0	1	0	1	0	1	1	1	1	0	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	0
+movements below 10° (new)	below 10°, stratum rank 31	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 32	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 33	1	0	0	0	1	1	1	1	0	0	0	0	0	0	1	0	1	0	1	1	1	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+movements below 10° (new)	below 10°, stratum rank 34	1	0	0	0	1	0	1	0	0	0	0	0	0	0	1	0	1	0	1	0	1	1	0	1	1	1	1	1	0	0	0	1	0	1	1	1	1	0	1	0
+movements below 10° (new)	below 10°, stratum rank 35	1	1	0	0	1	0	1	1	0	0	0	0	1	0	1	0	1	0	1	0	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	0	1	0
+movements below 10° (new)	below 10°, stratum rank 36	1	1	0	0	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 37	1	0	0	0	1	0	1	1	1	0	0	0	-	-	-	-	1	0	1	0	0	0	0	0	0	0	1	1	1	1	1	1	-	-	-	-	0	0	1	0
+movements below 10° (new)	below 10°, stratum rank 38	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	0	1	0	1	0	0	0	1	0	1	1	0	0	0	0	1	0	1	0	1	0	1	0
+movements below 10° (new)	below 10°, stratum rank 39	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	0	1	1	1
+movements below 10° (new)	below 10°, stratum rank 40	1	1	0	0	0	1	1	1	0	0	0	0	0	1	1	1	1	1	1	1	1	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 41	1	0	0	0	1	0	1	1	1	0	1	0	0	0	0	0	1	0	1	0	1	1	0	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	0
+movements below 10° (new)	below 10°, stratum rank 42	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0	0	1	0	1	0	1	1	1	0	0	0	1	0	0	0	1	0	1	1	0
+movements below 10° (new)	below 10°, stratum rank 43	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0
+movements below 10° (new)	below 10°, stratum rank 44	1	1	0	0	1	1	1	1	0	1	0	1	0	0	1	1	1	1	1	0	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0
+movements below 10° (new)	below 10°, stratum rank 45	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 46	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 47	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 48	1	1	0	1	0	1	1	1	1	1	0	1	0	0	1	1	1	1	1	0	1	1	1	1	0	1	1	1	1	1	1	1	0	0	1	1	1	1	1	0
+movements below 10° (new)	below 10°, stratum rank 49	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0	1	0	0	0	1
+movements below 10° (new)	below 10°, stratum rank 50	1	1	0	0	1	1	1	1	0	1	0	1	0	0	0	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	0	1	0	0	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 51	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	0	1	0	0	1	1	0	1	1	1
+movements below 10° (new)	below 10°, stratum rank 52	0	0	0	0	0	0	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	0	0	0	0	0	0	0	0	0	0
+movements below 10° (new)	below 10°, stratum rank 53	1	1	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0	0	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	0	1	1	0
+movements below 10° (new)	below 10°, stratum rank 54	1	0	1	0	1	0	1	1	0	0	1	0	-	-	-	-	1	0	1	0	1	1	0	0	1	0	1	1	0	0	0	0	-	-	-	-	1	0	1	0
+movements below 10° (new)	below 10°, stratum rank 55	0	1	0	0	0	1	1	1	0	0	0	0	0	1	0	1	0	1	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1
+movements below 10° (new)	below 10°, stratum rank 56	1	1	0	0	0	1	1	1	0	0	0	0	0	1	0	1	1	1	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1
+movements below 10° (new)	below 10°, stratum rank 57	1	1	0	1	0	1	1	1	0	0	0	1	0	1	1	1	1	1	0	0	1	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	0	0
+movements below 10° (new)	below 10°, stratum rank 58	1	1	0	0	0	0	1	1	0	0	0	0	0	0	0	1	1	0	1	0	1	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0
+movements below 10° (new)	below 10°, stratum rank 59	1	1	0	0	1	0	1	1	0	0	1	0	1	0	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	0
+movements below 10° (new)	below 10°, stratum rank 60	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 61	0	0	0	0	0	0	1	1	0	1	0	1	-	-	-	-	0	0	0	0	0	1	0	1	0	1	1	1	0	1	0	1	-	-	-	-	0	1	0	0
+movements below 10° (new)	below 10°, stratum rank 62	1	1	0	0	0	0	1	1	1	0	0	0	0	0	1	1	1	1	1	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0	1	0	1	1	0
+movements below 10° (new)	below 10°, stratum rank 63	1	1	0	0	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	0	1	0	0	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 64	1	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1	1	1	0	1	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 65	1	1	0	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 66	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	1	0	1	1	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	0	1
+movements below 10° (new)	below 10°, stratum rank 67	0	1	0	1	0	1	1	1	1	1	0	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	0	1	0	1	0	1	0	1	1	1
+movements below 10° (new)	below 10°, stratum rank 68	1	1	0	0	1	0	1	1	0	0	0	0	0	0	1	1	1	1	1	0	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0
+movements below 10° (new)	below 10°, stratum rank 69	1	0	0	0	0	0	1	1	1	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0
+movements below 10° (new)	below 10°, stratum rank 70	0	1	0	1	0	1	1	1	0	1	0	1	0	0	0	1	0	1	0	1	0	1	0	1	0	1	1	1	1	1	0	1	0	0	0	1	0	1	0	1
+movements below 10° (new)	below 10°, stratum rank 71	1	1	0	0	0	1	1	1	0	0	0	0	0	1	0	1	1	1	0	1	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0	1	0	1	0	1
+movements below 10° (new)	below 10°, stratum rank 72	1	1	0	0	0	1	1	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	0	0	0	1	1	1	1	0	0	0	0	0	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 73	1	1	0	0	0	1	1	1	1	0	0	1	0	1	1	1	1	1	1	0	1	1	0	1	0	1	1	1	1	0	0	1	0	0	1	1	1	1	1	0
+movements below 10° (new)	below 10°, stratum rank 74	1	1	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0	1	1	0	0	1	1	1	1	0	1	0	1	0	0	1	1	1	1	1	0
+movements below 10° (new)	below 10°, stratum rank 75	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	0	0	1	0	1	0	1	1	1	0	1	1
+movements below 10° (new)	below 10°, stratum rank 76	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+movements below 10° (new)	below 10°, stratum rank 77	1	1	0	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 78	1	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	1	0	1	1	1	1	0	1	0	1	1	1	0	0	0	0	0	0	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 79	1	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1	1	1	0	1	0	1	1	1	0	0	0	1	0	0	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 80	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0	1	1	0	1	0	1	1	1	1	1	0	1	0	0	1	1	1	1	1	0
+movements below 10° (new)	below 10°, stratum rank 81	1	1	0	0	1	1	1	1	0	1	0	0	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 82	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0
+movements below 10° (new)	below 10°, stratum rank 83	1	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1	1	1	0	0	1	0	1	1	0	0	0	0	0	0	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 84	1	1	0	0	0	1	1	1	0	0	0	0	0	0	0	1	1	1	1	1	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0	1	0	0	1	1
+movements below 10° (new)	below 10°, stratum rank 85	1	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	1	1	1	1	1	0	0	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 86	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 87	0	1	0	1	0	1	1	1	1	1	0	1	0	0	0	1	0	1	0	1	0	1	0	1	0	1	1	1	1	1	0	1	0	0	0	1	0	1	0	1
+movements below 10° (new)	below 10°, stratum rank 88	1	1	0	0	0	1	1	1	0	1	0	1	0	0	1	1	1	1	1	0	0	1	0	1	0	1	1	1	0	1	0	1	0	0	1	1	0	1	1	0
+movements below 10° (new)	below 10°, stratum rank 89	1	1	0	0	0	1	1	1	0	0	0	0	0	0	1	1	1	1	1	1	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+movements below 10° (new)	below 10°, stratum rank 90	1	1	0	0	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	0	1	1	0	0	0	0	1	1	1	0	0	0	0	0	1	1	1	1	1	0
+movements below 10° (new)	below 10°, stratum rank 91	1	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1
+movements below 10° (new)	below 10°, stratum rank 92	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	0	0	1	1
+movements below 10° (new)	below 10°, stratum rank 93	1	0	0	0	0	0	1	1	1	0	0	0	0	0	1	0	1	0	1	1	1	1	0	1	1	1	1	1	1	0	0	1	0	0	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 94	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+movements below 10° (new)	below 10°, stratum rank 95	1	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	1	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0
+movements below 10° (new)	below 10°, stratum rank 96	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0
+movements below 10° (new)	below 10°, stratum rank 97	1	1	0	1	0	1	1	1	0	1	0	1	-	-	-	-	1	1	1	1	0	0	0	0	0	0	1	1	0	0	0	0	-	-	-	-	0	0	1	1
+movements below 10° (new)	below 10°, stratum rank 98	0	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	1	1	1	1	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0	1	0	0	1	1
+movements below 10° (new)	below 10°, stratum rank 99	1	1	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0	1	1	0	1	0	1	1	1	0	0	0	1	0	0	1	1	1	1	1	0
+movements below 10° (new)	below 10°, stratum rank 100	1	1	0	1	1	1	1	1	0	1	1	1	-	-	-	-	1	1	1	0	1	1	0	1	1	1	1	1	0	1	1	1	-	-	-	-	1	1	1	0
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 102	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 103	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 104	1	1	0	0	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	0	0	1	1	1	1	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 105	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 106	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 107	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 108	1	1	0	1	1	1	1	1	1	0	0	1	0	1	1	1	1	1	1	1	1	1	0	0	0	0	1	1	1	0	0	0	0	0	1	1	1	1	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 109	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 110	1	1	0	0	1	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 111	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 112	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 113	0	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	0	0	0	1	0	0	0	1	0	1	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 114	1	0	0	0	1	0	1	1	0	0	0	0	1	0	1	0	1	0	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	0	0	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 115	1	0	0	0	1	0	1	1	0	0	1	0	0	0	1	0	1	0	1	0	1	1	0	1	0	1	1	1	1	1	0	1	0	0	1	1	1	1	1	0
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 116	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 117	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 118	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	0	0	0	1	0	1	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 119	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	1	1	1	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 102 to 120 (19 movements, new)	DynDom rank 120	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 121	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 122	1	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	1	1	1	1	1	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 123	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 124	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 125	1	1	1	0	1	1	1	1	0	0	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 126	1	1	0	0	1	1	1	1	1	0	0	0	0	0	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 128	1	1	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 129	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 130	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 131	1	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 132	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 133	0	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	0	0	0	0	0	1	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 134	1	1	0	0	0	1	1	1	0	0	0	1	0	0	0	1	1	1	1	1	1	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 135	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	0	0	1	0	1	1	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 136	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 137	1	1	1	0	1	1	1	1	0	0	1	0	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	0	0	1	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 138	1	1	0	0	0	1	1	1	1	0	0	0	0	0	1	1	1	1	1	1	1	0	0	0	0	0	1	1	1	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 139	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 140	1	0	0	0	1	0	1	1	1	0	1	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 141	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	0	1	0	1	0	1	0	1	1	0	0	1	0	0	0	1	0	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 142	1	0	0	0	1	0	1	0	0	0	0	0	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 143	0	0	0	0	1	0	1	0	0	0	1	0	0	0	1	0	1	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 144	0	1	0	1	0	1	1	1	0	1	0	1	-	-	-	-	0	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	-	-	-	-	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 145	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 146	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 147	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 148	1	1	0	1	0	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	0	0	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 149	1	1	0	0	1	1	1	1	0	0	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 150	1	1	0	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 151	1	1	0	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	-	-	-	-	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 152	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 153	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 154	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	0	1	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 155	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 156	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 157	1	1	0	0	1	1	1	1	0	0	0	1	0	0	1	1	1	1	1	1	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 158	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 159	1	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1	1	1	0	0	0	1	1	1	0	0	0	0	0	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 160	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 161	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 162	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	0	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 163	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 164	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 165	1	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 166	1	1	0	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 167	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 168	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 169	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	0	1	1	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 170	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 171	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 172	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 173	1	1	0	0	1	1	1	1	0	0	0	0	0	1	1	1	1	0	1	0	0	1	0	1	0	1	1	1	0	0	0	0	0	1	1	1	0	1	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 174	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 175	1	1	1	0	1	1	1	1	0	0	1	0	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 176	1	1	1	1	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 177	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 178	0	1	0	0	1	1	1	1	0	0	0	0	0	0	0	0	0	0	1	1	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	0	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 179	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 180	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 181	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	0	1	1	1	1	0	1	0	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 182	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 183	1	0	0	0	1	0	1	0	0	0	0	0	1	0	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 184	1	1	0	0	1	1	1	1	0	0	0	1	0	0	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	0	0	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 185	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 186	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 187	1	1	0	0	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 188	1	1	1	0	1	1	1	1	0	0	0	0	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 189	1	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 190	1	1	0	1	1	1	1	1	0	1	0	1	-	-	-	-	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	-	-	-	-	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 191	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 192	0	0	0	0	1	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1	1	1	0	1	1	1	1	1	0	0	0	0	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 193	0	1	0	1	1	1	1	1	0	1	0	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 194	1	1	0	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	0	0	1	0	1	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 195	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 196	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	1	0	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 197	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 198	1	0	0	0	1	0	1	0	0	0	1	0	1	0	1	0	1	0	1	0	1	1	1	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 199	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 200	1	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	0	1	0	0
+domain movements ranked 121 to 464 (new)	DynDom rank 201	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 202	1	1	0	1	1	1	1	1	0	0	0	1	-	-	-	-	1	1	1	0	1	0	0	0	1	0	1	1	0	0	0	0	-	-	-	-	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 203	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 204	1	1	1	1	1	1	1	1	0	1	1	1	-	-	-	-	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	-	-	-	-	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 205	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 206	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	0	1	0	1	0	0	1	1	0	0	0	0	0	0	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 207	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 208	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 209	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 210	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 211	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	0	1	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 212	1	0	1	0	1	1	1	1	0	0	1	0	1	0	1	0	1	0	1	1	1	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 213	1	0	1	0	1	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 214	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 215	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 216	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 217	1	1	0	1	1	1	1	1	0	1	1	1	0	0	0	0	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	0	0	0	0	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 218	1	1	0	0	1	1	1	1	1	0	1	1	0	0	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	0	1	0	0	0	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 219	1	1	0	1	1	1	1	1	1	1	0	1	-	-	-	-	1	1	1	0	1	0	0	0	1	0	1	1	1	0	0	0	-	-	-	-	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 220	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 221	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 222	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	0	0	0	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 223	1	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	1	0	1	0	1	0	1	0	1	0	1	1	0	0	1	0	0	0	1	0	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 224	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 225	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 226	1	1	0	0	1	1	1	1	0	0	0	0	0	1	1	1	1	0	1	1	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 227	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 228	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 229	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 230	1	1	0	0	0	1	1	1	0	0	0	0	0	1	1	1	1	0	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 231	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	0	1	0	0	0	1	0	1	0	0	0	0	0	0	0	1	0	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 232	1	0	0	0	1	0	1	0	0	0	0	0	1	0	1	0	1	0	1	1	1	1	0	0	1	0	1	1	0	0	0	0	0	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 233	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 234	1	1	0	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 235	1	1	0	1	0	1	1	1	0	0	0	1	0	1	1	1	1	1	1	0	1	1	0	1	0	1	1	1	0	0	0	1	0	1	1	1	1	1	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 236	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 237	1	1	0	0	0	0	1	1	1	0	0	0	0	0	1	0	1	0	1	1	1	0	0	0	0	0	1	1	1	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 238	1	1	0	0	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	0	0	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 239	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 240	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 241	1	1	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 242	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 243	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	0	0	1	1	1	0	0	0	0	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 244	0	1	0	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	-	-	-	-	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 245	1	1	0	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	0	0	1	0	1	1	0	0	0	0	1	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 246	1	1	0	0	0	1	1	1	0	1	0	1	0	0	1	1	1	1	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 247	1	1	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 248	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 249	1	1	0	0	1	1	1	1	0	0	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	0	0	0	0	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 250	1	1	1	0	1	0	1	1	0	0	1	0	1	0	1	1	1	0	1	1	1	1	1	0	1	1	1	1	0	0	0	0	1	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 251	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 252	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 253	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 254	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 255	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 256	1	0	1	0	1	0	1	1	1	0	1	0	0	0	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	0	1	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 257	1	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	0	0	1	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 258	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 259	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 260	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	0	0	0	1	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 261	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 262	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 263	1	1	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 264	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 265	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 266	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 267	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 268	1	1	1	0	1	1	1	1	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 269	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	1	1	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 270	1	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 271	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	0	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 272	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 273	1	1	0	0	1	1	1	1	0	0	1	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 274	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	0	0	1	0	0	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 275	1	1	1	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 276	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 277	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	0	1	0	1	0	0	0	1	0	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 278	1	1	0	0	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1	1	0	0	0	1	0	1	1	0	0	0	0	1	1	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 279	1	1	0	1	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	0	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 280	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 281	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 282	1	1	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 283	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 284	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 285	0	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 286	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 287	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0	1	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 288	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 289	1	1	0	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 290	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 291	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 292	1	1	0	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 293	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 294	1	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 295	0	1	0	0	0	1	1	1	0	1	0	1	0	0	0	1	0	1	1	0	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0	1	0	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 296	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 297	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 298	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1	0	1	1	1	1	0	1	1	1	1	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 299	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	0	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 300	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	0	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 301	1	1	0	0	1	0	1	1	0	0	0	0	0	0	1	1	1	1	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 302	1	1	0	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 303	1	1	0	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 304	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 305	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	0	0	1	0	0	0	1	1	1	0	0	0	1	0	1	0	1	0	1	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 306	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 307	1	0	1	0	1	1	1	1	0	0	1	0	1	0	1	0	1	0	1	0	1	0	1	0	1	0	1	1	0	0	1	0	0	0	1	0	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 308	1	1	0	1	1	1	1	1	0	0	0	1	1	1	1	1	1	0	1	1	1	0	0	0	1	0	1	0	0	0	0	0	1	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 309	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 310	1	1	1	0	1	1	1	1	0	0	1	0	1	1	1	1	1	0	1	1	1	1	1	0	1	1	1	1	0	0	1	0	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 311	1	1	0	0	0	1	1	1	0	1	0	1	0	0	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	0	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 312	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 313	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	1	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 314	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	0	1	0	1	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 315	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 316	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 317	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 318	0	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 319	1	1	0	1	0	1	1	1	0	1	0	1	0	0	0	1	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	0	0	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 320	1	0	1	0	1	0	1	1	0	0	1	0	1	0	1	0	1	0	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 321	0	1	0	1	0	1	1	1	1	1	0	1	0	1	0	1	0	1	1	1	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 322	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 323	1	1	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 324	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	0	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0	1	0	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 325	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 326	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	0	1	1	1	0	1	0	1	1	1	1	0	0	0	0	1	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 327	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 328	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 329	0	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	0	1	1	1	0	1	0	0	0	1	1	1	0	0	0	0	0	0	0	1	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 330	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 331	0	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	0	0	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 332	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 333	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 334	1	0	0	0	1	0	1	0	0	0	0	0	1	0	1	0	1	0	1	1	1	1	0	1	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 335	1	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1	1	1	0	1	1	1	1	1	0	0	1	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 336	1	0	0	0	1	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1	1	1	0	1	0	1	1	1	1	0	0	1	0	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 337	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 338	1	1	0	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 339	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 340	1	1	0	0	1	1	1	1	1	0	0	1	0	0	1	1	1	0	1	1	1	1	0	1	1	1	1	1	1	0	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 341	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 342	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 343	0	1	0	1	1	1	1	1	0	1	0	1	0	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	0	1	0	1	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 344	1	0	0	0	1	0	1	0	0	0	0	0	0	0	1	0	1	0	1	0	1	1	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 345	1	1	0	0	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	0	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 346	1	1	1	0	1	1	1	1	0	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 347	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 348	1	1	0	1	1	1	1	1	1	0	1	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 349	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 350	1	1	1	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 351	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 352	1	1	1	0	1	0	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 353	1	1	0	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	0	0	1	1	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 354	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 355	1	0	1	0	1	0	1	1	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 356	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 357	1	1	1	0	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	0	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 358	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 359	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 360	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 361	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 362	0	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 363	1	1	0	0	1	1	1	1	0	0	0	1	0	0	1	1	1	0	1	1	1	1	0	0	0	0	1	1	0	0	0	1	0	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 364	1	1	0	1	0	1	1	1	0	0	0	1	0	0	0	1	0	1	1	1	1	1	0	1	0	1	1	1	0	0	0	1	0	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 365	1	0	1	0	1	0	1	0	1	0	1	0	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 366	1	1	1	0	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 367	1	1	0	1	1	1	1	1	1	0	1	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	0	0	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 368	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 369	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 370	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 371	1	1	0	0	0	0	1	1	0	0	0	0	0	0	0	0	1	0	1	0	1	1	0	1	0	0	1	1	0	0	0	1	0	0	1	1	1	1	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 372	0	0	0	0	0	1	1	1	0	0	0	0	0	1	0	1	0	0	1	0	0	0	0	0	0	0	1	1	0	1	0	1	0	0	1	1	0	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 373	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 374	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 375	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 376	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 377	1	1	0	0	1	1	1	1	0	1	0	1	0	0	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	0	0	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 378	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	0	1	1	1	1	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 379	1	1	1	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	-	-	-	-	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 380	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 381	1	1	0	0	1	0	1	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	0	0	0	0	1	1	1	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 382	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 383	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	0	1	1	0	0	0	1	1	1	0	0	0	0	0	0	1	1	1	1	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 384	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 386	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 387	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 388	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 389	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 390	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 391	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 392	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 393	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 394	1	1	1	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 395	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 396	0	0	0	0	1	0	1	1	0	0	0	0	-	-	-	-	0	0	1	0	0	0	0	0	0	0	1	1	0	0	1	0	-	-	-	-	0	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 397	1	1	0	0	0	1	1	1	0	0	0	1	-	-	-	-	1	1	0	1	1	1	0	0	0	0	1	1	1	0	0	1	-	-	-	-	1	0	0	1
+domain movements ranked 121 to 464 (new)	DynDom rank 398	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 399	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 400	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 401	1	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 402	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 403	1	1	0	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 404	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 405	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 406	1	1	0	1	1	1	1	1	0	1	0	1	-	-	-	-	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	-	-	-	-	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 407	0	1	0	1	0	1	1	1	0	0	0	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 408	1	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 409	1	0	1	0	1	0	1	0	0	0	1	0	1	0	1	0	1	0	1	1	1	0	1	0	1	0	1	1	0	0	0	0	0	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 410	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 411	1	1	1	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 412	1	1	0	0	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 413	1	1	1	0	1	1	1	1	0	0	1	0	0	0	1	1	1	0	1	0	1	1	1	0	1	0	1	1	0	0	1	1	0	0	1	1	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 414	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 415	1	0	0	0	1	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1	1	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 416	1	1	1	1	1	1	1	1	0	1	1	1	-	-	-	-	1	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	-	-	-	-	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 417	1	1	0	1	0	1	1	1	0	1	0	1	0	0	1	1	1	1	1	1	0	1	0	1	0	1	1	1	0	0	0	1	0	0	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 418	1	1	0	1	1	1	1	1	0	1	0	1	-	-	-	-	1	1	1	1	0	1	0	0	0	0	1	1	0	0	0	0	-	-	-	-	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 419	1	1	1	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 420	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	1	0	1	1	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 421	0	1	0	1	0	1	1	1	0	1	0	1	0	0	0	1	0	1	1	1	0	1	0	1	0	1	1	1	0	0	0	1	0	0	0	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 422	1	0	0	0	0	0	1	0	0	0	0	0	-	-	-	-	1	0	1	1	0	0	0	0	0	0	1	0	0	0	0	0	-	-	-	-	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 423	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	0	0	0	0	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 424	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 425	1	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	0	0	1	0	0	0	0	0	1	1	1	0	0	0	0	0	1	0	1	0	0	0
+domain movements ranked 121 to 464 (new)	DynDom rank 426	1	1	0	1	1	1	1	1	0	0	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 427	1	0	0	0	1	0	1	0	0	0	0	0	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 428	1	1	0	1	1	1	1	1	1	1	0	1	-	-	-	-	1	1	1	1	0	1	0	0	0	1	1	1	0	0	0	0	-	-	-	-	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 429	1	0	0	0	1	0	1	1	1	1	1	1	0	0	1	0	1	0	1	1	0	0	1	0	0	0	1	1	1	0	1	0	0	0	1	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 430	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 431	0	0	0	0	1	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	0	1	1	1	1	0	0	1	0	0	1	1	0	1	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 432	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	0	1	1	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 433	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	0	0	0	1	0	0	0	1	0	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 434	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 435	1	1	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	0	1	1	1	1	0	0	1	0	1	1	0	0	0	0	1	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 436	1	1	0	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 437	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 438	1	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 439	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	1	1	1	1	1	0	0	0	1	1	1	0	0	0	1	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 440	1	1	0	0	1	1	1	1	0	1	0	1	0	0	1	1	1	1	1	1	1	1	0	1	0	1	1	1	0	1	0	1	0	0	0	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 441	1	1	0	0	1	0	1	1	0	0	0	0	1	0	1	0	1	0	1	1	1	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 442	1	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	0	1	0	1	1	1	0	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 443	1	1	1	1	1	1	1	1	0	1	1	1	-	-	-	-	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	-	-	-	-	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 444	0	1	0	1	0	1	1	1	1	1	0	1	0	0	0	1	0	1	1	0	0	1	0	1	0	1	1	1	1	1	0	1	0	0	0	1	0	1	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 445	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 446	1	1	0	1	1	1	1	1	0	1	1	1	-	-	-	-	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	-	-	-	-	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 447	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	0	1	0	1	1	1	0	0	0	0	0	0	0	1	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 448	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 449	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 450	1	1	0	0	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	0	0	0	0	0	1	1	1	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 451	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	0	1	1	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 452	1	0	0	0	1	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1	1	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 453	1	0	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	0	1	0	1	0	1	0	1	0	1	1	0	0	1	0	0	0	1	0	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 454	1	0	1	0	1	0	1	0	1	0	1	0	-	-	-	-	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	-	-	-	-	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 455	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 456	1	0	1	0	1	0	1	0	0	0	1	0	1	0	1	0	1	0	1	1	1	1	1	0	1	1	1	1	1	0	1	0	0	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 457	1	1	0	0	1	1	1	1	0	0	0	0	0	0	1	1	1	0	1	0	1	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	1	0	1	0
+domain movements ranked 121 to 464 (new)	DynDom rank 458	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 459	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	0	1	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 460	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 461	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 462	1	0	1	0	1	0	1	0	0	0	1	0	1	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	0	1	1	1	0	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 463	1	1	1	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	-	-	-	-	1	1	1	1
+domain movements ranked 121 to 464 (new)	DynDom rank 464	1	1	0	1	0	1	1	1	0	1	0	1	0	1	0	1	1	1	1	1	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	1	0	1	1	1
