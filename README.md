@@ -2,6 +2,9 @@
 
 Data for the article "A measured null band for protein contact changes in ligand binding and domain movement".
 
+Manal A. Nael, Laxman M. Alakonda and Khaled M. Elokely, Division of Pharmaceutical Sciences, School of Pharmacy,
+University of Wyoming
+
 Two crystal structures of the same protein rarely show exactly the same residue contacts, even when the protein is in
 the same state. We counted how many contacts differ between such pairs and turned the result into a reference, the
 null band. Contact changes on ligand binding or domain movement can then be read against it.
@@ -82,4 +85,4 @@ that left its protein out. The expected count and the band of that fit are in th
 The data are free to use under CC BY 4.0 (see [LICENSE.md](LICENSE.md)). Please cite the article. We will add the
 reference here when it is published.
 
-If something is unclear or looks wrong, please open an issue.
+If something is unclear or looks wrong, please open an issue or write to Khaled Elokely, kelokely@uwyo.edu.
